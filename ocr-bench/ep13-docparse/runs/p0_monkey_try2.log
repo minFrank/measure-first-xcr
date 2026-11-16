@@ -1,0 +1,15 @@
+[1] import 7.1s | torch 2.15.0+cpu
+Loading weights:   0%|          | 0/536 [00:00<?, ?it/s]Loading weights:   2%|▏         | 9/536 [00:00<00:10, 48.03it/s]Loading weights:   3%|▎         | 14/536 [00:00<00:10, 48.57it/s]Loading weights:   4%|▎         | 19/536 [00:00<00:13, 38.11it/s]Loading weights:   4%|▍         | 23/536 [00:00<00:13, 38.62it/s]Loading weights:   5%|▌         | 27/536 [00:00<00:15, 32.31it/s]Loading weights:   6%|▌         | 31/536 [00:00<00:15, 33.48it/s]Loading weights:   9%|▉         | 47/536 [00:00<00:07, 66.94it/s]Loading weights:  12%|█▏        | 63/536 [00:01<00:05, 89.17it/s]Loading weights:  16%|█▌        | 87/536 [00:01<00:03, 128.59it/s]Loading weights:  19%|█▉        | 101/536 [00:01<00:03, 128.68it/s]Loading weights:  21%|██▏       | 115/536 [00:01<00:03, 118.73it/s]Loading weights:  24%|██▍       | 128/536 [00:01<00:03, 109.85it/s]Loading weights:  26%|██▋       | 141/536 [00:01<00:03, 114.79it/s]Loading weights:  29%|██▉       | 156/536 [00:01<00:03, 122.80it/s]Loading weights:  32%|███▏      | 169/536 [00:01<00:03, 108.17it/s]Loading weights: 100%|██████████| 536/536 [00:01<00:00, 276.29it/s]
+[2] 类: AutoModelForImageTextToText（官方原样）
+[transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+[2] processor: use_fast=False（官方 slow 预处理）
+[2] cold_load 3.7s | eos [151645, 151643] | pad 151643
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+[3d] image_processor min_pixels=? max_pixels=? size=SizeDict(height=None, width=None, longest_edge=12845056, shortest_edge=3136, max_height=None, max_width=None, min_pixels=None, max_pixels=None)
+[3d] image_token_id=151655 placeholder数=1221 | ids形状=(1, 1251) | pixel=(4884, 1176)
+[3] preprocess 0.13s | keys ['input_ids', 'attention_mask', 'mm_token_type_ids', 'pixel_values', 'image_grid_thw']
+   raw ids 前30: [104236, 104002, 106816, 6567, 238, 255, 25807, 107889, 106300, 271, 111900, 6567, 110, 230, 30709, 100214, 220, 48888, 65197, 99, 72036, 226, 99668, 105805, 271, 95256, 99164, 115178, 100742, 104498] | 总数 1024 | top5 [(11, 47), (112803, 19), (65278, 19), (79095, 16), (69249, 16)]
+[rep1] wall 308.5s | 1024 tok | 输出 1525 字符 | 头: 助力双方交往 搭建友谊桥梁  本报记者 沈小晓 任 彦 黄培昭  身着中国传统民族服装的厄立特里亚青年依次登台表演中国民族舞、现代舞、扇子舞, 箭妙的姿赢得现场观众阵阵舞。这是日前厄立特里亚高等教育与研究院学院学子学院(以下简称“厄立特里亚
+   raw ids 前30: [104236, 104002, 106816, 6567, 238, 255, 25807, 107889, 106300, 271, 111900, 6567, 110, 230, 30709, 100214, 220, 48888, 65197, 99, 72036, 226, 99668, 105805, 271, 95256, 99164, 115178, 100742, 104498] | 总数 1024 | top5 [(11, 47), (112803, 19), (65278, 19), (79095, 16), (69249, 16)]
+[rep2] wall 308.3s | 1024 tok | 输出 1525 字符 | 头: 助力双方交往 搭建友谊桥梁  本报记者 沈小晓 任 彦 黄培昭  身着中国传统民族服装的厄立特里亚青年依次登台表演中国民族舞、现代舞、扇子舞, 箭妙的姿赢得现场观众阵阵舞。这是日前厄立特里亚高等教育与研究院学院学子学院(以下简称“厄立特里亚
+判据: 非空+长度=True | 两次一致=True → PASS

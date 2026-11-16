@@ -1,0 +1,59 @@
+[1] import 7.0s | torch 2.15.0+cpu
+D:\study\ai-jms\ep13-docparse\venvs\paddle\Lib\site-packages\transformers\configuration_utils.py:723: FutureWarning: `rope_scaling` is deprecated and will be removed in a future version. Set `rope_parameters` instead, with `rope_type` and `rope_theta` included.
+  warnings.warn(
+D:\study\ai-jms\ep13-docparse\venvs\paddle\Lib\site-packages\transformers\modeling_rope_utils.py:1164: FutureWarning: `rope_config_validation` is deprecated and has been removed. Its functionality has been moved to RotaryEmbeddingConfigMixin.validate_rope method. PreTrainedConfig inherits this class, so please call self.validate_rope() instead. Also, make sure to use the new rope_parameters syntax. You can call self.standardize_rope_params() in the meantime.
+  warnings.warn(
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='linear': {'mrope_section'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='linear': {'mrope_section'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='linear': {'mrope_section'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='linear': {'mrope_section'}
+[transformers] The `check_model_inputs` decorator is deprecated in favor of `merge_with_config_defaults`.
+Loading weights:   0%|          | 0/620 [00:00<?, ?it/s]Loading weights:   2%|▏         | 13/620 [00:00<00:04, 122.00it/s]Loading weights:   5%|▌         | 31/620 [00:00<00:03, 152.11it/s]Loading weights:   8%|▊         | 47/620 [00:00<00:04, 130.53it/s]Loading weights:  10%|▉         | 61/620 [00:00<00:04, 112.14it/s]Loading weights:  13%|█▎        | 81/620 [00:00<00:03, 137.94it/s]Loading weights:  15%|█▌        | 96/620 [00:00<00:03, 133.60it/s]Loading weights:  18%|█▊        | 114/620 [00:00<00:03, 146.79it/s]Loading weights:  21%|██        | 130/620 [00:00<00:03, 140.24it/s]Loading weights:  23%|██▎       | 145/620 [00:01<00:03, 132.78it/s]Loading weights:  26%|██▌       | 159/620 [00:01<00:03, 127.18it/s]Loading weights: 100%|██████████| 620/620 [00:01<00:00, 494.11it/s]
+[transformers] `PaddleOCRVLProcessor` defines `image_processor_class = 'AutoImageProcessor'`, which is deprecated. Register the correct mapping in `AutoImageProcessor` instead.
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='linear': {'mrope_section'}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='linear': {'mrope_section'}
+[2] cold_load 2.9s | eos [2] | pad 0
+[transformers] Please pass `return_numpy=True`, returning a PIL.Image.Image is deprecated.
+[3] preprocess 0.07s | keys ['input_ids', 'attention_mask', 'pixel_values', 'image_grid_thw']
+[transformers] The remote code model you are currently using seems to expect `cache_position`. This arg has been removed from the Transformers library, and will stop being created in `generate` even for remote code models in a future release. Please open a PR on the remote code hub repo to remove any usage of `cache_position`.
+Traceback (most recent call last):
+  File "D:\study\ai-jms\ep13-docparse\scripts\p0_vl_test.py", line 101, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\scripts\p0_vl_test.py", line 74, in main
+    out = model.generate(**dict(inputs), max_new_tokens=2048, do_sample=False,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\paddle\Lib\site-packages\torch\utils\_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\paddle\Lib\site-packages\transformers\generation\utils.py", line 3000, in generate
+    result = decoding_method(
+             ^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\paddle\Lib\site-packages\transformers\generation\utils.py", line 3200, in _sample
+    outputs = self._prefill(
+              ^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\paddle\Lib\site-packages\transformers\generation\utils.py", line 4312, in _prefill
+    return self(**model_inputs, return_dict=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\paddle\Lib\site-packages\torch\nn\modules\module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\paddle\Lib\site-packages\torch\nn\modules\module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\models\.cache\huggingface\modules\transformers_modules\PaddleOCR_hyphen_VL_hyphen_1_dot_6\a40e64640a6909c0\modeling_paddleocr_vl.py", line 2265, in forward
+    outputs = self.model(
+              ^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\paddle\Lib\site-packages\torch\nn\modules\module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\paddle\Lib\site-packages\torch\nn\modules\module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\paddle\Lib\site-packages\transformers\utils\generic.py", line 1081, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\models\.cache\huggingface\modules\transformers_modules\PaddleOCR_hyphen_VL_hyphen_1_dot_6\a40e64640a6909c0\modeling_paddleocr_vl.py", line 606, in forward
+    causal_mask = create_causal_mask(
+                  ^^^^^^^^^^^^^^^^^^^
+TypeError: create_causal_mask() got an unexpected keyword argument 'cache_position'

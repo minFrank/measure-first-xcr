@@ -1,0 +1,33 @@
+[1] import 4.70s | torch 2.15.0+cpu
+Loading weights:   0%|          | 0/752 [00:00<?, ?it/s]Loading weights:   6%|▌         | 44/752 [00:00<00:01, 437.41it/s]Loading weights:  12%|█▏        | 88/752 [00:00<00:01, 420.21it/s]Loading weights:  17%|█▋        | 131/752 [00:00<00:01, 393.82it/s]Loading weights:  23%|██▎       | 171/752 [00:00<00:01, 377.16it/s]Loading weights:  28%|██▊       | 210/752 [00:00<00:01, 380.78it/s]Loading weights:  33%|███▎      | 249/752 [00:00<00:01, 373.33it/s]Loading weights:  38%|███▊      | 287/752 [00:00<00:01, 364.56it/s]Loading weights:  43%|████▎     | 324/752 [00:01<00:03, 141.63it/s]Loading weights:  51%|█████▏    | 387/752 [00:01<00:01, 211.07it/s]Loading weights:  59%|█████▊    | 441/752 [00:01<00:01, 265.93it/s]Loading weights:  64%|██████▍   | 485/752 [00:01<00:00, 298.21it/s]Loading weights:  71%|███████   | 535/752 [00:01<00:00, 340.95it/s]Loading weights:  78%|███████▊  | 587/752 [00:01<00:00, 370.83it/s]Loading weights:  85%|████████▍ | 637/752 [00:02<00:00, 390.52it/s]Loading weights:  92%|█████████▏| 689/752 [00:02<00:00, 415.97it/s]Loading weights:  98%|█████████▊| 735/752 [00:02<00:00, 405.62it/s]Loading weights: 100%|██████████| 752/752 [00:02<00:00, 309.60it/s]
+[2] cold_load 8.0s | peak_rss 6374 MB
+[3] preprocess_inputs 0.05s | ids (1, 468) | pixel (1792, 768) | grid (1, 3)
+Traceback (most recent call last):
+  File "D:\study\ai-jms\ep13-docparse\scripts\p0_oxr_singlepage.py", line 93, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\scripts\p0_oxr_singlepage.py", line 67, in main
+    out = model.generate(
+          ^^^^^^^^^^^^^^^
+  File "D:\models\.cache\huggingface\modules\transformers_modules\OXR_hyphen_1_dot_0\8214571538357e86\modeling_oxr.py", line 979, in generate
+    inputs_embeds = self.merge_multimodal(
+                    ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\models\.cache\huggingface\modules\transformers_modules\OXR_hyphen_1_dot_0\8214571538357e86\modeling_oxr.py", line 882, in merge_multimodal
+    visual_indicator_embeds = self.vte(self.indicator_token_indices).to(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\oxr\Lib\site-packages\torch\nn\modules\module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\oxr\Lib\site-packages\torch\nn\modules\module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\models\.cache\huggingface\modules\transformers_modules\OXR_hyphen_1_dot_0\8214571538357e86\modeling_oxr.py", line 651, in forward
+    return super().forward(visual_tokens)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\oxr\Lib\site-packages\torch\nn\modules\sparse.py", line 189, in forward
+    return F.embedding(
+           ^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\oxr\Lib\site-packages\torch\nn\functional.py", line 2621, in embedding
+    return torch.embedding(weight, input, padding_idx, scale_grad_by_freq, sparse)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: index out of range in self

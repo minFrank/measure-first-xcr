@@ -1,0 +1,67 @@
+[1] import 21.6s | torch 2.15.0+cpu
+[2] ImageTextToText 失败（Unrecognized configuration class <class 'transformers_modules.dots_dot_ocr.5e34309b9a28466c.configur）→ CausalLM
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+Loading weights:   0%|          | 0/643 [00:00<?, ?it/s]Loading weights:   1%|▏         | 9/643 [00:00<00:10, 58.78it/s]Loading weights:   2%|▏         | 15/643 [00:00<00:14, 42.30it/s]Loading weights:   3%|▎         | 20/643 [00:00<00:13, 44.75it/s]Loading weights:   4%|▍         | 25/643 [00:00<00:15, 39.00it/s]Loading weights:   6%|▌         | 40/643 [00:00<00:09, 65.41it/s]Loading weights:   7%|▋         | 47/643 [00:00<00:09, 64.89it/s]Loading weights:   8%|▊         | 54/643 [00:01<00:11, 52.83it/s]Loading weights:   9%|▉         | 60/643 [00:01<00:12, 44.92it/s]Loading weights:  10%|█         | 65/643 [00:01<00:15, 37.57it/s]Loading weights:  11%|█         | 70/643 [00:01<00:14, 38.75it/s]Loading weights:  12%|█▏        | 75/643 [00:01<00:16, 34.36it/s]Loading weights:  13%|█▎        | 82/643 [00:01<00:13, 41.56it/s]Loading weights:  14%|█▎        | 87/643 [00:01<00:13, 41.87it/s]Loading weights:  14%|█▍        | 92/643 [00:02<00:15, 36.14it/s]Loading weights:  15%|█▍        | 96/643 [00:02<00:15, 35.69it/s]Loading weights:  16%|█▌        | 100/643 [00:02<00:18, 29.89it/s]Loading weights:  16%|█▌        | 104/643 [00:02<00:17, 30.76it/s]Loading weights:  17%|█▋        | 109/643 [00:02<00:15, 35.10it/s]Loading weights:  18%|█▊        | 113/643 [00:02<00:20, 25.70it/s]Loading weights:  19%|█▊        | 119/643 [00:03<00:16, 31.61it/s]Loading weights:  19%|█▉        | 123/643 [00:03<00:18, 28.29it/s]Loading weights:  20%|██        | 131/643 [00:03<00:14, 35.16it/s]Loading weights:  21%|██▏       | 137/643 [00:03<00:12, 39.47it/s]Loading weights:  22%|██▏       | 143/643 [00:03<00:11, 43.89it/s]Loading weights:  23%|██▎       | 148/643 [00:03<00:13, 38.01it/s]Loading weights:  24%|██▍       | 154/643 [00:03<00:12, 39.70it/s]Loading weights:  25%|██▍       | 159/643 [00:04<00:13, 34.92it/s]Loading weights:  25%|██▌       | 163/643 [00:04<00:13, 34.49it/s]Loading weights:  26%|██▌       | 167/643 [00:04<00:13, 34.64it/s]Loading weights:  27%|██▋       | 171/643 [00:04<00:16, 28.20it/s]Loading weights:  28%|██▊       | 177/643 [00:04<00:14, 32.00it/s]Loading weights:  28%|██▊       | 181/643 [00:04<00:15, 30.38it/s]Loading weights:  29%|██▉       | 189/643 [00:04<00:11, 39.06it/s]Loading weights:  30%|███       | 194/643 [00:05<00:11, 37.49it/s]Loading weights:  31%|███▏      | 201/643 [00:05<00:10, 43.97it/s]Loading weights:  32%|███▏      | 207/643 [00:05<00:09, 45.21it/s]Loading weights:  33%|███▎      | 212/643 [00:05<00:09, 44.00it/s]Loading weights: 100%|██████████| 643/643 [00:05<00:00, 116.89it/s]
+[transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+[2] processor: use_fast=False（官方 slow 预处理）
+[2] cold_load 8.7s | eos [151643, 151673] | pad 151680
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+[3d] image_processor min_pixels=? max_pixels=? size=SizeDict(height=None, width=None, longest_edge=11289600, shortest_edge=3136, max_height=None, max_width=None, min_pixels=None, max_pixels=None)
+[3d] image_token_id=151665 placeholder数=1221 | ids形状=(1, 1436) | pixel=(4884, 588)
+[3] preprocess 0.17s | keys ['input_ids', 'attention_mask', 'mm_token_type_ids', 'pixel_values', 'image_grid_thw']
+Traceback (most recent call last):
+  File "D:\study\ai-jms\ep13-docparse\scripts\p0_vl_test.py", line 170, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\scripts\p0_vl_test.py", line 136, in main
+    out = model.generate(**_in, max_new_tokens=MAXTOK, do_sample=False, use_cache=True,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\dots\Lib\site-packages\torch\utils\_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\dots\Lib\site-packages\transformers\generation\utils.py", line 2797, in generate
+    self._validate_model_kwargs(model_kwargs.copy())
+  File "D:\study\ai-jms\ep13-docparse\venvs\dots\Lib\site-packages\transformers\generation\utils.py", line 1957, in _validate_model_kwargs
+    raise ValueError(
+ValueError: The following `model_kwargs` are not used by the model: ['mm_token_type_ids'] (note: typos in the generate arguments will also show up in this list)

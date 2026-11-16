@@ -1,0 +1,17 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Traceback (most recent call last):
+  File "D:\study\ai-jms\ep13-docparse\scripts\p0_dots_revive.py", line 64, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\scripts\p0_dots_revive.py", line 22, in main
+    model = AutoModelForCausalLM.from_pretrained(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\dots\Lib\site-packages\transformers\models\auto\auto_factory.py", line 389, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\dots\Lib\site-packages\transformers\modeling_utils.py", line 4194, in from_pretrained
+    device_map = check_and_set_device_map(device_map)  # warn, error and fix the device map
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\dots\Lib\site-packages\transformers\integrations\accelerate.py", line 139, in check_and_set_device_map
+    raise ValueError(
+ValueError: Using a `device_map`, `tp_plan`, `torch.device` context manager or setting `torch.set_default_device(device)` requires `accelerate`. You can install it with `pip install accelerate`

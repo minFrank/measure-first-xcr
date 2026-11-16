@@ -1,0 +1,61 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+Loading weights:   0%|          | 0/643 [00:00<?, ?it/s]Loading weights:   1%|          | 6/643 [00:00<00:17, 35.60it/s]Loading weights:   2%|▏         | 12/643 [00:00<00:13, 46.78it/s]Loading weights:   3%|▎         | 17/643 [00:00<00:16, 37.21it/s]Loading weights:   3%|▎         | 22/643 [00:00<00:15, 40.98it/s]Loading weights:   4%|▍         | 27/643 [00:00<00:19, 30.82it/s]Loading weights:   5%|▌         | 33/643 [00:00<00:16, 37.20it/s]Loading weights:   6%|▌         | 39/643 [00:01<00:14, 41.17it/s]Loading weights:   7%|▋         | 44/643 [00:01<00:15, 38.56it/s]Loading weights:   8%|▊         | 49/643 [00:01<00:17, 33.14it/s]Loading weights:   8%|▊         | 53/643 [00:01<00:18, 31.82it/s]Loading weights:   9%|▉         | 57/643 [00:01<00:17, 33.16it/s]Loading weights:   9%|▉         | 61/643 [00:01<00:16, 34.75it/s]Loading weights:  11%|█         | 68/643 [00:01<00:13, 41.38it/s]Loading weights:  11%|█▏        | 73/643 [00:01<00:13, 43.03it/s]Loading weights:  13%|█▎        | 82/643 [00:02<00:10, 52.09it/s]Loading weights:  14%|█▍        | 90/643 [00:02<00:09, 56.44it/s]Loading weights:  15%|█▍        | 96/643 [00:02<00:10, 54.24it/s]Loading weights:  16%|█▌        | 102/643 [00:02<00:10, 53.97it/s]Loading weights:  17%|█▋        | 108/643 [00:02<00:10, 51.36it/s]Loading weights:  18%|█▊        | 114/643 [00:02<00:10, 51.59it/s]Loading weights:  19%|█▊        | 120/643 [00:02<00:13, 37.85it/s]Loading weights:  19%|█▉        | 125/643 [00:03<00:12, 40.14it/s]Loading weights:  20%|██        | 131/643 [00:03<00:11, 44.58it/s]Loading weights:  21%|██        | 136/643 [00:03<00:12, 40.17it/s]Loading weights: 100%|██████████| 643/643 [00:03<00:00, 193.75it/s]
+[load] 7.2s
+[prep] keys: ['input_ids', 'attention_mask', 'mm_token_type_ids', 'pixel_values', 'image_grid_thw'] | ids (1, 2861)
+Traceback (most recent call last):
+  File "D:\study\ai-jms\ep13-docparse\scripts\p0_dots_revive.py", line 64, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\scripts\p0_dots_revive.py", line 44, in main
+    gen_ids = model.generate(**inputs, max_new_tokens=MAXTOK, do_sample=False, use_cache=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\dots\Lib\site-packages\torch\utils\_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\dots\Lib\site-packages\transformers\generation\utils.py", line 2797, in generate
+    self._validate_model_kwargs(model_kwargs.copy())
+  File "D:\study\ai-jms\ep13-docparse\venvs\dots\Lib\site-packages\transformers\generation\utils.py", line 1957, in _validate_model_kwargs
+    raise ValueError(
+ValueError: The following `model_kwargs` are not used by the model: ['mm_token_type_ids'] (note: typos in the generate arguments will also show up in this list)

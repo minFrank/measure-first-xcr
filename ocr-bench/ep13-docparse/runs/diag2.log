@@ -1,0 +1,83 @@
+Loading weights:   0%|          | 0/752 [00:00<?, ?it/s]Loading weights:   1%|▏         | 11/752 [00:00<00:07, 102.30it/s]Loading weights:   4%|▍         | 31/752 [00:00<00:04, 154.82it/s]Loading weights:   6%|▋         | 48/752 [00:00<00:04, 152.70it/s]Loading weights:   9%|▉         | 70/752 [00:00<00:03, 170.52it/s]Loading weights:  12%|█▏        | 88/752 [00:01<00:10, 63.70it/s] Loading weights:  14%|█▍        | 104/752 [00:01<00:08, 78.23it/s]Loading weights:  16%|█▌        | 119/752 [00:01<00:07, 88.20it/s]Loading weights:  18%|█▊        | 133/752 [00:01<00:06, 92.45it/s]Loading weights:  19%|█▉        | 146/752 [00:01<00:06, 96.17it/s]Loading weights:  21%|██        | 158/752 [00:01<00:06, 96.61it/s]Loading weights:  23%|██▎       | 170/752 [00:01<00:06, 92.28it/s]Loading weights: 100%|██████████| 752/752 [00:01<00:00, 411.20it/s]
+input_ids: (1, 2288) dtype torch.int64 | min -302 max 151645
+负 id 种类: [-302, -301, -300] 共 2270
+pixel: ((9072, 768), torch.float32) | grid: ((1, 3), torch.int64) tensor([[  1, 108,  84]])
+wte: (151936, 1024) torch.bfloat16
+① 文本 embed OK: (1, 2288, 1024)
+vte: (65536, 1024) torch.bfloat16
+indicator_token_indices: [0, 0, 0, 0]
+② indicator embed OK: (4, 1024)
+Traceback (most recent call last):
+  File "D:\study\ai-jms\ep13-docparse\scripts\p0_oxr_diag.py", line 66, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\scripts\p0_oxr_diag.py", line 48, in main
+    vt = model.visual_tokenizer(pixel_values, grid_thws)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\oxr\Lib\site-packages\torch\nn\modules\module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\oxr\Lib\site-packages\torch\nn\modules\module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\models\.cache\huggingface\modules\transformers_modules\OXR_hyphen_1_dot_0\8214571538357e86\modeling_oxr.py", line 777, in forward
+    features = self._encode(pixel_values, grid_thws)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\models\.cache\huggingface\modules\transformers_modules\OXR_hyphen_1_dot_0\8214571538357e86\modeling_oxr.py", line 680, in _encode
+    output = self.vit(pixel_values, grid_thws, output_hidden_states=True, return_dict=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\oxr\Lib\site-packages\torch\nn\modules\module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\oxr\Lib\site-packages\torch\nn\modules\module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\models\.cache\huggingface\modules\transformers_modules\OXR_hyphen_1_dot_0\8214571538357e86\modeling_oxr.py", line 636, in forward
+    return self.vision_model(
+           ^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\oxr\Lib\site-packages\torch\nn\modules\module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\oxr\Lib\site-packages\torch\nn\modules\module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\models\.cache\huggingface\modules\transformers_modules\OXR_hyphen_1_dot_0\8214571538357e86\modeling_oxr.py", line 579, in forward
+    last_hidden_state, hidden_states = self.encoder(hidden_states, grid_thws, output_hidden_states)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\oxr\Lib\site-packages\torch\nn\modules\module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\oxr\Lib\site-packages\torch\nn\modules\module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\models\.cache\huggingface\modules\transformers_modules\OXR_hyphen_1_dot_0\8214571538357e86\modeling_oxr.py", line 536, in forward
+    hidden_states = block(hidden_states, cu_seqlens_tmp, position_embeddings)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\oxr\Lib\site-packages\torch\nn\modules\module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\oxr\Lib\site-packages\torch\nn\modules\module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\models\.cache\huggingface\modules\transformers_modules\OXR_hyphen_1_dot_0\8214571538357e86\modeling_oxr.py", line 357, in forward
+    hidden_states = self.self_attn(
+                    ^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\oxr\Lib\site-packages\torch\nn\modules\module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\oxr\Lib\site-packages\torch\nn\modules\module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\models\.cache\huggingface\modules\transformers_modules\OXR_hyphen_1_dot_0\8214571538357e86\modeling_oxr.py", line 267, in forward
+    keys = self.k_proj(hidden_states)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\oxr\Lib\site-packages\torch\nn\modules\module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\oxr\Lib\site-packages\torch\nn\modules\module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\oxr\Lib\site-packages\torch\nn\modules\linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: [enforce fail at alloc_cpu.cpp:117] data. DefaultCPUAllocator: not enough memory: you tried to allocate 20901888 bytes.

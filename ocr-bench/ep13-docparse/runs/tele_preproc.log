@@ -1,0 +1,3 @@
+D:\study\ai-jms\ep13-docparse\venvs\tele\Lib\site-packages\fitz\__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+[preproc] 官方链完成 → D:/study/ai-jms/ep13-docparse/runs/tele_official_preproc.png | 尺寸 (4234, 3800)（原 (1524, 1368)）

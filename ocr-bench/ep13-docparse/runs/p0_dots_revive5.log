@@ -1,0 +1,51 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+Loading weights:   0%|          | 0/643 [00:00<?, ?it/s]Loading weights:   1%|          | 8/643 [00:00<00:08, 79.16it/s]Loading weights:   2%|▏         | 16/643 [00:00<00:08, 78.01it/s]Loading weights:   4%|▎         | 24/643 [00:00<00:10, 61.67it/s]Loading weights:   5%|▍         | 31/643 [00:00<00:10, 56.09it/s]Loading weights:   6%|▌         | 37/643 [00:00<00:11, 53.02it/s]Loading weights:   7%|▋         | 43/643 [00:00<00:11, 51.55it/s]Loading weights:   8%|▊         | 49/643 [00:00<00:11, 51.47it/s]Loading weights:   9%|▊         | 55/643 [00:00<00:11, 51.81it/s]Loading weights:   9%|▉         | 61/643 [00:01<00:11, 51.84it/s]Loading weights:  10%|█         | 67/643 [00:01<00:12, 45.16it/s]Loading weights:  11%|█         | 72/643 [00:01<00:13, 43.62it/s]Loading weights:  13%|█▎        | 83/643 [00:01<00:09, 59.38it/s]Loading weights:  14%|█▍        | 90/643 [00:01<00:11, 49.75it/s]Loading weights:  15%|█▌        | 97/643 [00:01<00:10, 54.18it/s]Loading weights:  16%|█▌        | 103/643 [00:02<00:12, 44.56it/s]Loading weights:  17%|█▋        | 109/643 [00:02<00:14, 37.08it/s]Loading weights:  19%|█▉        | 125/643 [00:02<00:08, 58.32it/s]Loading weights:  21%|██        | 132/643 [00:02<00:09, 53.46it/s]Loading weights:  22%|██▏       | 139/643 [00:02<00:09, 55.69it/s]Loading weights:  23%|██▎       | 147/643 [00:02<00:08, 59.43it/s]Loading weights:  24%|██▍       | 154/643 [00:02<00:08, 55.94it/s]Loading weights:  25%|██▌       | 162/643 [00:03<00:08, 56.30it/s]Loading weights:  26%|██▋       | 170/643 [00:03<00:08, 59.02it/s]Loading weights:  38%|███▊      | 247/643 [00:03<00:01, 231.53it/s]Loading weights: 100%|██████████| 643/643 [00:03<00:00, 196.03it/s]
+[load] 4.8s
+[prep] keys: ['input_ids', 'attention_mask', 'mm_token_type_ids', 'pixel_values', 'image_grid_thw'] | ids (1, 2861)
+[filter] 剔除: ['mm_token_type_ids']
+[transformers] Both `max_new_tokens` (=2048) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+   raw ids 前40: [151673] | 总数 1 | top8 [(151673, 1)]
+[rep1] wall 158.3s | 0 字符 | 头: 
+[transformers] Both `max_new_tokens` (=2048) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)

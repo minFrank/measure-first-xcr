@@ -1,0 +1,17 @@
+[1] import 7.5s | torch 2.15.0+cpu
+Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights:   8%|▊         | 36/473 [00:00<00:01, 328.54it/s]Loading weights:  15%|█▍        | 69/473 [00:00<00:01, 329.35it/s]Loading weights:  22%|██▏       | 102/473 [00:00<00:01, 276.94it/s]Loading weights:  28%|██▊       | 131/473 [00:00<00:01, 275.17it/s]Loading weights:  34%|███▎      | 159/473 [00:00<00:01, 250.57it/s]Loading weights:  40%|███▉      | 187/473 [00:00<00:01, 246.46it/s]Loading weights:  45%|████▌     | 213/473 [00:00<00:01, 241.61it/s]Loading weights:  51%|█████     | 240/473 [00:00<00:00, 239.08it/s]Loading weights:  58%|█████▊    | 272/473 [00:01<00:00, 257.37it/s]Loading weights:  63%|██████▎   | 298/473 [00:01<00:00, 248.29it/s]Loading weights:  69%|██████▉   | 328/473 [00:01<00:00, 256.29it/s]Loading weights:  85%|████████▍ | 402/473 [00:01<00:00, 391.80it/s]Loading weights:  97%|█████████▋| 460/473 [00:01<00:00, 426.63it/s]Loading weights: 100%|██████████| 473/473 [00:01<00:00, 313.24it/s]
+[2] 类: AutoModelForImageTextToText（官方原样）
+[2] cold_load 4.6s | eos [248046] | pad 248044
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+[3d] image_processor min_pixels=? max_pixels=? size=SizeDict(height=None, width=None, longest_edge=16777216, shortest_edge=65536, max_height=None, max_width=None, min_pixels=None, max_pixels=None)
+[3d] image_token_id=248056 placeholder数=957 | ids形状=(1, 1029) | pixel=(3828, 1536)
+[3] preprocess 0.13s | keys ['input_ids', 'attention_mask', 'mm_token_type_ids', 'pixel_values', 'image_grid_thw']
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+   raw ids 前30: [2, 220, 108692, 99152, 104562, 220, 104177, 109472, 104619, 271, 125599, 220, 101122, 95872, 97861, 220, 96088, 103025, 220, 96726, 96687, 100321, 271, 123581, 122957, 98025, 101734, 95726, 107845, 96165] | 总数 1024 | top5 [(3709, 61), (1710, 31), (107845, 26), (271, 22), (96328, 18)]
+[rep1] wall 243.4s | 1024 tok | 输出 1719 字符 | 头: # 助力双方交往 搭建友谊桥梁  本报记者 沈小晓 任彦 黄培瑜  身着中国传统民族服装的厄立特里亚青年依次登台表演中国民族舞、现代舞、扇子舞等，曼妙的舞姿赢得现场观众齐声掌声。这是日前厄立特里亚高等教育与研究院孔子学院（以下简称“厄特孔院
+   raw ids 前30: [2, 220, 108692, 99152, 104562, 220, 104177, 109472, 104619, 271, 125599, 220, 101122, 95872, 97861, 220, 96088, 103025, 220, 96726, 96687, 100321, 271, 123581, 122957, 98025, 101734, 95726, 107845, 96165] | 总数 1024 | top5 [(3709, 61), (1710, 31), (107845, 26), (271, 22), (96328, 18)]
+[rep2] wall 239.9s | 1024 tok | 输出 1719 字符 | 头: # 助力双方交往 搭建友谊桥梁  本报记者 沈小晓 任彦 黄培瑜  身着中国传统民族服装的厄立特里亚青年依次登台表演中国民族舞、现代舞、扇子舞等，曼妙的舞姿赢得现场观众齐声掌声。这是日前厄立特里亚高等教育与研究院孔子学院（以下简称“厄特孔院
+判据: 非空+长度=True | 两次一致=True → PASS

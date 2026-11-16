@@ -1,0 +1,77 @@
+[1] import 7.8s | torch 2.15.0+cpu
+[2] ImageTextToText 失败（Unrecognized configuration class <class 'transformers_modules.dots_dot_ocr.5e34309b9a28466c.configur）→ CausalLM
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+flash attention not available! fallback to eager implementation 
+Loading weights:   0%|          | 0/643 [00:00<?, ?it/s]Loading weights:   1%|          | 7/643 [00:00<00:12, 52.51it/s]Loading weights:   2%|▏         | 13/643 [00:00<00:13, 48.05it/s]Loading weights:   3%|▎         | 18/643 [00:00<00:15, 41.50it/s]Loading weights:   4%|▎         | 23/643 [00:00<00:15, 39.15it/s]Loading weights:   5%|▍         | 32/643 [00:00<00:12, 50.64it/s]Loading weights:   6%|▌         | 39/643 [00:00<00:11, 53.35it/s]Loading weights:   7%|▋         | 47/643 [00:00<00:10, 57.21it/s]Loading weights:   8%|▊         | 53/643 [00:01<00:10, 54.08it/s]Loading weights:   9%|▉         | 59/643 [00:01<00:10, 53.38it/s]Loading weights:  10%|█         | 65/643 [00:01<00:11, 48.77it/s]Loading weights:  11%|█         | 70/643 [00:01<00:11, 48.17it/s]Loading weights:  12%|█▏        | 77/643 [00:01<00:10, 52.89it/s]Loading weights:  13%|█▎        | 83/643 [00:01<00:12, 44.22it/s]Loading weights:  14%|█▎        | 88/643 [00:01<00:16, 34.17it/s]Loading weights:  15%|█▌        | 98/643 [00:02<00:11, 46.42it/s]Loading weights:  16%|█▌        | 104/643 [00:02<00:11, 48.50it/s]Loading weights:  17%|█▋        | 112/643 [00:02<00:09, 55.19it/s]Loading weights:  19%|█▊        | 119/643 [00:02<00:10, 48.83it/s]Loading weights:  19%|█▉        | 125/643 [00:02<00:12, 41.18it/s]Loading weights:  20%|██        | 130/643 [00:02<00:13, 38.04it/s]Loading weights:  21%|██        | 135/643 [00:03<00:14, 35.06it/s]Loading weights:  22%|██▏       | 139/643 [00:03<00:15, 31.51it/s]Loading weights:  22%|██▏       | 143/643 [00:03<00:18, 26.55it/s]Loading weights:  23%|██▎       | 147/643 [00:03<00:17, 28.81it/s]Loading weights:  23%|██▎       | 151/643 [00:03<00:16, 30.14it/s]Loading weights:  24%|██▍       | 156/643 [00:03<00:14, 33.89it/s]Loading weights:  25%|██▍       | 160/643 [00:03<00:16, 29.66it/s]Loading weights: 100%|██████████| 643/643 [00:03<00:00, 162.88it/s]
+[transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+[2] processor: use_fast=False（官方 slow 预处理）
+[2] cold_load 6.7s | eos [151643, 151673] | pad 151680
+[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
+[3d] image_processor min_pixels=? max_pixels=? size=SizeDict(height=None, width=None, longest_edge=11289600, shortest_edge=3136, max_height=None, max_width=None, min_pixels=None, max_pixels=None)
+[3d] image_token_id=151665 placeholder数=1221 | ids形状=(1, 1436) | pixel=(4884, 588)
+[3] preprocess 0.13s | keys ['input_ids', 'attention_mask', 'mm_token_type_ids', 'pixel_values', 'image_grid_thw']
+   过滤多余键(与transformers校验一致): ['mm_token_type_ids']
+[transformers] Both `max_new_tokens` (=2048) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+Traceback (most recent call last):
+  File "D:\study\ai-jms\ep13-docparse\scripts\p0_vl_test.py", line 178, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\scripts\p0_vl_test.py", line 144, in main
+    out = model.generate(**_in, max_new_tokens=MAXTOK, do_sample=False, use_cache=True,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\dots\Lib\site-packages\torch\utils\_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\dots\Lib\site-packages\transformers\generation\utils.py", line 3000, in generate
+    result = decoding_method(
+             ^^^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\dots\Lib\site-packages\transformers\generation\utils.py", line 3200, in _sample
+    outputs = self._prefill(
+              ^^^^^^^^^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\venvs\dots\Lib\site-packages\transformers\generation\utils.py", line 4306, in _prefill
+    model_inputs = self.prepare_inputs_for_generation(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\models\.cache\huggingface\modules\transformers_modules\dots_dot_ocr\156b756cf27da9ee\modeling_dots_ocr.py", line 128, in prepare_inputs_for_generation
+    if cache_position[0] == 0:
+       ~~~~~~~~~~~~~~^^^
+TypeError: 'NoneType' object is not subscriptable

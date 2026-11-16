@@ -3,5 +3,4 @@ __pycache__/
 .venv/
 *.bak*
 _out/
-archive/
 .idea/

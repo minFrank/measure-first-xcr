@@ -1,0 +1,18 @@
+[1] import 3.85s | torch 2.15.0+cpu
+Loading weights:   0%|          | 0/752 [00:00<?, ?it/s]Loading weights:   5%|▍         | 34/752 [00:00<00:02, 295.54it/s]Loading weights:   9%|▊         | 64/752 [00:00<00:02, 285.14it/s]Loading weights:  12%|█▏        | 93/752 [00:00<00:02, 271.97it/s]Loading weights:  16%|█▌        | 121/752 [00:00<00:02, 272.85it/s]Loading weights:  20%|█▉        | 149/752 [00:00<00:02, 265.69it/s]Loading weights:  24%|██▎       | 177/752 [00:00<00:02, 262.64it/s]Loading weights:  27%|██▋       | 204/752 [00:00<00:02, 258.89it/s]Loading weights:  31%|███       | 230/752 [00:00<00:02, 254.94it/s]Loading weights:  34%|███▍      | 258/752 [00:00<00:01, 254.04it/s]Loading weights:  39%|███▊      | 290/752 [00:01<00:01, 273.22it/s]Loading weights:  42%|████▏     | 318/752 [00:02<00:08, 49.40it/s] Loading weights:  50%|█████     | 379/752 [00:02<00:04, 88.67it/s]Loading weights:  55%|█████▌    | 415/752 [00:02<00:02, 112.37it/s]Loading weights:  60%|█████▉    | 448/752 [00:03<00:02, 136.60it/s]Loading weights:  64%|██████▍   | 481/752 [00:03<00:01, 159.46it/s]Loading weights:  68%|██████▊   | 514/752 [00:03<00:01, 187.03it/s]Loading weights:  73%|███████▎  | 546/752 [00:03<00:00, 206.81it/s]Loading weights:  77%|███████▋  | 577/752 [00:03<00:00, 218.02it/s]Loading weights:  81%|████████  | 606/752 [00:03<00:00, 232.88it/s]Loading weights:  84%|████████▍ | 635/752 [00:03<00:00, 222.55it/s]Loading weights:  88%|████████▊ | 662/752 [00:03<00:00, 220.61it/s]Loading weights:  91%|█████████▏| 688/752 [00:03<00:00, 226.54it/s]Loading weights:  96%|█████████▌| 720/752 [00:04<00:00, 233.60it/s]Loading weights:  99%|█████████▉| 745/752 [00:04<00:00, 134.07it/s]Loading weights: 100%|██████████| 752/752 [00:04<00:00, 164.18it/s]
+[2] cold_load 10.4s | peak_rss 6304 MB
+[3] preprocessor: {'image_mean': [0.5, 0.5, 0.5], 'image_std': [0.5, 0.5, 0.5], 'size': {'height': 512, 'width': 512}}
+Traceback (most recent call last):
+  File "D:\study\ai-jms\ep13-docparse\scripts\p0_oxr_singlepage.py", line 115, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "D:\study\ai-jms\ep13-docparse\scripts\p0_oxr_singlepage.py", line 88, in main
+    out = model.generate(
+          ^^^^^^^^^^^^^^^
+  File "D:\models\.cache\huggingface\modules\transformers_modules\OXR_hyphen_1_dot_0\8214571538357e86\modeling_oxr.py", line 978, in generate
+    attention_mask = torch.ne(inputs, self.text_tokenizer.pad_token_id).to(device=inputs.device)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: ne() received an invalid combination of arguments - got (NoneType, int), but expected one of:
+ * (Tensor input, Tensor other, *, Tensor out = None)
+ * (Tensor input, Number other, *, Tensor out = None)
+
