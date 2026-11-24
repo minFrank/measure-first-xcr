@@ -1,11 +1,11 @@
 ---
 name: PaddleOCR
-owner: TODO(待核)
-license: TODO(待核)
-license_evidence: TODO(读 LICENSE 正文后填路径)
-weights_ref: TODO(指向 MANIFEST 的路径+sha256)
-star_at: TODO(建卡时 GitHub 星数)
-lineage: TODO(补技术路线)
+owner: PaddlePaddle
+license: Apache-2.0
+license_evidence: kb/engines/_evidence/paddleocr-repo-license.txt (sha256:0082c9fd16a1)
+weights_ref: ep12 manifest_paddleocr.json（引擎与权重清单）+ site-packages
+star_at: 93081（2026-11-24 GitHub API）
+lineage: PP-OCR 流水线（DB 检测 + CRNN/SVTR 识别），非 VLM
 first_tested: 2026-10-23
 last_tested: 2026-10-26
 ---

@@ -1,0 +1,28 @@
+# ovis_ocr2 许可证据
+
+来源类型: local
+来源: D:\models\models\ocr\ep13-docparse\OvisOCR2\LICENSE
+获取时间: 2026-11-24
+
+## 正文摘录
+
+```
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+   1. Definitions.
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+```
+
+## 判定说明
+
+LICENSE 正文为 Apache License 2.0 标准全文
+
+摘录 sha256: `eb10056fff8f3a10b2ba977c410c9ab11bc9c95ff9b592d0f85c133039d20691`

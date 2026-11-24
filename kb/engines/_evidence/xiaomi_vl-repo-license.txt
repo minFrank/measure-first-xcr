@@ -1,0 +1,17 @@
+# xiaomi_vl 许可证据
+
+来源类型: web
+来源: https://github.com/XiaomiMiMo/MiMo-VL
+获取时间: 2026-11-24
+
+## 正文摘录
+
+```
+GitHub API license.spdx_id=Apache-2.0；HF 权重页需另核
+```
+
+## 判定说明
+
+GitHub API license.spdx_id=Apache-2.0；HF 权重页需另核
+
+摘录 sha256: `f21d5ad64d7b41975954b3df6f5beed1c0e9f521b6f866a81dd0f711c5aa6ff5`

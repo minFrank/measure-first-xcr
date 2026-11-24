@@ -1,11 +1,11 @@
 ---
 name: Surya OCR 2.5
-owner: TODO(待核)
-license: TODO(待核)
-license_evidence: TODO(读 LICENSE 正文后填路径)
-weights_ref: TODO(指向 MANIFEST 的路径+sha256)
-star_at: TODO(建卡时 GitHub 星数)
-lineage: TODO(技术路线)
+owner: datalab-to（Datalab）
+license: 代码 Apache-2.0 / 权重 AI PUBS OPEN RAIL-M（MODIFIED）
+license_evidence: kb/engines/_evidence/surya_2_5-weights-license.txt (sha256:7062ba99fc24)
+weights_ref: D:\models\models\ocr\ep13-docparse\surya-ocr-2.5（权重自带 LICENSE）
+star_at: 21616（2026-11-24 GitHub API，代码仓库）
+lineage: VLM 系文档 OCR（surya-ocr-2.5）
 first_tested: 2026-11-10
 last_tested: 2026-11-10
 ---

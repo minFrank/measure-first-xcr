@@ -1,0 +1,17 @@
+# simdpaddleocr 许可证据
+
+来源类型: web
+来源: https://github.com/PaddlePaddle/PaddleOCR
+获取时间: 2026-11-24
+
+## 正文摘录
+
+```
+本机 SIMD 构建，模型与许可以 PaddleOCR 为准
+```
+
+## 判定说明
+
+本机 SIMD 构建，模型与许可以 PaddleOCR 为准
+
+摘录 sha256: `06489fb356661f90ad3feeaf8c6c24607acc6d175bc832cdd0dfb049bbcfad16`

@@ -1,0 +1,17 @@
+# rapidocrlite-medium 许可证据
+
+来源类型: web
+来源: https://github.com/RapidAI/RapidOCR
+获取时间: 2026-11-24
+
+## 正文摘录
+
+```
+同属 RapidOCR 仓库，Apache-2.0
+```
+
+## 判定说明
+
+同属 RapidOCR 仓库，Apache-2.0
+
+摘录 sha256: `69d997c9acae33f0cd076856f45abdbc1236900f9b362ce17b5cfb2659f1c354`

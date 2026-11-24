@@ -1,0 +1,17 @@
+# rapidocr 许可证据
+
+来源类型: web
+来源: https://github.com/RapidAI/RapidOCR
+获取时间: 2026-11-24
+
+## 正文摘录
+
+```
+已读 LICENSE 正文：Copyright (c) 2021 RapidOCR Authors，Apache License 2.0
+```
+
+## 判定说明
+
+已读 LICENSE 正文：Copyright (c) 2021 RapidOCR Authors，Apache License 2.0
+
+摘录 sha256: `010c48558e7518cbc50025e70bd6efc4721ca54853884321750331fa57f8d2e6`

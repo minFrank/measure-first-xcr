@@ -1,11 +1,11 @@
 ---
 name: OXR-Doc
-owner: TODO(待核)
-license: TODO(待核)
-license_evidence: TODO(读 LICENSE 正文后填路径)
-weights_ref: TODO(指向 MANIFEST 的路径+sha256)
-star_at: TODO(建卡时 GitHub 星数)
-lineage: TODO(技术路线)
+owner: SoMarkAI（LICENSE 署名为 SoMark Team）
+license: Apache-2.0（GitHub 标为 Other/NOASSERTION，以权重 LICENSE 正文为准）
+license_evidence: kb/engines/_evidence/oxr-weights-license.txt (sha256:e8501e5af653)
+weights_ref: D:\models\models\ocr\ep13-docparse\OXR-1.0
+star_at: 3627（2026-11-24 GitHub API，SoMarkAI/OXR）
+lineage: 文档解析（版面 D-FINE + OXR 识别）
 first_tested: 2026-11-10
 last_tested: 2026-11-10
 ---

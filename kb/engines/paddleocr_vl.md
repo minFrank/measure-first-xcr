@@ -1,11 +1,11 @@
 ---
 name: PaddleOCR-VL
-owner: TODO(待核)
-license: TODO(待核)
-license_evidence: TODO(读 LICENSE 正文后填路径)
-weights_ref: TODO(指向 MANIFEST 的路径+sha256)
-star_at: TODO(建卡时 GitHub 星数)
-lineage: TODO(技术路线)
+owner: PaddlePaddle
+license: Apache-2.0
+license_evidence: kb/engines/_evidence/paddleocr_vl-weights-license.txt (sha256:42c37932204b)
+weights_ref: D:\models\models\ocr\ep13-docparse\PaddleOCR-VL-1.6
+star_at: PaddleOCR-VL 无独立仓库；同族 PaddleOCR 93081（2026-11-24）
+lineage: VLM（PaddleOCR-VL）
 first_tested: 2026-11-10
 last_tested: 2026-11-10
 ---

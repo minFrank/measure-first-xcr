@@ -1,0 +1,28 @@
+# oxr 许可证据
+
+来源类型: local
+来源: D:\models\models\ocr\ep13-docparse\OXR-1.0\LICENSE
+获取时间: 2026-11-24
+
+## 正文摘录
+
+```
+# OXR License
+Copyright (c) 2026 SoMark Team
+OXR is licensed under the Apache License, Version 2.0, subject to the
+additional terms below. These additional terms take precedence in the event
+of a conflict; otherwise, Apache License 2.0 applies.
+## 1. Commercial License and Thresholds
+Commercial use of OXR and its Derivative Works is permitted without a
+separate commercial license only while you and your Affiliates, on a
+consolidated basis, do not exceed either of the following thresholds:
+(a) USD 2,000,000 in Total Funding; or
+(b) USD 2,000,000 in Annual Revenue.
+If either threshold is exceeded, you must obtain a separate commercial
+```
+
+## 判定说明
+
+LICENSE 首行 'Copyright (c) 2026 SoMark Team'，正文声明 Apache-2.0
+
+摘录 sha256: `e8501e5af653137e6aadf563e9744324e1d41652539a5fdcccdcfe0f8923cd0e`

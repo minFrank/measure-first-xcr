@@ -1,11 +1,11 @@
 ---
 name: RapidOCR（lite-medium 档）
-owner: TODO(待核)
-license: TODO(待核)
-license_evidence: TODO(读 LICENSE 正文后填路径)
-weights_ref: TODO(指向 MANIFEST 的路径+sha256)
-star_at: TODO(建卡时 GitHub 星数)
-lineage: TODO(技术路线)
+owner: RapidAI
+license: Apache-2.0
+license_evidence: kb/engines/_evidence/rapidocrlite-medium-repo-license.txt (sha256:69d997c9acae)
+weights_ref: ep12 manifest_rapidocrlite_medium.json
+star_at: （同 RapidOCR 仓库）
+lineage: RapidOCR 家族的 lite-medium 档（同族不同模型档位）
 first_tested: 2026-10-26
 last_tested: 2026-10-26
 ---

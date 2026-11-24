@@ -1,0 +1,17 @@
+# gotocr 许可证据
+
+来源类型: web
+来源: https://github.com/Ucas-HaoranWei/GOT-OCR2.0
+获取时间: 2026-11-24
+
+## 正文摘录
+
+```
+高风险：main 分支无 LICENSE（raw 404），API license=null；ep11 README 的 Apache-2.0 声明来自第三方转换仓库，未获上游确认
+```
+
+## 判定说明
+
+高风险：main 分支无 LICENSE（raw 404），API license=null；ep11 README 的 Apache-2.0 声明来自第三方转换仓库，未获上游确认
+
+摘录 sha256: `23e4c55f05e0458a4084d538b82f1a2e731dd098f7d73633abe186df9836efde`

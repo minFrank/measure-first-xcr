@@ -1,0 +1,17 @@
+# monkey_rec 许可证据
+
+来源类型: web
+来源: https://github.com/Yuliang-Liu/MonkeyOCR
+获取时间: 2026-11-24
+
+## 正文摘录
+
+```
+GitHub API license.spdx_id=Apache-2.0
+```
+
+## 判定说明
+
+GitHub API license.spdx_id=Apache-2.0
+
+摘录 sha256: `d3238768c97a0e3219077d99cd2b770cdfac973f400d33621b35f3540354a0d7`

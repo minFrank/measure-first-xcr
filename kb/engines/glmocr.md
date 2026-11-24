@@ -1,11 +1,11 @@
 ---
 name: GLM-OCR
-owner: TODO(待核)
-license: TODO(待核)
-license_evidence: TODO(读 LICENSE 正文后填路径)
-weights_ref: TODO(指向 MANIFEST 的路径+sha256)
-star_at: TODO(建卡时 GitHub 星数)
-lineage: TODO(技术路线)
+owner: zai-org（智谱）
+license: Apache-2.0
+license_evidence: kb/engines/_evidence/glmocr-repo-license.txt (sha256:5be8fe0979b2)
+weights_ref: HF zai-org/GLM-OCR 权重；本地哈希未记录
+star_at: 7606（2026-11-24 GitHub API）
+lineage: VLM（GLM 系）文档 OCR
 first_tested: 2026-10-26
 last_tested: 2026-10-26
 ---

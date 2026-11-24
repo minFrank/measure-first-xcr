@@ -12,3 +12,14 @@
 - 新建：`kb/leaderboard.json`，按期分榜（跨期样本集不同，不做总排名）
 - 新建：`scripts/kb_lint.py`、`scripts/kb_init_engines.py`、`scripts/kb_leaderboard.py`
 - lint：通过 7 / 警告 14 / 失败 0；警告全部是待核的许可与权重字段
+## 2026-11-24（K1 许可核实）
+
+- 14 个引擎档案补齐 owner / license / license_evidence / weights_ref / star_at / lineage
+- 证据落盘 `kb/engines/_evidence/`（含来源、获取时间、正文摘录、摘录 sha256）
+- 新增 `scripts/kb_fill_licenses.py`（只写有证据的值）
+- 新增 `kb/engines/_evidence/SUMMARY.md`：许可分布 + 三个风险点
+- 关键发现：
+  - gotocr（GOT-OCR2.0）上游无 LICENSE（raw 404 + API null），按"未声明"处理
+  - surya_2_5 权重为 AI PUBS OPEN RAIL-M（代码才是 Apache-2.0）
+  - oxr 仓库 GitHub 标记 Other/NOASSERTION，以权重 LICENSE 正文（Apache-2.0）为准
+- lint：21 通过 / 0 警告 / 0 失败

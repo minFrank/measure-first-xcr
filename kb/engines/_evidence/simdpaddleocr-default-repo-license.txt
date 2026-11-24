@@ -1,0 +1,17 @@
+# simdpaddleocr-default 许可证据
+
+来源类型: web
+来源: https://github.com/PaddlePaddle/PaddleOCR
+获取时间: 2026-11-24
+
+## 正文摘录
+
+```
+同 simdpaddleocr
+```
+
+## 判定说明
+
+同 simdpaddleocr
+
+摘录 sha256: `06b2d8c77f61de1e18d77334d5a9449aa254930a57580f146115cd52ea42a417`

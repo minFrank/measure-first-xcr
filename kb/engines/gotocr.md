@@ -1,11 +1,11 @@
 ---
 name: GOT-OCR2.0
-owner: TODO(待核)
-license: TODO(待核)
-license_evidence: TODO(读 LICENSE 正文后填路径)
-weights_ref: TODO(指向 MANIFEST 的路径+sha256)
-star_at: TODO(建卡时 GitHub 星数)
-lineage: TODO(补技术路线)
+owner: Ucas-HaoranWei（GOT-OCR2.0）
+license: 未声明（上游仓库无 LICENSE）
+license_evidence: kb/engines/_evidence/gotocr-repo-license.txt (sha256:23e4c55f05e0)
+weights_ref: ep11 走第三方 CPU 转换仓库 RufusRubin777/GOT-OCR2_0_CPU
+star_at: 8227（2026-11-24 GitHub API）
+lineage: VLM（GOT-OCR2.0）
 first_tested: 2026-10-23
 last_tested: 2026-10-23
 ---

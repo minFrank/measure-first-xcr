@@ -1,11 +1,11 @@
 ---
 name: EasyOCR
-owner: TODO(待核)
-license: TODO(待核)
-license_evidence: TODO(读 LICENSE 正文后填路径)
-weights_ref: TODO(指向 MANIFEST 的路径+sha256)
-star_at: TODO(建卡时 GitHub 星数)
-lineage: TODO(补技术路线)
+owner: JaidedAI
+license: Apache-2.0
+license_evidence: kb/engines/_evidence/easyocr-repo-license.txt (sha256:0e0a10464810)
+weights_ref: pip 包 easyocr（site-packages），权重随包下载；sha256 未逐文件记录
+star_at: 30163（2026-11-24 GitHub API）
+lineage: CRNN 系（检测 CRAFT + 识别 CRNN/CTC），非 VLM
 first_tested: 2026-10-26
 last_tested: 2026-10-26
 ---

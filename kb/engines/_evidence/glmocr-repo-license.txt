@@ -1,0 +1,17 @@
+# glmocr 许可证据
+
+来源类型: web
+来源: https://github.com/zai-org/GLM-OCR
+获取时间: 2026-11-24
+
+## 正文摘录
+
+```
+GitHub API license.spdx_id=Apache-2.0
+```
+
+## 判定说明
+
+GitHub API license.spdx_id=Apache-2.0
+
+摘录 sha256: `5be8fe0979b2f07882e7c17577d25107de4e29ddaf1ce0e445b2e2b5cad0e4c6`

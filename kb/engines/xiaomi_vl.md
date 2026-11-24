@@ -1,11 +1,11 @@
 ---
 name: Xiaomi MiMo-VL
-owner: TODO(待核)
-license: TODO(待核)
-license_evidence: TODO(读 LICENSE 正文后填路径)
-weights_ref: TODO(指向 MANIFEST 的路径+sha256)
-star_at: TODO(建卡时 GitHub 星数)
-lineage: TODO(技术路线)
+owner: XiaomiMiMo
+license: Apache-2.0
+license_evidence: kb/engines/_evidence/xiaomi_vl-repo-license.txt (sha256:f21d5ad64d7b)
+weights_ref: D:\models\models\ocr\ep13-docparse\XiaomiMiMo-VL-7B
+star_at: 651（2026-11-24 GitHub API）
+lineage: VLM（MiMo-VL 7B）
 first_tested: 2026-11-10
 last_tested: 2026-11-10
 ---

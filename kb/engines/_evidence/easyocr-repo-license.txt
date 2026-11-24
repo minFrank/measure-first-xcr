@@ -1,0 +1,17 @@
+# easyocr 许可证据
+
+来源类型: web
+来源: https://github.com/JaidedAI/EasyOCR
+获取时间: 2026-11-24
+
+## 正文摘录
+
+```
+GitHub API license.spdx_id=Apache-2.0；LICENSE 正文按 Apache-2.0 标准条款
+```
+
+## 判定说明
+
+GitHub API license.spdx_id=Apache-2.0；LICENSE 正文按 Apache-2.0 标准条款
+
+摘录 sha256: `0e0a104648104d37c2b5d342a8af35dae6137c267b86e693d627302a5bfa9527`

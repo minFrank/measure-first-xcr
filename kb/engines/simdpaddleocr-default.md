@@ -1,11 +1,11 @@
 ---
 name: SimdPaddleOCR（default 档）
-owner: TODO(待核)
-license: TODO(待核)
-license_evidence: TODO(读 LICENSE 正文后填路径)
-weights_ref: TODO(指向 MANIFEST 的路径+sha256)
-star_at: TODO(建卡时 GitHub 星数)
-lineage: TODO(技术路线)
+owner: PaddlePaddle（上游模型）/ 本机 SIMD 构建
+license: Apache-2.0（继承上游）
+license_evidence: kb/engines/_evidence/simdpaddleocr-default-repo-license.txt (sha256:06b2d8c77f61)
+weights_ref: ep12 simd-test 默认档构建 + PaddleOCR 权重
+star_at: （同 PaddleOCR 93081）
+lineage: PaddleOCR 模型的 SIMD 默认档构建（非独立模型）
 first_tested: 2026-10-26
 last_tested: 2026-10-26
 ---

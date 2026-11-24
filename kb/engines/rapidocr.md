@@ -1,11 +1,11 @@
 ---
 name: RapidOCR
-owner: TODO(待核)
-license: TODO(待核)
-license_evidence: TODO(读 LICENSE 正文后填路径)
-weights_ref: TODO(指向 MANIFEST 的路径+sha256)
-star_at: TODO(建卡时 GitHub 星数)
-lineage: TODO(补技术路线)
+owner: RapidAI
+license: Apache-2.0
+license_evidence: kb/engines/_evidence/rapidocr-repo-license.txt (sha256:010c48558e75)
+weights_ref: ep12 manifest_rapidocrlite.json（同族清单）；ep11 走 pip 包
+star_at: （见仓库，建卡时未记录）
+lineage: PaddleOCR 模型 + ONNXRuntime 推理（RapidOCR 家族）
 first_tested: 2026-10-23
 last_tested: 2026-10-23
 ---

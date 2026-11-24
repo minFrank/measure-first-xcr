@@ -1,0 +1,17 @@
+# paddleocr 许可证据
+
+来源类型: web
+来源: https://github.com/PaddlePaddle/PaddleOCR
+获取时间: 2026-11-24
+
+## 正文摘录
+
+```
+GitHub API license.spdx_id=Apache-2.0
+```
+
+## 判定说明
+
+GitHub API license.spdx_id=Apache-2.0
+
+摘录 sha256: `0082c9fd16a12e3d8519df49e42e646aa42312170489fb0ad5733fb9aff8707f`

@@ -14,7 +14,7 @@
 
 | 实体 | 目录 | 数量 | 状态 |
 |---|---|---|---|
-| K1 引擎档案 | `kb/engines/` | 14 | 成绩已聚合；许可/权重/星数**待核** |
+| K1 引擎档案 | `kb/engines/` | 14 | 成绩已聚合；许可/权重/星数**已核实**（见 `_evidence/SUMMARY.md`） |
 | K2 判据版本 | `kb/criteria/` | 1（cer-v1@1） | 已建档；`cer_main`/`cer_ws` 定义待补 |
 | K3 动向卡 | `kb/trends/` | 0 | 待建 |
 | K4 榜单 | `kb/leaderboard.json` | 3 期分榜 | 按期分榜，不做跨期总排名 |
@@ -32,7 +32,7 @@
 ## 当前 lint
 
 ```
-通过 7 · 警告 14 · 失败 0
+通过 21 · 警告 0 · 失败 0
 ```
 
 14 条警告均为"待核字段"（owner/license/license_evidence/weights_ref/star_at/lineage），

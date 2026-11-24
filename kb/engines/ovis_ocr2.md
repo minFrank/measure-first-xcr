@@ -1,11 +1,11 @@
 ---
 name: OvisOCR2
-owner: TODO(待核)
-license: TODO(待核)
-license_evidence: TODO(读 LICENSE 正文后填路径)
-weights_ref: TODO(指向 MANIFEST 的路径+sha256)
-star_at: TODO(建卡时 GitHub 星数)
-lineage: TODO(技术路线)
+owner: ATH-MaaS（HF: ATH-MaaS/OvisOCR2）
+license: Apache-2.0
+license_evidence: kb/engines/_evidence/ovis_ocr2-weights-license.txt (sha256:eb10056fff8f)
+weights_ref: D:\models\models\ocr\ep13-docparse\OvisOCR2
+star_at: 不适用（HF 模型，无 GitHub 仓库；2026-11-24）
+lineage: VLM（Ovis 系）OCR
 first_tested: 2026-11-10
 last_tested: 2026-11-10
 ---
