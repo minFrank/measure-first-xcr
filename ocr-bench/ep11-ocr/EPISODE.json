@@ -1,0 +1,23 @@
+{
+ "episode": "ep11",
+ "title": "OCR 首期实测（3 引擎 · 14 样本 · 冷/热启动）",
+ "date": "2026-10-23",
+ "criteria_ref": "cer-v1@1",
+ "spec_version": "legacy-ep11",
+ "source": {
+  "file": "D:\\study\\ai-jms\\ai-jms-small-llm-builder\\ep11-ocr\\result.json",
+  "sha256": "03d48e366e447310de4610b576247f245ed85552bcd689fbe9d1031c373aa5ef"
+ },
+ "counts": {
+  "cells": 98,
+  "engines": 3,
+  "samples": 14,
+  "skipped": 0
+ },
+ "notes": [
+  "由 migrate_ep11_ep12.py 自动迁移：只搬运既有数字，缺失字段为 null",
+  "ep11 无逐次明细（reps=[]），只有 n/min/median/max/spread_pct",
+  "层（layer）与 sample_sha 在源头未记录，未臆造"
+ ],
+ "migrated_at": "2026-11-24 08:35:15"
+}

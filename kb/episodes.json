@@ -1,3 +1,26 @@
 {
-  "episodes": []
+    "ep12-ocr2":  {
+                      "ep":  "ep12",
+                      "title":  "OCR 第二期实测（6 引擎 · 26 样本）",
+                      "date":  "2026-10-26",
+                      "criteria_ref":  "cer-v1@1",
+                      "published":  false,
+                      "article_url":  ""
+                  },
+    "ep13-docparse":  {
+                          "ep":  "ep13",
+                          "title":  "文档解析·专用模型 8 引擎",
+                          "date":  "2026-11-10",
+                          "criteria_ref":  "cer-v1@1",
+                          "published":  false,
+                          "article_url":  ""
+                      },
+    "ep11-ocr":  {
+                     "ep":  "ep11",
+                     "title":  "OCR 首期实测（3 引擎 · 14 样本 · 冷/热启动）",
+                     "date":  "2026-10-23",
+                     "criteria_ref":  "cer-v1@1",
+                     "published":  false,
+                     "article_url":  ""
+                 }
 }

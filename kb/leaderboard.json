@@ -1,4 +1,178 @@
 {
-  "criteria_versions": [],
-  "entries": []
+ "schema": 1,
+ "generated_by": "scripts/kb_leaderboard.py",
+ "generated_at": "2026-11-24 08:36:17",
+ "criteria_note": "只有 criteria_ref 相同的期理论上可合榜；本文件按期分榜，不做跨期总排名",
+ "boards": [
+  {
+   "episode": "ep11",
+   "date": "2026-10-23",
+   "criteria_ref": "cer-v1@1",
+   "samples": 14,
+   "ranked_by": "cer_median（升序，越低越好）",
+   "order_note": "同期内排序；跨期不合并见文件尾 notes",
+   "rows": [
+    {
+     "engine": "gotocr",
+     "cells": 16,
+     "cells_ok": 15,
+     "samples": 7,
+     "cer_median": 0.0,
+     "wall_median_s": 227.6639,
+     "peak_rss_mb_median": 4857.4
+    },
+    {
+     "engine": "paddleocr",
+     "cells": 26,
+     "cells_ok": 26,
+     "samples": 14,
+     "cer_median": 0.013726,
+     "wall_median_s": 45.28655,
+     "peak_rss_mb_median": 1406.05
+    },
+    {
+     "engine": "rapidocr",
+     "cells": 56,
+     "cells_ok": 56,
+     "samples": 14,
+     "cer_median": 0.088887,
+     "wall_median_s": 4.338,
+     "peak_rss_mb_median": 368.35
+    }
+   ]
+  },
+  {
+   "episode": "ep12",
+   "date": "2026-10-26",
+   "criteria_ref": "cer-v1@1",
+   "samples": 26,
+   "ranked_by": "cer_median（升序，越低越好）",
+   "order_note": "同期内排序；跨期不合并见文件尾 notes",
+   "rows": [
+    {
+     "engine": "glmocr",
+     "cells": 26,
+     "cells_ok": 25,
+     "samples": 26,
+     "cer_median": 0.0,
+     "wall_median_s": 52.6811,
+     "peak_rss_mb_median": 3360.6
+    },
+    {
+     "engine": "paddleocr",
+     "cells": 26,
+     "cells_ok": 26,
+     "samples": 26,
+     "cer_median": 0.035232,
+     "wall_median_s": 22.50965,
+     "peak_rss_mb_median": 1843.85
+    },
+    {
+     "engine": "simdpaddleocr-default",
+     "cells": 26,
+     "cells_ok": 26,
+     "samples": 26,
+     "cer_median": 0.039126,
+     "wall_median_s": 2.78645,
+     "peak_rss_mb_median": 744.95
+    },
+    {
+     "engine": "simdpaddleocr",
+     "cells": 26,
+     "cells_ok": 26,
+     "samples": 26,
+     "cer_median": 0.039126,
+     "wall_median_s": 2.9392,
+     "peak_rss_mb_median": 754.1
+    },
+    {
+     "engine": "rapidocrlite-medium",
+     "cells": 26,
+     "cells_ok": 26,
+     "samples": 26,
+     "cer_median": 0.040696,
+     "wall_median_s": 2.72875,
+     "peak_rss_mb_median": 688.4
+    },
+    {
+     "engine": "easyocr",
+     "cells": 26,
+     "cells_ok": 26,
+     "samples": 26,
+     "cer_median": 0.122778,
+     "wall_median_s": 4.7762,
+     "peak_rss_mb_median": 1463.95
+    }
+   ]
+  },
+  {
+   "episode": "ep13",
+   "date": "2026-11-10",
+   "criteria_ref": "cer-v1@1",
+   "samples": 36,
+   "ranked_by": "cer_median（升序，越低越好）",
+   "order_note": "同期内排序；跨期不合并见文件尾 notes",
+   "rows": [
+    {
+     "engine": "paddleocr_vl",
+     "cells": 33,
+     "cells_ok": 28,
+     "samples": 33,
+     "cer_median": 0.045483,
+     "wall_median_s": 48.6685,
+     "peak_rss_mb_median": null
+    },
+    {
+     "engine": "monkey_rec",
+     "cells": 26,
+     "cells_ok": 26,
+     "samples": 26,
+     "cer_median": 0.066377,
+     "wall_median_s": 100.3195,
+     "peak_rss_mb_median": null
+    },
+    {
+     "engine": "xiaomi_vl",
+     "cells": 26,
+     "cells_ok": 26,
+     "samples": 26,
+     "cer_median": 0.072175,
+     "wall_median_s": 66.766,
+     "peak_rss_mb_median": null
+    },
+    {
+     "engine": "surya_2_5",
+     "cells": 27,
+     "cells_ok": 26,
+     "samples": 27,
+     "cer_median": 0.076177,
+     "wall_median_s": 76.00825,
+     "peak_rss_mb_median": null
+    },
+    {
+     "engine": "ovis_ocr2",
+     "cells": 28,
+     "cells_ok": 26,
+     "samples": 28,
+     "cer_median": 0.086196,
+     "wall_median_s": 73.9185,
+     "peak_rss_mb_median": null
+    },
+    {
+     "engine": "oxr",
+     "cells": 26,
+     "cells_ok": 26,
+     "samples": 26,
+     "cer_median": 0.086653,
+     "wall_median_s": 118.173,
+     "peak_rss_mb_median": null
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "各期样本集不同，跨期混排无意义，故按期分榜",
+  "ep11/ep12 为迁移数据：无逐次明细，只有中位数，不得报置信区间",
+  "ep13 的 cells 含逐次 reps，可另算分布"
+ ]
 }

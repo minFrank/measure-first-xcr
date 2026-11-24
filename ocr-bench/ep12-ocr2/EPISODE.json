@@ -1,0 +1,26 @@
+{
+ "episode": "ep12",
+ "title": "OCR 第二期实测（6 引擎 · 26 样本）",
+ "date": "2026-10-26",
+ "criteria_ref": "cer-v1@1",
+ "spec_version": "legacy-ep12",
+ "source": {
+  "file": "D:\\study\\ai-jms\\ai-jms-small-llm-builder\\ep12-ocr2\\result_ep12.json",
+  "sha256": "8b86d49a897bcfdb4756ae159ddb58f745ff1e7f714201d6c99ab2f4cb589854"
+ },
+ "counts": {
+  "cells": 156,
+  "engines": 6,
+  "samples": 26,
+  "excluded_gt_incomplete": [
+   "book_02",
+   "skew_02"
+  ]
+ },
+ "notes": [
+  "由 migrate_ep11_ep12.py 自动迁移：只搬运既有数字，缺失字段为 null",
+  "源为汇总行（每 cell 一行），无逐次明细（reps=[]）",
+  "源标注 GT 不完整而排除的样本：['book_02', 'skew_02']"
+ ],
+ "migrated_at": "2026-11-24 08:35:15"
+}
