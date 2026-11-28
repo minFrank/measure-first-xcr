@@ -1,0 +1,7 @@
+{
+  "_comment": "评测环境锁（P1-2）——一期由 scripts/ 采集写入，纳入 EPISODE fingerprint",
+  "status": "placeholder",
+  "captured_by": "scripts/env_snapshot.py (to be added)",
+  "fields": ["cpu_model", "ram_gb", "os", "python_version", "deps_lockfile_sha", "engine_commit", "weights_sha", "quant", "batch", "threads", "warmup"],
+  "episodes": {}
+}
