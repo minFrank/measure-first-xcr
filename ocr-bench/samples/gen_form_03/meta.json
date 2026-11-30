@@ -1,0 +1,27 @@
+{
+ "sample_id": "gen_form_03",
+ "orig_id": "gen_form_03",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "5114c62156c3fb2045430314cb68f11bccbc6346dec5be6d0aae507a30cf9f3b",
+ "gt_sha256": "f8ea87635ff6bc02a8919d413658f9f31c4a938fb6b963c8024a2c17a5b64b99",
+ "scene": "form",
+ "attrs": [],
+ "note": "thin-scene backfill (variant)",
+ "source_detail": "PIL 场景模板生成（form · seed=201）",
+ "license": "自产",
+ "license_evidence": null,
+ "episode_refs": [],
+ "tag_basis": {
+  "pipeline": "generate"
+ },
+ "gen_params": {
+  "seed": 201
+ },
+ "migrated_at": "2026-11-28T20:53:58+08:00",
+ "source": "synthetic",
+ "publishable": true,
+ "created_at": "2026-11-28T20:53:58+08:00",
+ "batch_id": null
+}

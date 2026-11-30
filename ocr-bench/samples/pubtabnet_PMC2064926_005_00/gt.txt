@@ -1,0 +1,15 @@
+Condition
+Realistic low category
+Overestimators
+Underestimators
+Realistic high category
+QS
+16
+16.4
+17.2
+50.4
+SQ
+17.8
+15.2
+13.7
+53.3

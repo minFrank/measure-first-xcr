@@ -1,0 +1,35 @@
+Genetic regulators
+TFs
+Sigma factors
+Others
+Total
+Metabolic effector
+40
+0
+19
+59
+Effector related to metabolism (ion, PTS component)
+8
+0
+0
+8
+No effector
+2
+9
+2
+13
+Putative metabolic effector
+8
+0
+0
+8
+Unknown effector
+7
+0
+0
+7
+Total
+65
+9
+21
+95

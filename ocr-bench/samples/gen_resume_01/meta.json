@@ -1,0 +1,27 @@
+{
+ "sample_id": "gen_resume_01",
+ "orig_id": "gen_resume_01",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "2460954394d2250d726b0feb23e42bca84bbaf3ca341ec4012802a00dd8a07fe",
+ "gt_sha256": "60e97d6cb7b924c9be4679e192f86605851f7910bc1c4ea7825ebe52739492ef",
+ "scene": "resume",
+ "attrs": [],
+ "note": "thin-scene backfill",
+ "source_detail": "PIL 场景模板生成（resume）",
+ "license": "自产",
+ "license_evidence": null,
+ "episode_refs": [],
+ "tag_basis": {
+  "pipeline": "generate"
+ },
+ "gen_params": {
+  "seed": 7
+ },
+ "migrated_at": "2026-11-28T20:52:06+08:00",
+ "source": "synthetic",
+ "publishable": true,
+ "created_at": "2026-11-28T20:52:06+08:00",
+ "batch_id": null
+}

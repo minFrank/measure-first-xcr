@@ -1,0 +1,27 @@
+{
+ "sample_id": "thai_hand_0488",
+ "orig_id": "thai_hand_0488",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "a652b0c967fdf7330e17379c1c6fc931322e0b5729bed6c1c865f71ea944a4ec",
+ "gt_sha256": "7907d88350e39adb58c87cdaa971f0ca67293c218fdd6e5b5bee1cadb6866d1a",
+ "scene": "hand",
+ "attrs": [
+  "handwriting"
+ ],
+ "note": "thaiocrbench/hand",
+ "source": "external",
+ "source_detail": "",
+ "license": "ThaiOCRBench（scb10x · CC BY-SA 4.0）",
+ "license_evidence": "HF cardData.license: cc-by-sa-4.0（2026-11-28 api/datasets 核）",
+ "publishable": true,
+ "episode_refs": [],
+ "tag_basis": {
+  "pipeline": "import"
+ },
+ "gen_params": {},
+ "batch_id": "b-9c811ede2d",
+ "created_at": "2026-11-29T14:24:15+08:00",
+ "migrated_at": "2026-11-29T14:24:15+08:00"
+}

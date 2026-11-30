@@ -1,0 +1,28 @@
+Type of delay
+Mean
+SD
+Median
+IQR
+Min
+Max
+Patient delay
+55.3
+40.0
+59
+5-123
+5
+198
+Healthcare services delay
+76.5
+91.2
+45
+38-128
+0
+371
+Total diagnostic delay
+131.4
+94.3
+104
+17-187
+14
+401

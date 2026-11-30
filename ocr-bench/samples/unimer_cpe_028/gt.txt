@@ -1,0 +1,1 @@
+\begin{array} { r l } { L _ { \omega } u ( x ) } & { = \frac 1 { R ^ { 2 } } f ( \frac x R ) ( \psi ( x ) - \bar { \psi } ) + \frac 1 { R ^ { 2 } } f ( \frac x R ) \bar { \psi } } \\ & { = \frac 1 { R ^ { 2 } } \big [ f ( \frac x R ) L _ { \omega } \xi ( x ) + \frac 1 { 2 } \bar { a } _ { k } \partial _ { k k } \bar { u } ( \frac { x } { R } ) \big ] } \end{array}

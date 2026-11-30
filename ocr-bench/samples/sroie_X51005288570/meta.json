@@ -1,0 +1,36 @@
+{
+ "sample_id": "sroie_X51005288570",
+ "orig_id": "sroie_X51005288570",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "16d73b24ed0d802d0602efbb6d1f22e6002ce7a4fa585c3eb4c3cb7e86d6f69b",
+ "gt_sha256": "3f33ed47a137f2a0f66ea44ec5b81e922f63f512734c84a40243470a4a6742ae",
+ "scene": "invoice",
+ "attrs": [],
+ "note": "三方抓取：ICDAR2019-SROIE 扫描票据（收据/发票）",
+ "source_detail": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE rows API（split=test, offset=11）",
+ "license": "CC-BY-4.0",
+ "license_evidence": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE/resolve/main/LICENSE",
+ "episode_refs": [],
+ "tag_basis": {
+  "pipeline": "import"
+ },
+ "gen_params": {
+  "fetch": "hf-rows-api",
+  "split": "test",
+  "offset": 11,
+  "key": "X51005288570",
+  "entities": {
+   "company": "SECURE PARKING CORPORATION S/B",
+   "date": "23.03.18",
+   "address": "RIVERWALK VILLAGE BATU 3, JALAN IPOH 51200 KL.",
+   "total": "1.00"
+  }
+ },
+ "migrated_at": "2026-11-28T19:09:44+08:00",
+ "source": "external",
+ "publishable": true,
+ "created_at": "2026-11-28T19:09:44+08:00",
+ "batch_id": null
+}

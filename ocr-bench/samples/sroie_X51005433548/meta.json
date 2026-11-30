@@ -1,0 +1,36 @@
+{
+ "sample_id": "sroie_X51005433548",
+ "orig_id": "sroie_X51005433548",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "3bf83345933b15392ce6d467930ad881377051735046e277a9064cf38cddfab4",
+ "gt_sha256": "158ffb98c6621ba66a7043c008fd02749721be2afad0bd395268fc4664ca3be9",
+ "scene": "invoice",
+ "attrs": [],
+ "note": "三方抓取：ICDAR2019-SROIE 扫描票据（收据/发票）",
+ "source_detail": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE rows API（split=test, offset=22）",
+ "license": "CC-BY-4.0",
+ "license_evidence": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE/resolve/main/LICENSE",
+ "episode_refs": [],
+ "tag_basis": {
+  "pipeline": "import"
+ },
+ "gen_params": {
+  "fetch": "hf-rows-api",
+  "split": "test",
+  "offset": 22,
+  "key": "X51005433548",
+  "entities": {
+   "company": "PASAR MINI JIN SENG",
+   "date": "03/03/18",
+   "address": "379, JALAN PERMAS SATU, BANDAR BARU PERMAS JAYA 81750 PLENTONG, JOHOR.",
+   "total": "33.80"
+  }
+ },
+ "migrated_at": "2026-11-28T19:09:52+08:00",
+ "source": "external",
+ "publishable": true,
+ "created_at": "2026-11-28T19:09:52+08:00",
+ "batch_id": null
+}

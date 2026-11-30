@@ -1,0 +1,27 @@
+{
+ "sample_id": "gen_poster_01",
+ "orig_id": "gen_poster_01",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "c80d199862e8a8950968203d0280314d3c6908d48806a65728ee802e0832fe82",
+ "gt_sha256": "29cd121793c3823fefbc147f8a15eff25b949f233e9b7a88cc5bea1b7ba5fcde",
+ "scene": "poster",
+ "attrs": [],
+ "note": "thin-scene backfill",
+ "source_detail": "PIL 场景模板生成（poster）",
+ "license": "自产",
+ "license_evidence": null,
+ "episode_refs": [],
+ "tag_basis": {
+  "pipeline": "generate"
+ },
+ "gen_params": {
+  "seed": 7
+ },
+ "migrated_at": "2026-11-28T20:52:06+08:00",
+ "source": "synthetic",
+ "publishable": true,
+ "created_at": "2026-11-28T20:52:06+08:00",
+ "batch_id": null
+}

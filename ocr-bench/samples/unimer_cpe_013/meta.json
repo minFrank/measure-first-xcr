@@ -1,0 +1,25 @@
+{
+ "sample_id": "unimer_cpe_013",
+ "orig_id": "unimer_cpe_013",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "ced9f2ee7cb5759d7616a6a98140a8cdae8a996bf3dd708c4a0c197448dc13ad",
+ "gt_sha256": "4c4e1eb2869ebe4639016d57ca5a4852956f889d403a9383c11265306b7443f5",
+ "scene": "formula",
+ "attrs": [],
+ "note": "",
+ "source": "external",
+ "source_detail": "",
+ "license": "UniMER-Test（wanderkid/UniMER_Dataset · Apache-2.0）",
+ "license_evidence": "HF 数据集页 License: apache-2.0（2026-11-28 核）",
+ "publishable": true,
+ "episode_refs": [],
+ "tag_basis": {
+  "pipeline": "import"
+ },
+ "gen_params": {},
+ "batch_id": "b-a135162724",
+ "created_at": "2026-11-29T09:36:14+08:00",
+ "migrated_at": "2026-11-29T09:36:14+08:00"
+}

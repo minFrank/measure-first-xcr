@@ -1,0 +1,25 @@
+Prior Experience
+One
+Two
+Three or More
+Total
+High
+5
+6
+2
+13
+Medium-High/Medium
+4
+8
+5
+17
+Low/Very-Low
+3
+1
+2
+6
+Total
+12
+15
+9
+36

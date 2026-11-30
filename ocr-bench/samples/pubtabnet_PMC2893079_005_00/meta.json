@@ -1,0 +1,32 @@
+{
+ "sample_id": "pubtabnet_PMC2893079_005_00",
+ "orig_id": "pubtabnet_PMC2893079_005_00",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "0468015b3b396f58cb3465e7248d10107224e6ba51e1a0cfd8f280fd3c6a5fa4",
+ "gt_sha256": "c104093354d89f222ee945607d0c656785c8210a6f03a73a91ad1e77024cd0bd",
+ "scene": "table",
+ "attrs": [],
+ "note": "三方抓取：PubTabNet 科学文献表格",
+ "source_detail": "https://huggingface.co/datasets/docling-project/PubTabNet_OTSL rows API（split=train, offset=23）",
+ "license": "CDLA-Sharing-1.0",
+ "license_evidence": "ocr-bench/sources/evidence/cdla-sharing-1-0.html + pubtabnet_hf_card.md（2026-11-28 存证）",
+ "episode_refs": [],
+ "tag_basis": {
+  "pipeline": "import"
+ },
+ "gen_params": {
+  "fetch": "hf-rows-api",
+  "split": "train",
+  "offset": 23,
+  "filename": "PMC2893079_005_00.png",
+  "rows": 14,
+  "cols": 3
+ },
+ "migrated_at": "2026-11-28T19:13:20+08:00",
+ "source": "external",
+ "publishable": true,
+ "created_at": "2026-11-28T19:13:20+08:00",
+ "batch_id": null
+}

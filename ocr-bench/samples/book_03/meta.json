@@ -1,0 +1,30 @@
+{
+ "sample_id": "book_03",
+ "orig_id": "book_03",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "2bb2fe8fc18f72a9f65d3db4806f7340c977fc380079bbe464bc0607e8e41db4",
+ "gt_sha256": "bcdc469fd07a63f60387fe0845d4f60afd3065b82cb0f1de6b6a5e81a6edb7f7",
+ "scene": "book",
+ "attrs": [],
+ "note": "中文正文书页",
+ "source_detail": "合成版面（control/SOURCES.md 记载「合成版面」；GT 头标注实测样例）",
+ "license": "自产",
+ "license_evidence": "ocr-bench/ep13-docparse/control/SOURCES.md",
+ "episode_refs": [
+  "ep12",
+  "ep13"
+ ],
+ "tag_basis": {
+  "gt_text": "GT 文本内容判场景（skew/lc 与底图 GT 相同=属性变体）",
+  "vision": "vision 识别（2026-11-28，ep12 独有 7 张无 GT）",
+  "manifest": "ep13 samples/manifest.json category 字段",
+  "sources": "ep13 control/SOURCES.md 来源登记"
+ },
+ "migrated_at": "2026-11-28T18:46:26+08:00",
+ "source": "synthetic",
+ "publishable": true,
+ "created_at": "2026-11-28T18:46:26+08:00",
+ "batch_id": "b-migration-20261128"
+}

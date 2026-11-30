@@ -1,0 +1,36 @@
+{
+ "sample_id": "sroie_X51005361923",
+ "orig_id": "sroie_X51005361923",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "eb174c760f0282721e359bd14c9e27c4dc9c301fcadd7f33467ea0862803fd87",
+ "gt_sha256": "ebedce2846c84bbb654bbe1c01c725a7e031db030c305a9215982e20ebb18a76",
+ "scene": "invoice",
+ "attrs": [],
+ "note": "三方抓取：ICDAR2019-SROIE 扫描票据（收据/发票）",
+ "source_detail": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE rows API（split=test, offset=18）",
+ "license": "CC-BY-4.0",
+ "license_evidence": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE/resolve/main/LICENSE",
+ "episode_refs": [],
+ "tag_basis": {
+  "pipeline": "import"
+ },
+ "gen_params": {
+  "fetch": "hf-rows-api",
+  "split": "test",
+  "offset": 18,
+  "key": "X51005361923",
+  "entities": {
+   "company": "SWC ENTERPRISE SDN BHD",
+   "date": "02/01/2018",
+   "address": "8 & 10, JALAN IJOK PERMAI 1, PUSAT NIAGA IJOK PERMAI, 48000 IJOK, SELANGOR.",
+   "total": "4.20"
+  }
+ },
+ "migrated_at": "2026-11-28T19:09:49+08:00",
+ "source": "external",
+ "publishable": true,
+ "created_at": "2026-11-28T19:09:49+08:00",
+ "batch_id": null
+}

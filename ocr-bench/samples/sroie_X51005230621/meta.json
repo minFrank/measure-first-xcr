@@ -1,0 +1,36 @@
+{
+ "sample_id": "sroie_X51005230621",
+ "orig_id": "sroie_X51005230621",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "f5a330dc67d415d1727eaababdc2d716239e0e81387b5632506b431b41669de4",
+ "gt_sha256": "20d7a212f3b6fd2b38dc454144671d3280964a277465eda083f4a68915183c2c",
+ "scene": "invoice",
+ "attrs": [],
+ "note": "三方抓取：ICDAR2019-SROIE 扫描票据（收据/发票）",
+ "source_detail": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE rows API（split=test, offset=5）",
+ "license": "CC-BY-4.0",
+ "license_evidence": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE/resolve/main/LICENSE",
+ "episode_refs": [],
+ "tag_basis": {
+  "pipeline": "import"
+ },
+ "gen_params": {
+  "fetch": "hf-rows-api",
+  "split": "test",
+  "offset": 5,
+  "key": "X51005230621",
+  "entities": {
+   "company": "SIN LIANHAP SDN BHD",
+   "date": "05/02/2018",
+   "address": "LOT 13, JALAN IPOH, KG BATU 30, ULU YAM LAMA 44300 BTG KALI, SELANGOR.",
+   "total": "7.30"
+  }
+ },
+ "migrated_at": "2026-11-28T19:09:40+08:00",
+ "source": "external",
+ "publishable": true,
+ "created_at": "2026-11-28T19:09:40+08:00",
+ "batch_id": null
+}

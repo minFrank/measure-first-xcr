@@ -1,0 +1,71 @@
+Frequency
+Percent
+Cumulative percent
+Plants
+Prunus africana
+5
+9.8
+9.8
+Lippia kituiensis
+7
+13.7
+23.5
+Solanum aculeastrum
+10
+19.6
+43.1
+Syzygium cordatum
+9
+17.6
+60.8
+Spinacia oleracea
+11
+21.6
+82.4
+Ocimum lamiifolium
+9
+17.6
+100
+Total
+51
+100
+Bioactive compounds
+Saponins
+8
+15.7
+15.7
+Tannins
+9
+17.6
+33.3
+Flavonoids
+11
+21.6
+54.9
+Alkaloids
+10
+1.96
+74.5
+Glycosides
+8
+15.7
+90.2
+Terpenoids and steroids
+5
+9.8
+100
+Total
+51
+100
+Formulation
+Organic
+31
+60.8
+60.8
+Aqueous
+20
+39.2
+100
+Total
+51
+100

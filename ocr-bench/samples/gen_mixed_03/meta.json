@@ -1,0 +1,27 @@
+{
+ "sample_id": "gen_mixed_03",
+ "orig_id": "gen_mixed_03",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "a07f597cad6e3c266107f90a312d5f8123d2f0e7797607b56ff77611ebada25b",
+ "gt_sha256": "5653e70b968528af061af4f116902bb51d8e966231e2a56f2308685c78785ed0",
+ "scene": "mixed",
+ "attrs": [],
+ "note": "thin-scene backfill (variant)",
+ "source_detail": "PIL 场景模板生成（mixed · seed=201）",
+ "license": "自产",
+ "license_evidence": null,
+ "episode_refs": [],
+ "tag_basis": {
+  "pipeline": "generate"
+ },
+ "gen_params": {
+  "seed": 201
+ },
+ "migrated_at": "2026-11-28T20:53:58+08:00",
+ "source": "synthetic",
+ "publishable": true,
+ "created_at": "2026-11-28T20:53:58+08:00",
+ "batch_id": null
+}

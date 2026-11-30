@@ -1,0 +1,29 @@
+{
+ "sample_id": "resume_01",
+ "orig_id": "resume_01",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "12c0427cdbc026a8baabc6b3508406519428f7f80e8f1cf2286c0b11b8aa0206",
+ "gt_sha256": "ce05e42f3392a529ecb7e2e2124ceb9c9c9884ffcde89b7bffe558eca2b6b1e6",
+ "scene": "resume",
+ "attrs": [],
+ "note": "简历",
+ "source_detail": "本机合成（SOURCES.md）",
+ "license": "自产",
+ "license_evidence": "ocr-bench/ep13-docparse/control/SOURCES.md",
+ "episode_refs": [
+  "ep13"
+ ],
+ "tag_basis": {
+  "gt_text": "GT 文本内容判场景（skew/lc 与底图 GT 相同=属性变体）",
+  "vision": "vision 识别（2026-11-28，ep12 独有 7 张无 GT）",
+  "manifest": "ep13 samples/manifest.json category 字段",
+  "sources": "ep13 control/SOURCES.md 来源登记"
+ },
+ "migrated_at": "2026-11-28T18:46:26+08:00",
+ "source": "synthetic",
+ "publishable": true,
+ "created_at": "2026-11-28T18:46:26+08:00",
+ "batch_id": "b-migration-20261128"
+}

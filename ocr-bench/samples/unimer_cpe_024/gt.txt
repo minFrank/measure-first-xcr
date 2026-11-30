@@ -1,0 +1,1 @@
+\Omega _ { \varepsilon } ^ { 2 } = \big \{ ( x _ { 1 } , x _ { 2 } ) \in \Omega _ { \varepsilon } \big | x _ { 2 } \in \left[ \varepsilon ^ { 2 } , \, \alpha ^ { 2 } \right] \mathrm { ~ a n d ~ } x _ { 2 } \leqslant 2 \alpha | x _ { 1 } | - \alpha ^ { 2 } - 2 \varepsilon ( | x _ { 1 } | - \alpha ) \mathrm { ~ w h e n ~ } | x _ { 1 } | > \alpha - \varepsilon \big \} ,

@@ -1,0 +1,31 @@
+{
+ "sample_id": "lowres_02",
+ "orig_id": "lowres_02",
+ "img": "img.png",
+ "gt": null,
+ "gt_missing": true,
+ "sha256": "960123f0256f1e374bb87ed18d00eb7a0e70889d318d13ce1b8a9d5d9b82d7e1",
+ "gt_sha256": null,
+ "scene": "shot",
+ "attrs": [
+  "lowres"
+ ],
+ "note": "百度首页截图低清版",
+ "source_detail": "ep12 样本（ep12 无 SOURCES 登记；据内容推断，待核）",
+ "license": "待核",
+ "license_evidence": "ocr-bench/ep13-docparse/control/SOURCES.md",
+ "episode_refs": [
+  "ep12"
+ ],
+ "tag_basis": {
+  "gt_text": "GT 文本内容判场景（skew/lc 与底图 GT 相同=属性变体）",
+  "vision": "vision 识别（2026-11-28，ep12 独有 7 张无 GT）",
+  "manifest": "ep13 samples/manifest.json category 字段",
+  "sources": "ep13 control/SOURCES.md 来源登记"
+ },
+ "migrated_at": "2026-11-28T18:46:26+08:00",
+ "source": "external",
+ "publishable": false,
+ "created_at": "2026-11-28T18:46:26+08:00",
+ "batch_id": "b-migration-20261128"
+}

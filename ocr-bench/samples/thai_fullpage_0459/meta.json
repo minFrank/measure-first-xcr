@@ -1,0 +1,27 @@
+{
+ "sample_id": "thai_fullpage_0459",
+ "orig_id": "thai_fullpage_0459",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "beb605e6887836d0996ef09a0c1b39da849a40810c72f0de1f53c40b98f8cea1",
+ "gt_sha256": "e56b34a82beffe9b0b3d624495a841425d53405c363ca5199aeb65dc229603db",
+ "scene": "doc",
+ "attrs": [
+  "mixedlang"
+ ],
+ "note": "thaiocrbench/fullpage",
+ "source": "external",
+ "source_detail": "",
+ "license": "ThaiOCRBench（scb10x · CC BY-SA 4.0）",
+ "license_evidence": "HF cardData.license: cc-by-sa-4.0（2026-11-28 api/datasets 核）",
+ "publishable": true,
+ "episode_refs": [],
+ "tag_basis": {
+  "pipeline": "import"
+ },
+ "gen_params": {},
+ "batch_id": "b-baf6038d51",
+ "created_at": "2026-11-29T14:23:36+08:00",
+ "migrated_at": "2026-11-29T14:23:36+08:00"
+}

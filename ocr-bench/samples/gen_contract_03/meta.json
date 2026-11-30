@@ -1,0 +1,27 @@
+{
+ "sample_id": "gen_contract_03",
+ "orig_id": "gen_contract_03",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "54838172684fe46e548cb2aadef4600c6b90c39dac1b1767ba926882ccddd0d3",
+ "gt_sha256": "917a85ea57fa8e53d6bc45fd6d5e5215a9e8f7c62439802ecdc1649c9734d105",
+ "scene": "contract",
+ "attrs": [],
+ "note": "thin-scene backfill (variant)",
+ "source_detail": "PIL 场景模板生成（contract · seed=201）",
+ "license": "自产",
+ "license_evidence": null,
+ "episode_refs": [],
+ "tag_basis": {
+  "pipeline": "generate"
+ },
+ "gen_params": {
+  "seed": 201
+ },
+ "migrated_at": "2026-11-28T20:53:57+08:00",
+ "source": "synthetic",
+ "publishable": true,
+ "created_at": "2026-11-28T20:53:57+08:00",
+ "batch_id": null
+}

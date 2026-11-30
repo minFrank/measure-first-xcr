@@ -1,0 +1,119 @@
+Farm
+County
+Production
+Area (ha)
+Soil texture
+Temperaturea (°C)
+Precipitationa (mm)
+Egonsborg
+Skåne
+Crop production
+450
+Sandy loam, sandy clay loam
+8.5
+698
+Löderop
+Skåne
+Crop production, pig and beef
+165
+Loam, sandy loam
+8.0
+734
+Norregård
+Skåne
+Crop production
+90
+Loam, sandy loam
+8.2
+783
+Södervidinge
+Halland
+Crop production, vegetables
+135
+Loam, sandy loam
+8.5
+741
+Västraby
+Skåne
+Crop production and dairy
+650
+Sandy clay loam, clay loam
+8.4
+725
+Bottorp
+Kalmar
+Crop production and chickens
+411
+Sandy clay loam, clay loam
+7.6
+565
+Stenastorp
+Halland
+Crop production
+58
+Sandy loam
+7.6
+1026
+Fårdala
+Västra Götaland
+Crop production and dairy
+160
+Sandy loam, loam
+6.2
+785
+Badene
+Västra Götaland
+Crop production and pigs
+237
+Silty clay, clay
+6.9
+688
+Broby
+Östergötland
+Crop production and hens
+320
+Sandy loam, clay loam
+6.8
+603
+Bäcken
+Västra Götaland
+Crop production and pigs
+670
+Silty clay loam, silty clay
+6.9
+777
+Hidinge
+Örebro
+Crop production and pigs
+180
+Silty clay, silty clay loam
+6.0
+784
+Wiggeby
+Stockholm
+Crop production
+600
+Clay, clay loam
+6.9
+586
+Hacksta
+Uppsala
+Crop production and grazing animals
+350
+Clay, silty clay
+6.5
+586
+Tisby
+Uppsala
+Crop production
+168
+Silty clay, clay
+6.4
+611
+Hovgården
+Dalarna
+Crop production, pigs and beef
+330
+Silt loam, silt
+5.3
+670

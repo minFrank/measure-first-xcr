@@ -1,0 +1,36 @@
+{
+ "sample_id": "sroie_X51005268408",
+ "orig_id": "sroie_X51005268408",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "7cc9159d158ecaf6b4ce6591e59023cabb74c2e3c15c738ddb8911b31aa2c866",
+ "gt_sha256": "2b5615197f8e1c8bb5249a28a70b47fdb4873098b6e4ce0288248fc2f5ac8dd3",
+ "scene": "invoice",
+ "attrs": [],
+ "note": "三方抓取：ICDAR2019-SROIE 扫描票据（收据/发票）",
+ "source_detail": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE rows API（split=test, offset=10）",
+ "license": "CC-BY-4.0",
+ "license_evidence": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE/resolve/main/LICENSE",
+ "episode_refs": [],
+ "tag_basis": {
+  "pipeline": "import"
+ },
+ "gen_params": {
+  "fetch": "hf-rows-api",
+  "split": "test",
+  "offset": 10,
+  "key": "X51005268408",
+  "entities": {
+   "company": "99 SPEED MART S/B",
+   "date": "20-11-17",
+   "address": "LOT P.T. 2811, JALAN ANGSA, TAMAN BERKELEY 41150 KLANG, SELANGOR 1413-SETIA ALAM 2",
+   "total": "169.80"
+  }
+ },
+ "migrated_at": "2026-11-28T19:09:43+08:00",
+ "source": "external",
+ "publishable": true,
+ "created_at": "2026-11-28T19:09:43+08:00",
+ "batch_id": null
+}

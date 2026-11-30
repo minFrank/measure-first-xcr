@@ -1,0 +1,36 @@
+{
+ "sample_id": "sroie_X51005230659",
+ "orig_id": "sroie_X51005230659",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "b309e005a962279c297d4689666b772e145265988557d3606a40726142c60e00",
+ "gt_sha256": "bef038d75449e0281dfadd97bb9ca49fd4e341d3e0b494f70fee0c86d9e90dd8",
+ "scene": "invoice",
+ "attrs": [],
+ "note": "三方抓取：ICDAR2019-SROIE 扫描票据（收据/发票）",
+ "source_detail": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE rows API（split=test, offset=8）",
+ "license": "CC-BY-4.0",
+ "license_evidence": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE/resolve/main/LICENSE",
+ "episode_refs": [],
+ "tag_basis": {
+  "pipeline": "import"
+ },
+ "gen_params": {
+  "fetch": "hf-rows-api",
+  "split": "test",
+  "offset": 8,
+  "key": "X51005230659",
+  "entities": {
+   "company": "SWC ENTERPRISE SDN BHD",
+   "date": "08/01/2018",
+   "address": "NO. 5-7, JALAN MAHAGONI 7/1, SEKYSEN 4, BANDAR UTAMA, 44300 BATANG KALI, SELANGOR.",
+   "total": "8.00"
+  }
+ },
+ "migrated_at": "2026-11-28T19:09:42+08:00",
+ "source": "external",
+ "publishable": true,
+ "created_at": "2026-11-28T19:09:42+08:00",
+ "batch_id": null
+}

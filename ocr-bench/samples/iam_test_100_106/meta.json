@@ -1,0 +1,25 @@
+{
+ "sample_id": "iam_test_100_106",
+ "orig_id": "iam_test_100_106",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "85e30228671678c38f7e9ee9fa53e9c8042601dbaa34764bc683fa41e6aedf62",
+ "gt_sha256": "467fa99e8ddf53fbd8eddf6f92cf00388afc4433b34c3b99d66a5ef52b44040a",
+ "scene": "hand",
+ "attrs": [],
+ "note": "",
+ "source": "external",
+ "source_detail": "",
+ "license": "IAM-line（Teklia/IAM-line · MIT）",
+ "license_evidence": "okraPDF 基准文明示 MIT-licensed hosted on HF（2026-11-28 核）",
+ "publishable": true,
+ "episode_refs": [],
+ "tag_basis": {
+  "pipeline": "import"
+ },
+ "gen_params": {},
+ "batch_id": "b-032255bf15",
+ "created_at": "2026-11-29T09:32:13+08:00",
+ "migrated_at": "2026-11-29T09:32:13+08:00"
+}

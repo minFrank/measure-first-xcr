@@ -1,0 +1,12 @@
+Trait
+Number of Phenotypes
+Mean
+Standard Deviation
+Minimum
+Maximum
+SCS
+1058
+- 0.1024
+0.383
+-1.211
+1.072

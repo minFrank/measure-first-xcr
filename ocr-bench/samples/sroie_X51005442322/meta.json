@@ -1,0 +1,36 @@
+{
+ "sample_id": "sroie_X51005442322",
+ "orig_id": "sroie_X51005442322",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "e8a38f733a4cc193abc9f816aebdf52a081a8837105919b0e21c3ffd7cb797a4",
+ "gt_sha256": "900357446dce42d6674018f261201b924de39c2eda5016ebb753eb340f553fee",
+ "scene": "invoice",
+ "attrs": [],
+ "note": "三方抓取：ICDAR2019-SROIE 扫描票据（收据/发票）",
+ "source_detail": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE rows API（split=test, offset=24）",
+ "license": "CC-BY-4.0",
+ "license_evidence": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE/resolve/main/LICENSE",
+ "episode_refs": [],
+ "tag_basis": {
+  "pipeline": "import"
+ },
+ "gen_params": {
+  "fetch": "hf-rows-api",
+  "split": "test",
+  "offset": 24,
+  "key": "X51005442322",
+  "entities": {
+   "company": "GRAND COMPANIONS SDN BHD",
+   "date": "03 MAR 19",
+   "address": "LOT G112, AEON MALL TEBRAU CITY NO 1 JALAN DESA TEBRAU 81100 JOHOR BAHRU",
+   "total": "269.40"
+  }
+ },
+ "migrated_at": "2026-11-28T19:09:54+08:00",
+ "source": "external",
+ "publishable": true,
+ "created_at": "2026-11-28T19:09:54+08:00",
+ "batch_id": null
+}

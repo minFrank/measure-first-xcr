@@ -1,0 +1,31 @@
+{
+ "sample_id": "invoice_02",
+ "orig_id": "invoice_02",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "8eaccb91104476e75ba6a9009b75a8509ab9635d4f15ec2a469857acd1fcf7a3",
+ "gt_sha256": "103e92c712d845284f7131e080801fdb7bc3a70bdef37359350f1c392c3f90a9",
+ "scene": "invoice",
+ "attrs": [],
+ "note": "实测样例 非真实票据",
+ "source_detail": "合成版面（control/SOURCES.md 记载「合成版面」；GT 头标注实测样例）",
+ "license": "自产",
+ "license_evidence": "ocr-bench/ep13-docparse/control/SOURCES.md",
+ "episode_refs": [
+  "ep11",
+  "ep12",
+  "ep13"
+ ],
+ "tag_basis": {
+  "gt_text": "GT 文本内容判场景（skew/lc 与底图 GT 相同=属性变体）",
+  "vision": "vision 识别（2026-11-28，ep12 独有 7 张无 GT）",
+  "manifest": "ep13 samples/manifest.json category 字段",
+  "sources": "ep13 control/SOURCES.md 来源登记"
+ },
+ "migrated_at": "2026-11-28T18:46:26+08:00",
+ "source": "synthetic",
+ "publishable": true,
+ "created_at": "2026-11-28T18:46:26+08:00",
+ "batch_id": "b-migration-20261128"
+}

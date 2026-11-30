@@ -1,0 +1,33 @@
+{
+ "sample_id": "lc_01",
+ "orig_id": "lc_01",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "0284b05f9857fe3361776bc6ff9b62e17a6dc18e5c92f31e1436a70456aa0293",
+ "gt_sha256": "86182755ad12e1e58e289e57769df77abadeb164451cb245d6d8ef7f2a21b231",
+ "scene": "shot",
+ "attrs": [
+  "lowcontrast"
+ ],
+ "note": "资讯流截图低对比版",
+ "source_detail": "真实网页 Chrome 打印（control/SOURCES.md 记载；据 GT 内容归类）",
+ "license": "待核",
+ "license_evidence": "ocr-bench/ep13-docparse/control/SOURCES.md",
+ "episode_refs": [
+  "ep11",
+  "ep12",
+  "ep13"
+ ],
+ "tag_basis": {
+  "gt_text": "GT 文本内容判场景（skew/lc 与底图 GT 相同=属性变体）",
+  "vision": "vision 识别（2026-11-28，ep12 独有 7 张无 GT）",
+  "manifest": "ep13 samples/manifest.json category 字段",
+  "sources": "ep13 control/SOURCES.md 来源登记"
+ },
+ "migrated_at": "2026-11-28T18:46:26+08:00",
+ "source": "external",
+ "publishable": false,
+ "created_at": "2026-11-28T18:46:26+08:00",
+ "batch_id": "b-migration-20261128"
+}

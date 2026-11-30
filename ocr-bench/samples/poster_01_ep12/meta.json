@@ -1,0 +1,29 @@
+{
+ "sample_id": "poster_01_ep12",
+ "orig_id": "poster_01",
+ "img": "img.png",
+ "gt": null,
+ "gt_missing": true,
+ "sha256": "c94722b5f0e0b5cf85c347d5764636a45549042a93a2ceb35b5ebf86def071ec",
+ "gt_sha256": null,
+ "scene": "poster",
+ "attrs": [],
+ "note": "海报·春季公开课",
+ "source_detail": "ep12 样本（ep12 无 SOURCES 登记；据内容推断，待核）",
+ "license": "待核",
+ "license_evidence": "ocr-bench/ep13-docparse/control/SOURCES.md",
+ "episode_refs": [
+  "ep12"
+ ],
+ "tag_basis": {
+  "gt_text": "GT 文本内容判场景（skew/lc 与底图 GT 相同=属性变体）",
+  "vision": "vision 识别（2026-11-28，ep12 独有 7 张无 GT）",
+  "manifest": "ep13 samples/manifest.json category 字段",
+  "sources": "ep13 control/SOURCES.md 来源登记"
+ },
+ "migrated_at": "2026-11-28T18:46:26+08:00",
+ "source": "external",
+ "publishable": false,
+ "created_at": "2026-11-28T18:46:26+08:00",
+ "batch_id": "b-migration-20261128"
+}

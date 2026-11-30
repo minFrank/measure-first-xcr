@@ -1,0 +1,99 @@
+รูปที่ 8 ที่มาของการเปลี่ยนแปลงของสัดส่วนรายได้แรงงานเปรียบเทียบปี 2014 กับ 1993
+8-
+6-
+4-
+2-
+0
+-2
+-4
+-6
+-8
+2. Contributions to Aggregate Labor Share Changes, 1993-2014 (Deviation from regression constant)
+Technology
+Financial integration
+Unexplained
+GVC participation
+Policy/institutions
+Actual change
+Advanced economies
+Emerging markets
+Emerging markets excluding China
+รูปที่ 9 ที่มาของการเปลี่ยนแปลงของสัดส่วนรายได้แรงงานของไทยเปรียบเทียบค่าเฉลี่ยปี 2003-2007 กับ 2017-2021
+(%) Labor share
+2.0
+1.0
+0.0
+-1.0
+-2.0
+-3.0
+-4.0
+-5.0
+-6.0
+Model 1
+Model 2
+Model 3
+Relative PI
+GVC participation
+Financial integration
+Institution
+Unexplained
+Actual LS diff
+หมายเหตุ: Model 1 กำหนดให้การเปลี่ยนแปลงของ labor income share เป็นตัวแปรตาม และตัวแปรต้นประกอบด้วย relative price of investment (สะท้อน technology advancement), financial integration, GVC participation และ corporate taxation
+Model 2 ใช้ตัวแปรชุดเดียวกัน แต่เป็น stacked regression และ country and period fixed effects
+Model 3 เหมือนกับ model 2 แต่เป็น robust regression
+ที่มา: IMF คำนวณโดย ธปท.
+รูปที่ 10 ที่มาของการเปลี่ยนแปลงของสัดส่วนรายได้แรงงานของไทย เปรียบเทียบค่าเฉลี่ยปี 2003-2007 กับ 2017-2021 จากแบบจำลองที่ใช้ข้อมูลเฉพาะของไทย1/
+(%) Labor share
+2
+0
+-2
+-4
+-6
+Relative PI
+GVC participation*
+Financial integration**
+Institution
+Unexplained
+Actual LS
+รูปที่ 11 พัฒนาการ Financial integration, Direct investment และ Capital intensity ของไทย2/
+(%) to GDP,
+Index 2021 = 50
+80
+60
+40
+20
+0
+(%) to GDP
+250
+200
+150
+100
+50
+0
+2005
+2007
+2009
+2011
+2013
+2015
+2017
+2019
+2021
+Direct investment abroad
+Direct investment in Thailand
+Capital intensity
+Financial Integration (RHS)
+FDI - Manufacturing (Accumulated net flow from 2005-2021)
+Electronics (14.0 Bn.USD, 6.2%)
+Automotive (9.1.Bn.USD, 15.4%)
+Chemical (8.8 Bn.USD. 6.5%)
+Machinery (6.2.Bn.USD. 7.9%)
+TDI - Manufacturing (Accumulated net flow from 2005-2021)
+Mining (26.4.Bn.USD, 0.8%)
+Food (12.2.Bn.USD, 1.4%)
+Beverage (9.9 Bn.USD, 1.4%)
+Textile (0.9 Bn.USD. 1.7%)
+หมายเหตุ: 1, 2 แสดง accumulated net flow และ R&D intensity ตามลำดับ
+หมายเหตุ: 1/กำหนดให้การเปลี่ยนแปลงของ labor income share (3 year moving average: 3yma) เป็นตัวแปรตาม และตัวแปรต้นประกอบด้วย change of relative price of investment, change of financial integration 3yma, change of GVC participation 3yma ua: change of corporate tax ในช่วงปี 2002-2020 และ *, **, *** แสดงระดับนัยสำคัญทางสถิติที่ 0.10, 0.05 และ 0.01 ตามลำดับ
+2/Financial Integration = (external assets + external liabilities - reserve assets) / GDP และ capital intensity แสดงสัดส่วน capital (real, net term) to labor
+ที่มา: NESDC, ILO, OECD, BOT คำนวณโดย ธปท.

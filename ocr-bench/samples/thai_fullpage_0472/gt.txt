@@ -1,0 +1,40 @@
+8
+เพศ
+- ชาย
+- หญิง
+- คลังรูปภาพที่สื่ออารมณ์ความรู้สึกในบริบทของคนไทย
+- คลังเสียงดิจิทัลด้านอารมณ์ความรู้สึกในบริบทของสังคมไทย
+รูปภาพและเสียงดิจิทัลที่เร้าอารมณ์ด้านความประทับใจ
+บุคลิกภาพ
+- เปิดเผย
+- กลางๆ
+Brain Structure
+Temporal Lobe
+- Superior Temporal Sulcus
+- Auditory Cortex
+Occipital Lobe
+- Medial Prefrontal Cortex
+- Ventromedial Prefrontal Cortex
+Frontal Lobe
+- Medial Frontal Cortex
+- Orbito Frontal Cortex
+- Inferior Frontal Gyrus
+- Insula
+Limbic System
+- Hippocampus
+- Amygdala
+- Hypothalamus
+- Basel Ganglia
+Cognitive System
+- Perception
+- Attention
+- Memory
+อารมณ์ด้านความประทับใจ
+- พึงพอใจ
+- ไม่พึงพอใจ
+พฤติกรรมมาตรวัดอารมณ์ความรู้สึกด้านความประทับใจ
+คลื่นไฟฟ้าสมอง
+- คลื่นไฟฟ้าสมอง (EEG)
+- คลื่นไฟฟ้าสมองสัมพันธ์กับเหตุการณ์ (ERP)
+เครือข่ายการเชื่อมโยงการทำงานของสมอง
+ภาพที่ 1-1 กรอบแนวคิดในการวิจัย

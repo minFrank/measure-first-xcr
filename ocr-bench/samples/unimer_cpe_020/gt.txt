@@ -1,0 +1,1 @@
+\begin{array} { r l } { | N - \varphi ( \ell ) ( q + 1 ) | } & { \leq \sum _ { d \mid \ell } | c _ { \ell } ( d ) f ( d ) | } \\ & { \leq \sum _ { d \mid \ell } | c _ { \ell } ( d ) | \varphi \left( \frac { \ell } { d } \right) \left( | I | - 2 + 2 \left\lfloor \frac { d } { \ell } \right\rfloor - ( - 1 ) ^ { d } \lambda \right) \sqrt { q } . } \end{array}

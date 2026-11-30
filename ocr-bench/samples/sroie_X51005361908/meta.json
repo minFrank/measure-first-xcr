@@ -1,0 +1,36 @@
+{
+ "sample_id": "sroie_X51005361908",
+ "orig_id": "sroie_X51005361908",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "b64353abd0da7df6b29adc5c7f9f2058ca3685a05e9781a86bff7844a4ebe459",
+ "gt_sha256": "99de14c1c1b979c5acad6b2403f6ebb0e40689e7e60ef7472096ea6e018d5be0",
+ "scene": "invoice",
+ "attrs": [],
+ "note": "三方抓取：ICDAR2019-SROIE 扫描票据（收据/发票）",
+ "source_detail": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE rows API（split=test, offset=16）",
+ "license": "CC-BY-4.0",
+ "license_evidence": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE/resolve/main/LICENSE",
+ "episode_refs": [],
+ "tag_basis": {
+  "pipeline": "import"
+ },
+ "gen_params": {
+  "fetch": "hf-rows-api",
+  "split": "test",
+  "offset": 16,
+  "key": "X51005361908",
+  "entities": {
+   "company": "TEO HENG STATIONERY & BOOKS",
+   "date": "15/03/2018",
+   "address": "NO. 53, JALAN BESAR, 45600 BATANG BERJUNTAI SELANGOR DARUL EHSAN",
+   "total": "127.20"
+  }
+ },
+ "migrated_at": "2026-11-28T19:09:47+08:00",
+ "source": "external",
+ "publishable": true,
+ "created_at": "2026-11-28T19:09:47+08:00",
+ "batch_id": null
+}

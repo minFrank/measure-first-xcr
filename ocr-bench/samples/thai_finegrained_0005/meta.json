@@ -1,0 +1,27 @@
+{
+ "sample_id": "thai_finegrained_0005",
+ "orig_id": "thai_finegrained_0005",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "83b1a5dfe9d43e17329fe1f7697f11e5e87cd4d744c1f4841d7648826eb80bcc",
+ "gt_sha256": "15593c902739e66e82599b94c2ff324e41c72aa3d9caf237342db9e50af591a7",
+ "scene": "doc",
+ "attrs": [
+  "mixedlang"
+ ],
+ "note": "thaiocrbench/finegrained",
+ "source": "external",
+ "source_detail": "",
+ "license": "ThaiOCRBench（scb10x · CC BY-SA 4.0）",
+ "license_evidence": "HF cardData.license: cc-by-sa-4.0（2026-11-28 api/datasets 核）",
+ "publishable": true,
+ "episode_refs": [],
+ "tag_basis": {
+  "pipeline": "import"
+ },
+ "gen_params": {},
+ "batch_id": "b-a8da1a52bc",
+ "created_at": "2026-11-29T14:24:10+08:00",
+ "migrated_at": "2026-11-29T14:24:10+08:00"
+}

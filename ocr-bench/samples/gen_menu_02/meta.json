@@ -1,0 +1,27 @@
+{
+ "sample_id": "gen_menu_02",
+ "orig_id": "gen_menu_02",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "313acf099ae71e3e7dbec78ddcabdf1198f90d8297eb903bd7cfea186e632933",
+ "gt_sha256": "b7f934810c3bf287aa330a37862ba8f3a58e0e838bfe3871aef06574bfd40f7f",
+ "scene": "menu",
+ "attrs": [],
+ "note": "thin-scene backfill (variant)",
+ "source_detail": "PIL 场景模板生成（menu · seed=200）",
+ "license": "自产",
+ "license_evidence": null,
+ "episode_refs": [],
+ "tag_basis": {
+  "pipeline": "generate"
+ },
+ "gen_params": {
+  "seed": 200
+ },
+ "migrated_at": "2026-11-28T20:53:58+08:00",
+ "source": "synthetic",
+ "publishable": true,
+ "created_at": "2026-11-28T20:53:58+08:00",
+ "batch_id": null
+}

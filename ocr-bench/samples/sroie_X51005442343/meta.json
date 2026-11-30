@@ -1,0 +1,36 @@
+{
+ "sample_id": "sroie_X51005442343",
+ "orig_id": "sroie_X51005442343",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "3fcc2e7582e71335b958810b76f8dde1111d53847d0302be6297da156674f36e",
+ "gt_sha256": "9d60a77e31af3f8652070cbabe4d31e3e2d5c2939e9361248288cb9691a73d65",
+ "scene": "invoice",
+ "attrs": [],
+ "note": "三方抓取：ICDAR2019-SROIE 扫描票据（收据/发票）",
+ "source_detail": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE rows API（split=test, offset=26）",
+ "license": "CC-BY-4.0",
+ "license_evidence": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE/resolve/main/LICENSE",
+ "episode_refs": [],
+ "tag_basis": {
+  "pipeline": "import"
+ },
+ "gen_params": {
+  "fetch": "hf-rows-api",
+  "split": "test",
+  "offset": 26,
+  "key": "X51005442343",
+  "entities": {
+   "company": "YONG TAT HARDWARE TRADING",
+   "date": "13/03/2018",
+   "address": "NO 4,JALAN PERJIRANAN 10, TAMAN AIR BIRU, 81700 PASIR GUDANG, JOHOR.",
+   "total": "72.00"
+  }
+ },
+ "migrated_at": "2026-11-28T19:09:55+08:00",
+ "source": "external",
+ "publishable": true,
+ "created_at": "2026-11-28T19:09:55+08:00",
+ "batch_id": null
+}

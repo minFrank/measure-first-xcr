@@ -1,0 +1,36 @@
+{
+ "sample_id": "sroie_X51005337877",
+ "orig_id": "sroie_X51005337877",
+ "img": "img.png",
+ "gt": "gt.txt",
+ "gt_missing": false,
+ "sha256": "45329b6513796708a3b18deeb276bba307767850a6e4d705755ddb08c0df4e35",
+ "gt_sha256": "e9cb29c80f7c421298453c8a686d6fe5af0ebb9b5ed4663ce4ded47ba315d118",
+ "scene": "invoice",
+ "attrs": [],
+ "note": "三方抓取：ICDAR2019-SROIE 扫描票据（收据/发票）",
+ "source_detail": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE rows API（split=test, offset=14）",
+ "license": "CC-BY-4.0",
+ "license_evidence": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE/resolve/main/LICENSE",
+ "episode_refs": [],
+ "tag_basis": {
+  "pipeline": "import"
+ },
+ "gen_params": {
+  "fetch": "hf-rows-api",
+  "split": "test",
+  "offset": 14,
+  "key": "X51005337877",
+  "entities": {
+   "company": "UROKO JAPANESE CUISINE SDN BHD",
+   "date": "20/03/2018",
+   "address": "22A-1, JALAN 17/54, SECTION 17, 46400 PETALING JAYA, SELANGOR.",
+   "total": "53.00"
+  }
+ },
+ "migrated_at": "2026-11-28T19:09:46+08:00",
+ "source": "external",
+ "publishable": true,
+ "created_at": "2026-11-28T19:09:46+08:00",
+ "batch_id": null
+}
