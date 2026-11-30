@@ -29,6 +29,7 @@
 
 ## 跨仓依赖
 
+- **一键接入**：平台仓 `scripts/sync_data.py --from <本仓路径>` 从本仓拉取 `ocr-bench/` 与 `kb/` 后即可运行平台（数据不进平台仓 git）
 - `scripts/acceptance.py` 十项验收会调用平台仓的 `tests/`（test_contract/test_admin）——完整验收需同级克隆 measure-first-open-ocr
 - `scripts/smoke_platform.py` 是**验收工具**（验证平台可启动），非平台代码，故随实测仓
 
