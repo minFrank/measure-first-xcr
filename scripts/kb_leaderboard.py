@@ -43,11 +43,22 @@ def main() -> int:
     args = ap.parse_args()
 
     boards = []
+    # four-tuple source: computed weights fingerprints (kb/engine-weights.json)
+    weights_path = REPO / "kb" / "engine-weights.json"
+    wsha = {}
+    gtv_path = REPO / "kb" / "gt-version.json"
+    GTV = json.loads(gtv_path.read_text(encoding="utf-8")).get("episodes", {}) if gtv_path.exists() else {}
+    if weights_path.exists():
+        wd = json.loads(weights_path.read_text(encoding="utf-8"))
+        wsha = {k: v.get("weights_sha256") for k, v in wd.items()
+                if isinstance(v, dict) and v.get("weights_sha256")}
+
     for ep_dir in sorted(p for p in BENCH.iterdir() if p.is_dir()):
         ep_file = ep_dir / "EPISODE.json"
         if not ep_file.exists():
             continue
         ep = json.loads(ep_file.read_text(encoding="utf-8-sig", errors="replace"))
+        gt_v = GTV.get(ep_dir.name, {}).get("gt_tree_sha256", "")
         rows = {}
         for cell_file in (ep_dir / "cells").rglob("*.json"):
             try:
@@ -72,11 +83,19 @@ def main() -> int:
                 "peak_rss_mb_median": med([c.get("peak_rss_mb") for c in ok]),
             })
         board.sort(key=lambda r: (r["cer_median"] is None, r["cer_median"] if r["cer_median"] is not None else 9e9))
+        # four-tuple per row; tie_group/p90 null until criteria carries significance (approved)
+        for r in board:
+            r["weights_sha"] = wsha.get(r["engine"])
+            r["criteria_version"] = ep.get("criteria_ref")
+            r["gt_version"] = gt_v
+            r["tie_group"] = None
+            r["p90"] = None
 
         boards.append({
             "episode": ep.get("episode") or ep_dir.name,
             "date": ep.get("date"),
             "criteria_ref": ep.get("criteria_ref"),
+            "gt_version": gt_v,
             "samples": len({c.get("sample_id") for cells in rows.values() for c in cells if c.get("sample_id")}),
             "ranked_by": "cer_median（升序，越低越好）",
             "order_note": "同期内排序；跨期不合并见文件尾 notes",

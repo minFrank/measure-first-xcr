@@ -4,3 +4,7 @@ __pycache__/
 *.bak*
 _out/
 .idea/
+kb/index.json
+
+# platform.db 过程态库（E5：gitignore 不进仓库）
+data/
