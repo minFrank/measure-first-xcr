@@ -8,6 +8,9 @@ star_at: 6655（2026-11-24 GitHub API）
 lineage: VLM（MonkeyOCR 的识别子模型）
 first_tested: 2026-11-10
 last_tested: 2026-11-10
+version: commit 2fb372630f00（HF 下载件 · 2026-11 下载）
+upstream_kind: hf
+upstream_url: https://huggingface.co/echo840/MonkeyOCR-pro-1.2B
 ---
 
 # MonkeyOCR（Recognition）

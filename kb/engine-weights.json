@@ -1,0 +1,40 @@
+{
+ "hash_method": "sha256",
+ "tree_hash_note": "directory weights -> sha256 of sorted 'relpath:sha256' lines (recomputable); single-file weights -> file sha256",
+ "_missing": {
+  "easyocr": "weights_ref is a note, not a local path: pip 包 easyocr（site-packages），权重随包下载；sha256 未逐文件记录",
+  "glmocr": "weights_ref is a note, not a local path: HF zai-org/GLM-OCR 权重；本地哈希未记录",
+  "gotocr": "weights_ref is a note, not a local path: ep11 走第三方 CPU 转换仓库 RufusRubin777/GOT-OCR2_0_CPU",
+  "monkey_rec": "weights_ref path not found: D:\\models\\models\\ocr\\ep13-docparse\\MonkeyOCR\\Recognition",
+  "paddleocr": "weights_ref is a note, not a local path: ep12 manifest_paddleocr.json（引擎与权重清单）+ site-packages",
+  "rapidocr": "weights_ref is a note, not a local path: ep12 manifest_rapidocrlite.json（同族清单）；ep11 走 pip 包",
+  "rapidocrlite-medium": "weights_ref is a note, not a local path: ep12 manifest_rapidocrlite_medium.json",
+  "simdpaddleocr-default": "weights_ref is a note, not a local path: ep12 simd-test 默认档构建 + PaddleOCR 权重",
+  "simdpaddleocr": "weights_ref is a note, not a local path: ep12 simd-test 构建产物 + PaddleOCR 权重",
+  "xiaomi_vl": "weights_ref path not found: D:\\models\\models\\ocr\\ep13-docparse\\XiaomiMiMo-VL-7B"
+ },
+ "ovis_ocr2": {
+  "weights_sha256": "7efe85142d7823f20719298273cb3f4734ed7b8f2f81c31ff053233895d92474",
+  "hash_kind": "dir-tree",
+  "weights_ref": "D:\\models\\models\\ocr\\ep13-docparse\\OvisOCR2",
+  "file_count": 35
+ },
+ "oxr": {
+  "weights_sha256": "47f449d1bb652a1302b1854ae2c216d0b7b28e509cc794d5ce0a94af29ce2a40",
+  "hash_kind": "dir-tree",
+  "weights_ref": "D:\\models\\models\\ocr\\ep13-docparse\\OXR-1.0",
+  "file_count": 55
+ },
+ "paddleocr_vl": {
+  "weights_sha256": "f5fb340e043e51f4df1adf401bb0fb08a0c293eca4186f2cb86a6ebe26e01997",
+  "hash_kind": "dir-tree",
+  "weights_ref": "D:\\models\\models\\ocr\\ep13-docparse\\PaddleOCR-VL-1.6",
+  "file_count": 44
+ },
+ "surya_2_5": {
+  "weights_sha256": "b006d36d8c1e6c0a42c58949f4f7d0544b68d7b889879a597eeebbf0f7f41355",
+  "hash_kind": "dir-tree",
+  "weights_ref": "D:\\models\\models\\ocr\\ep13-docparse\\surya-ocr-2.5",
+  "file_count": 97
+ }
+}

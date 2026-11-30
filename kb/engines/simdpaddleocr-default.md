@@ -8,6 +8,9 @@ star_at: （同 PaddleOCR 93081）
 lineage: PaddleOCR 模型的 SIMD 默认档构建（非独立模型）
 first_tested: 2026-10-26
 last_tested: 2026-10-26
+version: 本地构建（simd-test 产物，无上游版本）
+upstream_kind: local
+upstream_url: 
 ---
 
 # SimdPaddleOCR（default 档）

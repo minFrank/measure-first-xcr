@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "note": "含抓取源（5）与专项数据源（3）与东南亚区域基准（3）。基准仅供评测引用，许可未核前不入库。",
+  "sources": [
+    {
+      "id": "icdar2019-sroie",
+      "name": "ICDAR2019-SROIE 扫描票据（收据/发票）",
+      "scene": [
+        "invoice"
+      ],
+      "url": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE",
+      "upstream": "https://rrc.cvc.uab.es/?ch=13",
+      "license": "CC-BY-4.0",
+      "license_evidence": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE/resolve/main/LICENSE",
+      "redistribute": true,
+      "fetch": "hf-rows-api",
+      "fetch_detail": "datasets-server rows API；split=test（361 张）；抽样规则 offset=0 起取前 N 行（可复现）；GT=words 词列表拼接",
+      "status": "ready",
+      "verified_at": "2026-11-28",
+      "note": "许可最干净（CC-BY-4.0，LICENSE 原文在库可存证据）。官方竞赛页 rrc.cvc.uab.es 本机 SSL 证书验证失败，改走 Hugging Face 镜像（上游同源数据）。"
+    },
+    {
+      "id": "pubtabnet",
+      "name": "PubTabNet 科学文献表格",
+      "scene": [
+        "table",
+        "paper"
+      ],
+      "url": "https://huggingface.co/datasets/docling-project/PubTabNet_OTSL",
+      "upstream": "https://github.com/ibm-aur-nlp/PubTabNet",
+      "license": "CDLA-Sharing-1.0",
+      "license_evidence": "ocr-bench/sources/evidence/cdla-sharing-1-0.html + pubtabnet_hf_card.md（2026-11-28 存证）",
+      "redistribute": true,
+      "fetch": "hf-rows-api",
+      "fetch_detail": "datasets-server rows API；split=train（388k 行）；抽样规则 offset=0 起取前 N 行（可复现）；GT=cells 单元格文本去标签拼接",
+      "status": "ready",
+      "verified_at": "2026-11-28",
+      "note": "许可三处写法不一致（如实记）：原始 ajimeno/PubTabNet 数据卡标 CDLA-Sharing-1.0、docling 转换版标 license: other、PaddleOCR 文档写 CDLA-Permissive。数据本体为 IBM PubTabNet，按原始发布方 CDLA-Sharing-1.0 登记，CDLA-Sharing-1-0 原文已存证；商业发布前建议以 IBM 原始 LICENSE 文件复核。抓取走 docling-project/PubTabNet_OTSL（IBM Research 转换版，带 cells/html 标注；原 ajimeno 版 webdataset 只有图没标注）。"
+    },
+    {
+      "id": "funsd",
+      "name": "FUNSD 噪声扫描表单",
+      "scene": [
+        "form"
+      ],
+      "url": "https://guillaumejaume.github.io/FUNSD/",
+      "license": "非商用/研究/教育限定（EPFL-LTS5 条款）",
+      "license_evidence": "https://guillaumejaume.github.io/FUNSD/work/",
+      "redistribute": false,
+      "fetch": "manual",
+      "fetch_detail": "官网下载页；条款明文不得整体再分发——只登记引用 + 本地测试",
+      "status": "reference_only",
+      "verified_at": "2026-11-28",
+      "note": "条款写明 may never be made generally available：样本图不入开源仓库，只做本地基准（内容线引用需再核条款）。"
+    },
+    {
+      "id": "casia-hwdb",
+      "name": "CASIA 中文手写数据库（HWDB）",
+      "scene": [
+        "hand"
+      ],
+      "url": "https://nlpr.ia.ac.cn/databases/handwriting/Download.html",
+      "license": "学术研究免费、商用需付费授权（CASIA 条款）",
+      "license_evidence": "https://nlpr.ia.ac.cn/databases/handwriting/Application_form.html",
+      "redistribute": false,
+      "fetch": "manual",
+      "fetch_detail": "官网分包下载（HWDB2.x 文本页）；单字/文本页可查文本行标注",
+      "status": "reference_only",
+      "verified_at": "2026-11-28",
+      "note": "商用收费条款明文（Commercial use is subject to charge）——只登记引用本地测试，商业使用前联系 CASIA。"
+    },
+    {
+      "id": "crohme",
+      "name": "CROHME 手写数学公式",
+      "scene": [
+        "formula"
+      ],
+      "url": "https://cs.rit.edu/~crohme2019/dataANDtools.html",
+      "upstream": "https://zenodo.org/records/8428035",
+      "license": "待查证（下载页未见明文，须下载时登记）",
+      "license_evidence": "待补",
+      "redistribute": false,
+      "fetch": "manual",
+      "fetch_detail": "cs.rit.edu 或 zenodo 打包下载；GT=MathML/LaTeX（InkML）",
+      "status": "pending_license",
+      "verified_at": "2026-11-28",
+      "note": "实搜未见许可明文——按纪律不入库。zenodo 记录页标 Dataset Open 但页面文本未呈现许可字段（2026-11-28 查）；入库前须下载时登记许可文本再转 ready。"
+    },
+    {
+      "id": "unimer-test",
+      "name": "UniMER-Test（公式识别测试集）",
+      "access": "hf",
+      "url": "https://huggingface.co/datasets/wanderkid/UniMER_Dataset",
+      "size": "23,757 样本（SPE 6762 / CPE 5921 / SCE 4742 / HWE 6332）",
+      "license": "Apache-2.0",
+      "redistribute": true,
+      "status": "ready",
+      "evidence": "HF 页面明示 License: apache-2.0；UniMERNet 仓库同标 Apache-2.0",
+      "note": "⚠️ HWE 子集来源含 HME100K（数据集卡明示需手动下载以满足版权）——HWE 部分隔离待核，只入库 SPE/CPE/SCE 三类。GT=LaTeX。2026-11-28 核。"
+    },
+    {
+      "id": "iam-line",
+      "name": "IAM-line（手写英文行级）",
+      "access": "hf",
+      "url": "https://huggingface.co/datasets/Teklia/IAM-line",
+      "size": "13,353 行（657 位书写者；train 6161 / val 966 / test 2915，Aachen 划分）",
+      "license": "MIT",
+      "redistribute": true,
+      "status": "ready",
+      "evidence": "okraPDF 基准文（2026-06/10）明示 MIT-licensed hosted on Hugging Face；Teklia 为官方托管方",
+      "note": "手写识别事实基准（TrOCR/HTR-JAND 等均在此评测）。GT=行文本。CER 判据分档见 arXiv:2503.15195。2026-11-28 核。"
+    },
+    {
+      "id": "gnhk",
+      "name": "GNHK（手机拍手写笔记）",
+      "access": "web",
+      "url": "https://github.com/mononym/gnhk （ICDAR 2021 官方发布方待核）",
+      "size": "183 页手机照片（172 手写笔记 + 11 表单），9,199 手写词",
+      "license": "CC BY 4.0",
+      "redistribute": true,
+      "status": "ready",
+      "evidence": "ScanPilot 基准文（2026-11-05）明示 GNHK dataset ICDAR 2021 CC BY 4.0",
+      "note": "真实手机拍摄手写场景（欧洲 82/北美 36/非洲 29/亚洲 25 页）。GT 保留书写者原始拼写。下载地址待实抓核。2026-11-28 核。"
+    },
+    {
+      "id": "thaiocrbench",
+      "name": "ThaiOCRBench（泰语 VLM 13 任务基准）",
+      "access": "hf",
+      "url": "https://huggingface.co/datasets/scb10x/ThaiOCRBench",
+      "size": "2,808 人工标注（13 任务：表格/图表/全文 OCR/手写/KIE/VQA 等）",
+      "license": "CC BY-SA 4.0",
+      "redistribute": true,
+      "status": "ready",
+      "evidence": "HF 数据集页 License: cc-by-sa-4.0（2026-11-28 核）",
+      "note": "泰国商业银行 SCB 出品（scb10x）；arXiv:2511.04479。评测基准用途（非训练）。"
+    },
+    {
+      "id": "mdpbench",
+      "name": "MDPBench（多语种文档解析基准）",
+      "access": "web",
+      "url": "https://github.com/Yuliang-Liu/MultimodalOCR/tree/main/MDPBench",
+      "size": "3,400 页 / 17 语言（中简繁/英/阿/德/西/法/印地/印尼/意/日/韩/葡/俄/泰/越），digital+拍摄",
+      "license": "待核（public split 与 private split 分离）",
+      "redistribute": false,
+      "status": "待核",
+      "evidence": "GitHub README（2026-11-28 核）；许可字段未明示",
+      "note": "MonkeyOCR 团队（Yuliang-Liu）出品——与在册 monkey_rec 同团队。17 语言含越南/印尼——东南亚最广覆盖基准。仅引用（许可待核）。"
+    },
+    {
+      "id": "sea-docbench",
+      "name": "SEA-DocBench（东南亚文档基准）",
+      "access": "web",
+      "url": "https://github.com/Shopee-MUG/SEA-Vision",
+      "size": "3,091 页（1,585 EN + 1,506 TH），文本/表格/公式/阅读顺序 NED",
+      "license": "待核",
+      "redistribute": false,
+      "status": "待核",
+      "evidence": "Typhoon 评测套件引用（2026-11-28 核）；许可字段未明示",
+      "note": "Shopee-MUG（Shopee 东南亚电商）出品——东南亚工业界基准。仅引用（许可待核）。"
+    }
+  ]
+}

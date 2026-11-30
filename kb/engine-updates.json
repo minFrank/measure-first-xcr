@@ -1,0 +1,182 @@
+{
+ "schema": 1,
+ "generated_at": "2026-11-30T09:00:16",
+ "summary": {
+  "baseline_missing": 2,
+  "no_release": 1,
+  "up_to_date": 6,
+  "check_failed": 1,
+  "version_differs": 2,
+  "skipped": 2
+ },
+ "engines": [
+  {
+   "engine": "easyocr",
+   "name": "EasyOCR",
+   "kind": "pypi",
+   "upstream_url": "https://pypi.org/project/easyocr/",
+   "baseline_version": "未登记（ep11 未记 pip 版本）",
+   "last_tested": "2026-10-26",
+   "status": "baseline_missing",
+   "latest_seen": "PyPI 1.7.2",
+   "detail": "上游最新 1.7.2，实测基线未登记——请人工登记后才可对比",
+   "checked_at": "2026-11-30T09:00:10"
+  },
+  {
+   "engine": "glmocr",
+   "name": "GLM-OCR",
+   "kind": "hf",
+   "upstream_url": "https://huggingface.co/zai-org/GLM-OCR",
+   "baseline_version": "未登记（HF 件 commit 未记）",
+   "last_tested": "2026-10-26",
+   "status": "baseline_missing",
+   "latest_seen": "sha 2e85a62840cc · updated 2026-09-11",
+   "detail": "上游快照已取（2026-09-11），实测基线未登记——请人工登记后才可对比",
+   "checked_at": "2026-11-30T09:00:11"
+  },
+  {
+   "engine": "gotocr",
+   "name": "GOT-OCR2.0",
+   "kind": "github",
+   "upstream_url": "https://github.com/RufusRubin777/GOT-OCR2_0_CPU",
+   "baseline_version": "未登记（第三方转换仓无版本标签）",
+   "last_tested": "2026-10-23",
+   "status": "no_release",
+   "latest_seen": "",
+   "detail": "上游无 release（仓库无版本标签）",
+   "checked_at": "2026-11-30T09:00:11"
+  },
+  {
+   "engine": "monkey_rec",
+   "name": "MonkeyOCR（Recognition）",
+   "kind": "hf",
+   "upstream_url": "https://huggingface.co/echo840/MonkeyOCR-pro-1.2B",
+   "baseline_version": "commit 2fb372630f00（HF 下载件 · 2026-11 下载）",
+   "last_tested": "2026-11-10",
+   "status": "up_to_date",
+   "latest_seen": "sha 2fb372630f00 · updated 2026-03-03",
+   "detail": "上游无晚于实测日（2026-11-10）的更新",
+   "checked_at": "2026-11-30T09:00:12"
+  },
+  {
+   "engine": "ovis_ocr2",
+   "name": "OvisOCR2",
+   "kind": "hf",
+   "upstream_url": "https://huggingface.co/ATH-MaaS/OvisOCR2",
+   "baseline_version": "commit cbdede82e048（HF 下载件）",
+   "last_tested": "2026-11-10",
+   "status": "up_to_date",
+   "latest_seen": "sha cbdede82e048 · updated 2026-10-22",
+   "detail": "上游无晚于实测日（2026-11-10）的更新",
+   "checked_at": "2026-11-30T09:00:12"
+  },
+  {
+   "engine": "oxr",
+   "name": "OXR-Doc",
+   "kind": "hf",
+   "upstream_url": "https://huggingface.co/SoMarkAI/OXR",
+   "baseline_version": "1.0 · commit c708407f9d2b（HF 下载件）",
+   "last_tested": "2026-11-10",
+   "status": "check_failed",
+   "latest_seen": "",
+   "detail": "检查失败（网络/接口）：HTTP Error 401: Unauthorized",
+   "checked_at": "2026-11-30T09:00:13"
+  },
+  {
+   "engine": "paddleocr",
+   "name": "PaddleOCR",
+   "kind": "pypi",
+   "upstream_url": "https://pypi.org/project/paddleocr/",
+   "baseline_version": "3.7.0（ep12 manifest_paddleocr.json 登记）",
+   "last_tested": "2026-10-26",
+   "status": "up_to_date",
+   "latest_seen": "PyPI 3.7.0",
+   "detail": "与上游最新 3.7.0 一致",
+   "checked_at": "2026-11-30T09:00:13"
+  },
+  {
+   "engine": "paddleocr_vl",
+   "name": "PaddleOCR-VL",
+   "kind": "hf",
+   "upstream_url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6",
+   "baseline_version": "1.6 · commit c5630abae1d9（HF 下载件）",
+   "last_tested": "2026-11-10",
+   "status": "up_to_date",
+   "latest_seen": "sha 132c45f52c0a · updated 2026-11-06",
+   "detail": "上游无晚于实测日（2026-11-10）的更新",
+   "checked_at": "2026-11-30T09:00:14"
+  },
+  {
+   "engine": "rapidocr",
+   "name": "RapidOCR",
+   "kind": "pypi",
+   "upstream_url": "https://pypi.org/project/rapidocr/",
+   "baseline_version": "5.0.0a15（ep12 manifest_rapidocrlite.json 登记）",
+   "last_tested": "2026-10-23",
+   "status": "version_differs",
+   "latest_seen": "PyPI 3.10.0",
+   "detail": "实测基线 5.0.0a15 → 上游最新 3.10.0（是否升级需评估）",
+   "checked_at": "2026-11-30T09:00:14"
+  },
+  {
+   "engine": "rapidocrlite-medium",
+   "name": "RapidOCR（lite-medium 档）",
+   "kind": "pypi",
+   "upstream_url": "https://pypi.org/project/rapidocr/",
+   "baseline_version": "5.0.0a15 + 权重 modelscope RapidOCR v3.10.0",
+   "last_tested": "2026-10-26",
+   "status": "version_differs",
+   "latest_seen": "PyPI 3.10.0",
+   "detail": "实测基线 5.0.0a15 → 上游最新 3.10.0（是否升级需评估）",
+   "checked_at": "2026-11-30T09:00:15"
+  },
+  {
+   "engine": "simdpaddleocr-default",
+   "name": "SimdPaddleOCR（default 档）",
+   "kind": "local",
+   "upstream_url": "",
+   "baseline_version": "本地构建（simd-test 产物，无上游版本）",
+   "last_tested": "2026-10-26",
+   "status": "skipped",
+   "latest_seen": "",
+   "detail": "本地构建无上游",
+   "checked_at": "2026-11-30T09:00:15"
+  },
+  {
+   "engine": "simdpaddleocr",
+   "name": "SimdPaddleOCR（SIMD 版）",
+   "kind": "local",
+   "upstream_url": "",
+   "baseline_version": "本地构建（simd-test 产物，无上游版本）",
+   "last_tested": "2026-10-26",
+   "status": "skipped",
+   "latest_seen": "",
+   "detail": "本地构建无上游",
+   "checked_at": "2026-11-30T09:00:15"
+  },
+  {
+   "engine": "surya_2_5",
+   "name": "Surya OCR 2.5",
+   "kind": "hf",
+   "upstream_url": "https://huggingface.co/datalab-to/surya-ocr-2.5",
+   "baseline_version": "2.5 · commit 00c843e9cae4（HF 下载件）",
+   "last_tested": "2026-11-10",
+   "status": "up_to_date",
+   "latest_seen": "sha 00c843e9cae4 · updated 2026-10-29",
+   "detail": "上游无晚于实测日（2026-11-10）的更新",
+   "checked_at": "2026-11-30T09:00:15"
+  },
+  {
+   "engine": "xiaomi_vl",
+   "name": "Xiaomi MiMo-VL",
+   "kind": "hf",
+   "upstream_url": "https://huggingface.co/xiaomi-research/Xiaomi-OCR-0",
+   "baseline_version": "commit bbd8cf8d21f2（HF 下载件）",
+   "last_tested": "2026-11-10",
+   "status": "up_to_date",
+   "latest_seen": "sha bbd8cf8d21f2 · updated 2026-10-29",
+   "detail": "上游无晚于实测日（2026-11-10）的更新",
+   "checked_at": "2026-11-30T09:00:15"
+  }
+ ]
+}

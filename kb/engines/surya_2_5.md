@@ -8,6 +8,9 @@ star_at: 21616（2026-11-24 GitHub API，代码仓库）
 lineage: VLM 系文档 OCR（surya-ocr-2.5）
 first_tested: 2026-11-10
 last_tested: 2026-11-10
+version: 2.5 · commit 00c843e9cae4（HF 下载件）
+upstream_kind: hf
+upstream_url: https://huggingface.co/datalab-to/surya-ocr-2.5
 ---
 
 # Surya OCR 2.5

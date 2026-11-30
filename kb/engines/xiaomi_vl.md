@@ -8,6 +8,9 @@ star_at: 651（2026-11-24 GitHub API）
 lineage: VLM（MiMo-VL 7B）
 first_tested: 2026-11-10
 last_tested: 2026-11-10
+version: commit bbd8cf8d21f2（HF 下载件）
+upstream_kind: hf
+upstream_url: https://huggingface.co/xiaomi-research/Xiaomi-OCR-0
 ---
 
 # Xiaomi MiMo-VL

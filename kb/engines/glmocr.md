@@ -8,6 +8,9 @@ star_at: 7606（2026-11-24 GitHub API）
 lineage: VLM（GLM 系）文档 OCR
 first_tested: 2026-10-26
 last_tested: 2026-10-26
+version: 未登记（HF 件 commit 未记）
+upstream_kind: hf
+upstream_url: https://huggingface.co/zai-org/GLM-OCR
 ---
 
 # GLM-OCR

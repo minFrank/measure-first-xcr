@@ -8,6 +8,9 @@ star_at: PaddleOCR-VL 无独立仓库；同族 PaddleOCR 93081（2026-11-24）
 lineage: VLM（PaddleOCR-VL）
 first_tested: 2026-11-10
 last_tested: 2026-11-10
+version: 1.6 · commit c5630abae1d9（HF 下载件）
+upstream_kind: hf
+upstream_url: https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6
 ---
 
 # PaddleOCR-VL

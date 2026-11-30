@@ -1,0 +1,569 @@
+{
+  "schema": 1,
+  "note": "OCR 开源模型/引擎候选池（动向调研登记 · PRD §八 动向监控的候选池落地第一版）。status: must=必测 / pick=选测 / watch=观察 / toolkit=工具链观察。评分来源 OmniDocBench v1.6（2026-11）与 olmOCR-Bench，均为公开榜单/评测（实搜有据 2026-11-28）。 专项补充（2026-11-28 二轮）：公式识别（UniMERNet/PP-FormulaNet/TexTeller 2 等）+ 表格识别（TATR/POTATR/TableSeq 等）。手写普通文本专项本轮搜索 403 未完成——CROHME/IAM 基准与 CASIA 手写数据已在库（kb/sources.json），普通手写识别模型待补查。评测新指标 CDM（Character Detection Matching，公式识别，2025）值得关注：与人工评判 96% 一致，优于 BLEU。 手写补查（2026-11-28 三轮）：TrOCR（Microsoft，IAM 基准）/HTR-JAND/LoGo-HTR。判据可用 CER 分档（arXiv:2503.15195：<2.5% excellent）。数据源可入库：IAM-line（Teklia，MIT）+ GNHK（ICDAR 2021，CC BY 4.0）。 东南亚补查（2026-11-28 四轮）：泰系 4（Typhoon OCR V2 2B/0.8B、OpenThai2.2 双件、P220-9B）+ 越南 VietOCR + 新加坡 SEA-LION。关键发现：OvisOCR2（在册）MDPBench 泰语仅 14.7/100——榜单冠军≠全语种强；Typhoon 0.8B 即其泰语微调版（+62.5 分）。区域基准三件：MDPBench（17 语言 3400 页，MonkeyOCR 团队 Yuliang-Liu）、ThaiOCRBench（scb10x，CC BY-SA 4.0）、SEA-DocBench（Shopee-MUG）。 【稀缺性补证 2026-11-29】用户微信搜一搜人工核查：中文圈无「东南亚 OCR」实测类文章（仅介绍/地理/语言学习类）——ep14 稀缺性 ★★★★★ 由推演升为实证。同期 web_search 四后端 SSL 全断未能自动查证，以人工核查为准。",
+  "registered_at": "2026-11-28",
+  "source_roundup": [
+    "https://www.gpuwerk.com/blog/best-local-ocr-models",
+    "https://www.docsumo.com/blog/best-ocr-models",
+    "https://roboflow.com/blog/best-open-source-ocr-models",
+    "https://www.datalab.to/blog/open-ocr-models-omniparsebench",
+    "https://www.koncile.ai/en/ressources/10-open-source-ocr-tools-you-should-know-about"
+  ],
+  "candidates": [
+    {
+      "id": "deepseek-ocr-2",
+      "name": "DeepSeek-OCR 2",
+      "owner": "DeepSeek",
+      "region": "国产",
+      "type": "doc-parse-vlm",
+      "params": "3.4B",
+      "license": "Apache-2.0",
+      "scores": {
+        "omnidocbench_v16": 90.25,
+        "olmocr_bench": 76.3
+      },
+      "scarce": 5,
+      "reason": "国产 DeepSeek + Apache 全开放 + 榜单 90+ 未实测，稀缺性与话题性都顶",
+      "status": "must",
+      "note": "2026-01-27 发布；文档转 Markdown 吞吐见长",
+      "planned_episode": "ep15"
+    },
+    {
+      "id": "hunyuanocr",
+      "name": "HunyuanOCR",
+      "owner": "Tencent（混元）",
+      "region": "国产",
+      "type": "doc-parse-vlm",
+      "params": "1.1B",
+      "license": "Tencent 社区许可（排除欧盟/英国/韩国）",
+      "scores": {
+        "omnidocbench_v16": 89.95
+      },
+      "scarce": 5,
+      "reason": "国产混元 + 许可排除欧盟/英/韩是天然合规话题点",
+      "status": "must",
+      "note": "2025-11-25 发布；商用前必读许可条款",
+      "planned_episode": "ep15"
+    },
+    {
+      "id": "teleocr",
+      "name": "TeleOCR",
+      "owner": "LightOn",
+      "region": "海外",
+      "type": "doc-parse-vlm",
+      "params": "1.4B",
+      "license": "Apache-2.0",
+      "scores": {
+        "omnidocbench_v16": 96.91
+      },
+      "scarce": 4,
+      "reason": "榜单第二（96.91）+ Apache 全开放，缺它榜单叙事不完整",
+      "status": "pick",
+      "note": "2026-08-17 发布"
+    },
+    {
+      "id": "mineru25-pro",
+      "name": "MinerU2.5-Pro",
+      "owner": "OpenDataLab（上海 AI Lab）",
+      "region": "国产",
+      "type": "doc-parse-vlm",
+      "params": "1.2B",
+      "license": "Apache-2.0（权重）",
+      "scores": {
+        "omnidocbench_v16": 95.75
+      },
+      "scarce": 4,
+      "reason": "81k 星工具链之王的模型层，CJK/公式口碑强",
+      "status": "pick",
+      "note": "MinerU 4.0 工具链内置；CPU 档可用"
+    },
+    {
+      "id": "dots-mocr",
+      "name": "dots.mocr（dots.ocr 1.5）",
+      "owner": "rednote（小红书）",
+      "region": "国产",
+      "type": "doc-parse-vlm",
+      "params": "3B",
+      "license": "MIT + 附加协议",
+      "scores": {
+        "omnidocbench_v16": 90.77,
+        "olmocr_bench": 83.9
+      },
+      "scarce": 4,
+      "reason": "小红书国产 + MIT + 本仓库归档过 dots.ocr，续测有连贯性",
+      "status": "pick",
+      "note": "2026-03-19；plain-text 模式默认去页眉页脚"
+    },
+    {
+      "id": "chandra-ocr-2",
+      "name": "Chandra OCR 2",
+      "owner": "Datalab",
+      "region": "海外",
+      "type": "doc-parse-vlm",
+      "params": "5.3B",
+      "license": "Modified OpenRAIL-M（$2M 营收/融资门槛）",
+      "scores": {
+        "olmocr_bench": 85.8
+      },
+      "scarce": 3,
+      "reason": "手写/90+ 语种强项 + 许可门槛本身就是选题",
+      "status": "pick",
+      "note": "2026-03；OmniParseBench 87.9"
+    },
+    {
+      "id": "lightonocr-3",
+      "name": "LightOnOCR-3",
+      "owner": "LightOn",
+      "region": "海外",
+      "type": "doc-parse-vlm",
+      "params": "4.5B / 0.85B",
+      "license": "Apache-2.0",
+      "scores": {
+        "olmocr_bench": 86.3
+      },
+      "scarce": 3,
+      "reason": "双尺寸新秀（4B/0.8B）",
+      "status": "watch",
+      "note": "2026-10-08"
+    },
+    {
+      "id": "indra-ocr",
+      "name": "Indra OCR",
+      "owner": "Datalab",
+      "region": "海外",
+      "type": "doc-parse-vlm",
+      "params": "12.3M（微型）",
+      "license": "AI PUBS Open RAIL-M（modified · 限商用）",
+      "scores": {
+        "omniparsebench": 71.4
+      },
+      "scarce": 3,
+      "reason": "12M 微型=极致效率话题；已随 RapidOCRLite 入库（lite 档内置权重）",
+      "status": "watch",
+      "note": "rapidocrlite lite 档 det/识别权重来源"
+    },
+    {
+      "id": "olmocr-2",
+      "name": "olmOCR-2",
+      "owner": "Ai2（AllenAI）",
+      "region": "海外",
+      "type": "doc-parse-vlm",
+      "params": "8.3B",
+      "license": "Apache-2.0",
+      "scores": {
+        "omnidocbench_v16": 85.74,
+        "olmocr_bench": 82.4
+      },
+      "scarce": 3,
+      "reason": "完整 PDF→Markdown 工具链 + 单元测试式评测方法论（olmOCR-Bench 出处方）",
+      "status": "watch",
+      "note": "2025-10-21；FP8 10GB 可跑"
+    },
+    {
+      "id": "nemotron-3.5-parse",
+      "name": "Nemotron 3.5 Parse",
+      "owner": "NVIDIA",
+      "region": "海外",
+      "type": "doc-parse-vlm",
+      "params": "0.63B",
+      "license": "NVIDIA 开放模型许可（待核）",
+      "scores": {
+        "omniparsebench": 80.0
+      },
+      "scarce": 2,
+      "reason": "NVIDIA 入场 + 0.63B 轻量",
+      "status": "watch",
+      "note": "许可待核后才可评估商用"
+    },
+    {
+      "id": "infinity-parser2",
+      "name": "Infinity-Parser2",
+      "owner": "待核",
+      "region": "海外",
+      "type": "doc-parse-vlm",
+      "params": "35.1B (MoE) / 2.2B (Flash)",
+      "license": "待核",
+      "scores": {
+        "omniparsebench": 87.0
+      },
+      "scarce": 2,
+      "reason": "MoE 路线代表",
+      "status": "watch",
+      "note": "出品方与许可未查证，登记备忘"
+    },
+    {
+      "id": "tesseract-55",
+      "name": "Tesseract 5.5.x",
+      "owner": "Google",
+      "region": "海外",
+      "type": "classic-engine",
+      "params": "n/a",
+      "license": "Apache-2.0",
+      "scores": {},
+      "scarce": 1,
+      "reason": "传统引擎对照组（榜单故事的「旧时代」锚点）",
+      "status": "watch",
+      "note": "2026-07 仍活跃；印刷体干净页可用"
+    },
+    {
+      "id": "mineru4-toolkit",
+      "name": "MinerU 4.0（工具链）",
+      "owner": "OpenDataLab",
+      "region": "国产",
+      "type": "toolkit",
+      "params": "1.2B VLM 档 / ONNX CPU 档",
+      "license": "Apache-2.0 + 附加条款（$20M 月营收门槛）",
+      "scores": {
+        "olmocr_bench_pipeline": 72.7,
+        "cpu_tier": 74.6
+      },
+      "scarce": 3,
+      "reason": "81k 星解析工具链之王，CJK/公式主场",
+      "status": "toolkit",
+      "note": "4.0.12（2026-10-11）"
+    },
+    {
+      "id": "marker-22",
+      "name": "Marker 2.2（工具链）",
+      "owner": "Datalab",
+      "region": "海外",
+      "type": "toolkit",
+      "params": "内置 Surya 2.5 + Indra",
+      "license": "代码 Apache-2.0 · 权重 OpenRAIL-M（$5M 门槛）",
+      "scores": {
+        "omniparsebench_balanced": 88.9,
+        "olmocr_bench": 76.0
+      },
+      "scarce": 3,
+      "reason": "GPU 吞吐强的解析管线，OmniParseBench 88.9",
+      "status": "toolkit",
+      "note": "2026-07 v2.0 发布"
+    },
+    {
+      "id": "docling",
+      "name": "Docling（工具链）",
+      "owner": "IBM",
+      "region": "海外",
+      "type": "toolkit",
+      "params": "布局+表格结构模型",
+      "license": "MIT（最干净）",
+      "scores": {
+        "olmocr_bench": 50.3
+      },
+      "scarce": 2,
+      "reason": "MIT + 格式最广 + 可离线，企业向首选",
+      "status": "toolkit",
+      "note": "支持 PDF/Office/EPUB/音视频转写"
+    },
+    {
+      "id": "unimernet",
+      "name": "UniMERNet",
+      "owner": "OpenDataLab（上海 AI Lab）",
+      "region": "国产",
+      "type": "formula-recog",
+      "params": "1.2B",
+      "license": "Apache-2.0（待核）",
+      "scores": {
+        "unimertest_exp_rate": 0.48,
+        "cdm": 0.968
+      },
+      "scarce": 4,
+      "reason": "公式识别事实基准（UniMER-1M 数据集 106 万对出处方），PRD S2 就点名过",
+      "status": "pick",
+      "note": "2024 经典；GPT-4o/UniMER-Test 对比多以此为准；评测新指标 CDM 出处同一团队",
+      "planned_episode": "ep16"
+    },
+    {
+      "id": "pp-formulanet",
+      "name": "PP-FormulaNet-S/L",
+      "owner": "Baidu（百度）",
+      "region": "国产",
+      "type": "formula-recog",
+      "params": "58M / 179M",
+      "license": "Apache-2.0",
+      "scores": {
+        "unimertest_avg_bleu": 0.8712,
+        "speedup_vs_unimernet": "5-11x"
+      },
+      "scarce": 4,
+      "reason": "国产 + 效率碾压（比 UniMERNet 快 5-11 倍且 BLEU 更高），公式赛道效率叙事",
+      "status": "pick",
+      "note": "PP-Formula_plus-L 为升级版（MinerU2.5 论文同表对打）",
+      "planned_episode": "ep16"
+    },
+    {
+      "id": "texteller-2",
+      "name": "TexTeller 2.0",
+      "owner": "待核（Tex80M 团队）",
+      "region": "海外",
+      "type": "formula-recog",
+      "params": "298M",
+      "license": "待核",
+      "scores": {
+        "hwe_epmr": 97.9,
+        "tex80m_test": "四类全胜"
+      },
+      "scarce": 4,
+      "reason": "手写公式识别 97.9 EPMR 最强 + Tex80M 超长公式数据集（1.37 万条 500+ 长度）",
+      "status": "pick",
+      "note": "2025-08 arXiv；训练集规模超 UniMER-1M",
+      "planned_episode": "ep16"
+    },
+    {
+      "id": "pix2tex",
+      "name": "pix2tex",
+      "owner": "lukas-blecher（社区）",
+      "region": "海外",
+      "type": "formula-recog",
+      "params": "13-25M",
+      "license": "MIT（待核）",
+      "scores": {
+        "spe_bleu": 0.878,
+        "exp_rate_cdm": 0.291
+      },
+      "scarce": 2,
+      "reason": "轻量公式老将，对照组价值",
+      "status": "watch",
+      "note": "CDM 论文里作为基础对照",
+      "planned_episode": "ep16"
+    },
+    {
+      "id": "texify",
+      "name": "Texify",
+      "owner": "VikParuchuri（Marker 同作者）",
+      "region": "海外",
+      "type": "formula-recog",
+      "params": "625M",
+      "license": "待核",
+      "scores": {
+        "exp_rate": 0.229,
+        "cdm": 0.755
+      },
+      "scarce": 2,
+      "reason": "Marker 系公式模型",
+      "status": "watch",
+      "note": "2024",
+      "planned_episode": "ep16"
+    },
+    {
+      "id": "tatr",
+      "name": "Table Transformer (TATR)",
+      "owner": "Microsoft",
+      "region": "海外",
+      "type": "table-recog",
+      "params": "DETR 系",
+      "license": "Apache-2.0",
+      "scores": {
+        "pubtables_1m": "经典基准"
+      },
+      "scarce": 3,
+      "reason": "表格识别经典（PubTables-1M 出处方），POTATR/TableSeq 等新作的基线",
+      "status": "watch",
+      "note": "2021；检测+结构两模型",
+      "planned_episode": "ep18"
+    },
+    {
+      "id": "potatr",
+      "name": "POTATR",
+      "owner": "Kensho Technologies",
+      "region": "海外",
+      "type": "table-recog",
+      "params": "29M",
+      "license": "Apache-2.0（待核）",
+      "scores": {
+        "grits_con_ptv2": 0.965,
+        "speed": "130x faster vs MLLM"
+      },
+      "scarce": 4,
+      "reason": "页面级表格抽取 29M 微型反超前沿 MLLM（GriTS 0.965），微型化+空间定位话题",
+      "status": "pick",
+      "note": "2026-06 arXiv；输出带 bbox 可视核验",
+      "planned_episode": "ep18"
+    },
+    {
+      "id": "tableseq",
+      "name": "TableSeq",
+      "owner": "待核（hamdilaziz）",
+      "region": "海外",
+      "type": "table-recog",
+      "params": "待核",
+      "license": "待核",
+      "scores": {
+        "teds_pubtabnet": 95.23,
+        "teds_fintabnet": 97.45
+      },
+      "scarce": 3,
+      "reason": "2026 新作单流统一生成（结构+内容+坐标）SOTA 候选",
+      "status": "watch",
+      "note": "2026-04 arXiv；代码待放出",
+      "planned_episode": "ep18"
+    },
+    {
+      "id": "trocr-handwritten",
+      "name": "TrOCR（handwritten 三档）",
+      "owner": "Microsoft",
+      "region": "海外",
+      "type": "handwriting-recog",
+      "params": "small/base/large",
+      "license": "MIT",
+      "scores": {
+        "iam_cer_large": 2.89,
+        "word_f1_gnhk": 64.3
+      },
+      "scarce": 3,
+      "reason": "开源手写事实基准（IAM 微调）；实测手写 word F1 64.3% 碾压 PaddleOCR(48.9)/EasyOCR(15)",
+      "status": "pick",
+      "note": "HF microsoft/trocr-*-handwritten；行级输入，对裁剪敏感",
+      "planned_episode": "ep17"
+    },
+    {
+      "id": "htr-jand",
+      "name": "HTR-JAND",
+      "owner": "待核",
+      "region": "海外",
+      "type": "handwriting-recog",
+      "params": "待核",
+      "license": "待核",
+      "scores": {
+        "iam_cer": 1.23
+      },
+      "scarce": 3,
+      "reason": "IAM 已发表最佳（CER 1.23%），超越人类转写带",
+      "status": "watch",
+      "note": "arXiv:2412.18524",
+      "planned_episode": "ep17"
+    },
+    {
+      "id": "logo-htr",
+      "name": "LoGo-HTR",
+      "owner": "待核（WACV 2026）",
+      "region": "海外",
+      "type": "handwriting-recog",
+      "params": "待核",
+      "license": "开源（代码+模型）",
+      "scores": {
+        "iam_cer_80pct_labels": 2.31
+      },
+      "scarce": 3,
+      "reason": "自监督路线（SSL-HWD 1000 万词无标注），20% 标注即打平全监督 TrOCR",
+      "status": "watch",
+      "note": "WACV 2026；logo-ssl.github.io",
+      "planned_episode": "ep17"
+    },
+    {
+      "id": "typhoon-ocr2",
+      "name": "Typhoon OCR V2（2B/0.8B）",
+      "owner": "typhoon-ai（泰国 Siam.AI 系）",
+      "region": "东南亚（泰国）",
+      "type": "doc-parse-vlm",
+      "params": "2B / 0.8B",
+      "license": "Apache-2.0",
+      "scores": {
+        "mdpbench_th": 81.3,
+        "thaiocrbench": 59.9,
+        "omnidocbench_v16": 90.97
+      },
+      "scarce": 4,
+      "reason": "东南亚最高水平解析模型（MDPBench 泰语 81.3 超基座 20 分且英语不掉）；**0.8B=我们已测 OvisOCR2 的泰语微调**（同源分支）；开源训练法含 GRPO 防复读环 + 可复现评测套件",
+      "status": "pick",
+      "note": "arXiv:2611.27494；2B 基座=Infinity-Parser2-Flash；评测套件 github.com/srn-source/evaluation_thai_ocr（11 模型×5 基准）；训练数据集人工审核制申请",
+      "planned_episode": "ep14"
+    },
+    {
+      "id": "openthai2.2-text",
+      "name": "OpenThai2.2-OCR-Text",
+      "owner": "iApp/OpenThai（泰国）",
+      "region": "东南亚（泰国）",
+      "type": "classic-engine",
+      "params": "2.02M（CPU）",
+      "license": "Apache-2.0",
+      "scores": {
+        "thai_printed_12sets": 88.2,
+        "royal_gazette": 97.8
+      },
+      "scarce": 4,
+      "reason": "2M 参数 CPU 引擎（PP-OCRv6-tiny 检测+泰语 CTC 识别）：皇家公报 97.8、57000 页/小时——极致微型化路线代表",
+      "status": "pick",
+      "note": "PP-OCRv6-tiny 基座（Apache-2.0）微调；ONNX/OpenVINO；手写不支持（10.3 vs Typhoon 69.8）",
+      "planned_episode": "ep14"
+    },
+    {
+      "id": "openthai2.2-markdown",
+      "name": "OpenThai2.2-OCR-Markdown",
+      "owner": "iApp/OpenThai（泰国）",
+      "region": "东南亚（泰国）",
+      "type": "doc-parse-vlm",
+      "params": "0.63B",
+      "license": "OpenMDW-1.1（Nemotron 衍生）",
+      "scores": {
+        "thai_docs_tables": 95.0,
+        "mdpbench": 86.1,
+        "omnidocbench_v16": 77.9
+      },
+      "scarce": 3,
+      "reason": "泰文文档+表格 95.0 超 Typhoon（公式弱 77.9）——Nemotron 3.5 Parse 泰语微调，区域微调生态案例",
+      "status": "watch",
+      "note": "158k 下载/月；衍生许可 OpenMDW-1.1 商用须读条款",
+      "planned_episode": "ep14"
+    },
+    {
+      "id": "p220-thaiocr-9b",
+      "name": "P220-ThaiOCR-9B",
+      "owner": "Porsuk Rungarunsrisuk（泰国个人）",
+      "region": "东南亚（泰国）",
+      "type": "doc-parse-vlm",
+      "params": "9B",
+      "license": "Apache-2.0",
+      "scores": {
+        "thaiocrbench": 0.696,
+        "vs_gpt61sol": "+（转写 5 任务）"
+      },
+      "scarce": 3,
+      "reason": "ThaiOCRBench 开源第一（超 Qwen3.6-35B-A3B 与 GPT-6.1 Sol 转写均分）——个人开发者逆袭案例",
+      "status": "watch",
+      "note": "Qwen3.5-9B 基座；v1.1 2026-11-24；含 GGUF 量化全档"
+    },
+    {
+      "id": "vietocr",
+      "name": "VietOCR（Transformer OCR）",
+      "owner": "pbcquoc（越南）",
+      "region": "东南亚（越南）",
+      "type": "classic-engine",
+      "params": "VGG19+Transformer",
+      "license": "Apache-2.0",
+      "scores": {
+        "full_seq_acc": 88.0,
+        "char_acc": 98.1
+      },
+      "scarce": 3,
+      "reason": "越南语事实标准（10M 图训练，pip install vietocr），手写+印刷通吃",
+      "status": "pick",
+      "note": "seq2seq 档 12ms/张（工业用）；配套 vietnamese-ocr-toolbox 生态（PAN 检测+PhoBERT 纠错）"
+    },
+    {
+      "id": "sea-lion-v4-vl",
+      "name": "Qwen/Gemma-SEA-LION v4-VL",
+      "owner": "aisingapore（AI Singapore）",
+      "region": "东南亚（新加坡）",
+      "type": "doc-parse-vlm",
+      "params": "8B / 27B",
+      "license": "待核",
+      "scores": {},
+      "scarce": 2,
+      "reason": "东南亚多语言 VLM 国家队（覆盖 11 语种路线），OCR 能力未单独实测——待查证细节",
+      "status": "watch",
+      "note": "2026-11-28 搜索被限流未取得细节（模型卡/许可/OCR 基准均待核）",
+      "planned_episode": "ep14"
+    }
+  ],
+  "schedule_note": "排期（2026-11-29 拍板，先登记不执行）：ep14 东南亚盲区（12-9）· ep15 国产双旗舰（12-23）· ep16 公式 CDM（1-6）· ep17 手写（1-20）· ep18 表格（2-3）。双周三发，机动速评不占期号。",
+  "content_ideas": [
+    {
+      "title": "什么是微调？OCR 模型微调都是怎么做的、关联性是什么",
+      "trigger": "ep14（泰语实测）中 Typhoon=OvisOCR2 微调产物引出",
+      "outline": "①什么是微调（vs 从零训练）②OCR 微调的常见做法（全参 SFT / LoRA / GRPO 后训练 / 数据管线）③基座→微调→专版的关联图（OvisOCR2→Typhoon、Nemotron→OpenThai2.2-Markdown 等实例都是现成案例）",
+      "status": "已立项（ep14 下期预告挂钩）",
+      "source": "ep14 读者引申 + 调研素材（Typhoon 报告 arXiv:2611.27494 的 SFT/GRPO 管线是现成案例）"
+    }
+  ]
+}

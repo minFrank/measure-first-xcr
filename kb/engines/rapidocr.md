@@ -8,6 +8,9 @@ star_at: （见仓库，建卡时未记录）
 lineage: PaddleOCR 模型 + ONNXRuntime 推理（RapidOCR 家族）
 first_tested: 2026-10-23
 last_tested: 2026-10-23
+version: 5.0.0a15（ep12 manifest_rapidocrlite.json 登记）
+upstream_kind: pypi
+upstream_url: https://pypi.org/project/rapidocr/
 ---
 
 # RapidOCR

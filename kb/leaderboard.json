@@ -1,13 +1,14 @@
 {
  "schema": 1,
  "generated_by": "scripts/kb_leaderboard.py",
- "generated_at": "2026-11-24 08:36:17",
+ "generated_at": "2026-11-28 15:50:11",
  "criteria_note": "只有 criteria_ref 相同的期理论上可合榜；本文件按期分榜，不做跨期总排名",
  "boards": [
   {
    "episode": "ep11",
    "date": "2026-10-23",
    "criteria_ref": "cer-v1@1",
+   "gt_version": "",
    "samples": 14,
    "ranked_by": "cer_median（升序，越低越好）",
    "order_note": "同期内排序；跨期不合并见文件尾 notes",
@@ -19,7 +20,12 @@
      "samples": 7,
      "cer_median": 0.0,
      "wall_median_s": 227.6639,
-     "peak_rss_mb_median": 4857.4
+     "peak_rss_mb_median": 4857.4,
+     "weights_sha": null,
+     "criteria_version": "cer-v1@1",
+     "gt_version": "",
+     "tie_group": null,
+     "p90": null
     },
     {
      "engine": "paddleocr",
@@ -28,7 +34,12 @@
      "samples": 14,
      "cer_median": 0.013726,
      "wall_median_s": 45.28655,
-     "peak_rss_mb_median": 1406.05
+     "peak_rss_mb_median": 1406.05,
+     "weights_sha": null,
+     "criteria_version": "cer-v1@1",
+     "gt_version": "",
+     "tie_group": null,
+     "p90": null
     },
     {
      "engine": "rapidocr",
@@ -37,7 +48,12 @@
      "samples": 14,
      "cer_median": 0.088887,
      "wall_median_s": 4.338,
-     "peak_rss_mb_median": 368.35
+     "peak_rss_mb_median": 368.35,
+     "weights_sha": null,
+     "criteria_version": "cer-v1@1",
+     "gt_version": "",
+     "tie_group": null,
+     "p90": null
     }
    ]
   },
@@ -45,6 +61,7 @@
    "episode": "ep12",
    "date": "2026-10-26",
    "criteria_ref": "cer-v1@1",
+   "gt_version": "",
    "samples": 26,
    "ranked_by": "cer_median（升序，越低越好）",
    "order_note": "同期内排序；跨期不合并见文件尾 notes",
@@ -56,7 +73,12 @@
      "samples": 26,
      "cer_median": 0.0,
      "wall_median_s": 52.6811,
-     "peak_rss_mb_median": 3360.6
+     "peak_rss_mb_median": 3360.6,
+     "weights_sha": null,
+     "criteria_version": "cer-v1@1",
+     "gt_version": "",
+     "tie_group": null,
+     "p90": null
     },
     {
      "engine": "paddleocr",
@@ -65,7 +87,12 @@
      "samples": 26,
      "cer_median": 0.035232,
      "wall_median_s": 22.50965,
-     "peak_rss_mb_median": 1843.85
+     "peak_rss_mb_median": 1843.85,
+     "weights_sha": null,
+     "criteria_version": "cer-v1@1",
+     "gt_version": "",
+     "tie_group": null,
+     "p90": null
     },
     {
      "engine": "simdpaddleocr-default",
@@ -74,7 +101,12 @@
      "samples": 26,
      "cer_median": 0.039126,
      "wall_median_s": 2.78645,
-     "peak_rss_mb_median": 744.95
+     "peak_rss_mb_median": 744.95,
+     "weights_sha": null,
+     "criteria_version": "cer-v1@1",
+     "gt_version": "",
+     "tie_group": null,
+     "p90": null
     },
     {
      "engine": "simdpaddleocr",
@@ -83,7 +115,12 @@
      "samples": 26,
      "cer_median": 0.039126,
      "wall_median_s": 2.9392,
-     "peak_rss_mb_median": 754.1
+     "peak_rss_mb_median": 754.1,
+     "weights_sha": null,
+     "criteria_version": "cer-v1@1",
+     "gt_version": "",
+     "tie_group": null,
+     "p90": null
     },
     {
      "engine": "rapidocrlite-medium",
@@ -92,7 +129,12 @@
      "samples": 26,
      "cer_median": 0.040696,
      "wall_median_s": 2.72875,
-     "peak_rss_mb_median": 688.4
+     "peak_rss_mb_median": 688.4,
+     "weights_sha": null,
+     "criteria_version": "cer-v1@1",
+     "gt_version": "",
+     "tie_group": null,
+     "p90": null
     },
     {
      "engine": "easyocr",
@@ -101,7 +143,12 @@
      "samples": 26,
      "cer_median": 0.122778,
      "wall_median_s": 4.7762,
-     "peak_rss_mb_median": 1463.95
+     "peak_rss_mb_median": 1463.95,
+     "weights_sha": null,
+     "criteria_version": "cer-v1@1",
+     "gt_version": "",
+     "tie_group": null,
+     "p90": null
     }
    ]
   },
@@ -109,6 +156,7 @@
    "episode": "ep13",
    "date": "2026-11-10",
    "criteria_ref": "cer-v1@1",
+   "gt_version": "240640c187d62b1ee43b5c14e9981329ed75feea8f7c17d16bdc8e44ab631d90",
    "samples": 36,
    "ranked_by": "cer_median（升序，越低越好）",
    "order_note": "同期内排序；跨期不合并见文件尾 notes",
@@ -120,7 +168,12 @@
      "samples": 33,
      "cer_median": 0.045483,
      "wall_median_s": 48.6685,
-     "peak_rss_mb_median": null
+     "peak_rss_mb_median": null,
+     "weights_sha": "f5fb340e043e51f4df1adf401bb0fb08a0c293eca4186f2cb86a6ebe26e01997",
+     "criteria_version": "cer-v1@1",
+     "gt_version": "240640c187d62b1ee43b5c14e9981329ed75feea8f7c17d16bdc8e44ab631d90",
+     "tie_group": null,
+     "p90": null
     },
     {
      "engine": "monkey_rec",
@@ -129,7 +182,12 @@
      "samples": 26,
      "cer_median": 0.066377,
      "wall_median_s": 100.3195,
-     "peak_rss_mb_median": null
+     "peak_rss_mb_median": null,
+     "weights_sha": null,
+     "criteria_version": "cer-v1@1",
+     "gt_version": "240640c187d62b1ee43b5c14e9981329ed75feea8f7c17d16bdc8e44ab631d90",
+     "tie_group": null,
+     "p90": null
     },
     {
      "engine": "xiaomi_vl",
@@ -138,7 +196,12 @@
      "samples": 26,
      "cer_median": 0.072175,
      "wall_median_s": 66.766,
-     "peak_rss_mb_median": null
+     "peak_rss_mb_median": null,
+     "weights_sha": null,
+     "criteria_version": "cer-v1@1",
+     "gt_version": "240640c187d62b1ee43b5c14e9981329ed75feea8f7c17d16bdc8e44ab631d90",
+     "tie_group": null,
+     "p90": null
     },
     {
      "engine": "surya_2_5",
@@ -147,7 +210,12 @@
      "samples": 27,
      "cer_median": 0.076177,
      "wall_median_s": 76.00825,
-     "peak_rss_mb_median": null
+     "peak_rss_mb_median": null,
+     "weights_sha": "b006d36d8c1e6c0a42c58949f4f7d0544b68d7b889879a597eeebbf0f7f41355",
+     "criteria_version": "cer-v1@1",
+     "gt_version": "240640c187d62b1ee43b5c14e9981329ed75feea8f7c17d16bdc8e44ab631d90",
+     "tie_group": null,
+     "p90": null
     },
     {
      "engine": "ovis_ocr2",
@@ -156,7 +224,12 @@
      "samples": 28,
      "cer_median": 0.086196,
      "wall_median_s": 73.9185,
-     "peak_rss_mb_median": null
+     "peak_rss_mb_median": null,
+     "weights_sha": "7efe85142d7823f20719298273cb3f4734ed7b8f2f81c31ff053233895d92474",
+     "criteria_version": "cer-v1@1",
+     "gt_version": "240640c187d62b1ee43b5c14e9981329ed75feea8f7c17d16bdc8e44ab631d90",
+     "tie_group": null,
+     "p90": null
     },
     {
      "engine": "oxr",
@@ -165,7 +238,12 @@
      "samples": 26,
      "cer_median": 0.086653,
      "wall_median_s": 118.173,
-     "peak_rss_mb_median": null
+     "peak_rss_mb_median": null,
+     "weights_sha": "47f449d1bb652a1302b1854ae2c216d0b7b28e509cc794d5ce0a94af29ce2a40",
+     "criteria_version": "cer-v1@1",
+     "gt_version": "240640c187d62b1ee43b5c14e9981329ed75feea8f7c17d16bdc8e44ab631d90",
+     "tie_group": null,
+     "p90": null
     }
    ]
   }

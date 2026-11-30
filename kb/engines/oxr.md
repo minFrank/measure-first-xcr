@@ -8,6 +8,9 @@ star_at: 3627（2026-11-24 GitHub API，SoMarkAI/OXR）
 lineage: 文档解析（版面 D-FINE + OXR 识别）
 first_tested: 2026-11-10
 last_tested: 2026-11-10
+version: 1.0 · commit c708407f9d2b（HF 下载件）
+upstream_kind: hf
+upstream_url: https://huggingface.co/SoMarkAI/OXR
 ---
 
 # OXR-Doc

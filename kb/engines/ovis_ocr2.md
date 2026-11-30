@@ -8,6 +8,9 @@ star_at: 不适用（HF 模型，无 GitHub 仓库；2026-11-24）
 lineage: VLM（Ovis 系）OCR
 first_tested: 2026-11-10
 last_tested: 2026-11-10
+version: commit cbdede82e048（HF 下载件）
+upstream_kind: hf
+upstream_url: https://huggingface.co/ATH-MaaS/OvisOCR2
 ---
 
 # OvisOCR2

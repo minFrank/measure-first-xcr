@@ -8,6 +8,9 @@ star_at: （同 RapidOCR 仓库）
 lineage: RapidOCR 家族的 lite-medium 档（同族不同模型档位）
 first_tested: 2026-10-26
 last_tested: 2026-10-26
+version: 5.0.0a15 + 权重 modelscope RapidOCR v3.10.0
+upstream_kind: pypi
+upstream_url: https://pypi.org/project/rapidocr/
 ---
 
 # RapidOCR（lite-medium 档）

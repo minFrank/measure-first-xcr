@@ -8,6 +8,9 @@ star_at: 30163（2026-11-24 GitHub API）
 lineage: CRNN 系（检测 CRAFT + 识别 CRNN/CTC），非 VLM
 first_tested: 2026-10-26
 last_tested: 2026-10-26
+version: 未登记（ep11 未记 pip 版本）
+upstream_kind: pypi
+upstream_url: https://pypi.org/project/easyocr/
 ---
 
 # EasyOCR

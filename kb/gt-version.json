@@ -1,0 +1,9 @@
+{
+ "hash_method": "sha256 dir-tree of gt/",
+ "episodes": {
+  "ep13-docparse": {
+   "gt_tree_sha256": "240640c187d62b1ee43b5c14e9981329ed75feea8f7c17d16bdc8e44ab631d90",
+   "file_count": 28
+  }
+ }
+}

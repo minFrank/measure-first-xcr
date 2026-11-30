@@ -8,6 +8,9 @@ star_at: 93081（2026-11-24 GitHub API）
 lineage: PP-OCR 流水线（DB 检测 + CRNN/SVTR 识别），非 VLM
 first_tested: 2026-10-23
 last_tested: 2026-10-26
+version: 3.7.0（ep12 manifest_paddleocr.json 登记）
+upstream_kind: pypi
+upstream_url: https://pypi.org/project/paddleocr/
 ---
 
 # PaddleOCR

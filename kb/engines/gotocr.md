@@ -8,6 +8,9 @@ star_at: 8227（2026-11-24 GitHub API）
 lineage: VLM（GOT-OCR2.0）
 first_tested: 2026-10-23
 last_tested: 2026-10-23
+version: 未登记（第三方转换仓无版本标签）
+upstream_kind: github
+upstream_url: https://github.com/RufusRubin777/GOT-OCR2_0_CPU
 ---
 
 # GOT-OCR2.0
