@@ -1,0 +1,217 @@
+{
+ "scope": "ep15 stratified-150 run, main-library full-text GT only",
+ "excluded_short_gt": [
+  "iam_test_0_011",
+  "iam_test_0_013",
+  "iam_test_20_034",
+  "thai_finegrained_0006",
+  "thai_finegrained_0007",
+  "thai_finegrained_0008"
+ ],
+ "engines": {
+  "deepseek": {
+   "n": 114,
+   "mean": 0.395,
+   "median": 0.1442,
+   "bad": 44,
+   "pooled": 0.4937
+  },
+  "deepseek_all120": {
+   "n": 120,
+   "mean": 0.8499,
+   "median": 0.1577,
+   "bad": 49
+  },
+  "hunyuan": {
+   "n": 114,
+   "mean": 0.3218,
+   "median": 0.0502,
+   "bad": 27,
+   "pooled": 0.2416
+  },
+  "hunyuan_all120": {
+   "n": 120,
+   "mean": 0.7914,
+   "median": 0.0552,
+   "bad": 32
+  }
+ },
+ "paired": {
+  "n": 114,
+  "deepseek_win": 23,
+  "hunyuan_win": 72,
+  "tie": 19
+ },
+ "buckets": {
+  "book": {
+   "n": 2,
+   "deepseek_mean": 0.0267,
+   "hunyuan_mean": 0.0027,
+   "deepseek_median": 0.0267,
+   "hunyuan_median": 0.0027
+  },
+  "contract": {
+   "n": 1,
+   "deepseek_mean": 0.0318,
+   "hunyuan_mean": 0.0477,
+   "deepseek_median": 0.0318,
+   "hunyuan_median": 0.0477
+  },
+  "doc": {
+   "n": 18,
+   "deepseek_mean": 1.2817,
+   "hunyuan_mean": 0.7074,
+   "deepseek_median": 0.6788,
+   "hunyuan_median": 0.2642
+  },
+  "hand": {
+   "n": 22,
+   "deepseek_mean": 0.4475,
+   "hunyuan_mean": 0.4262,
+   "deepseek_median": 0.1842,
+   "hunyuan_median": 0.0084
+  },
+  "invoice": {
+   "n": 28,
+   "deepseek_mean": 0.2045,
+   "hunyuan_mean": 0.3739,
+   "deepseek_median": 0.1919,
+   "hunyuan_median": 0.1482
+  },
+  "menu": {
+   "n": 1,
+   "deepseek_mean": 0.0103,
+   "hunyuan_mean": 0.0,
+   "deepseek_median": 0.0103,
+   "hunyuan_median": 0.0
+  },
+  "mixed": {
+   "n": 1,
+   "deepseek_mean": 0.028,
+   "hunyuan_mean": 0.0,
+   "deepseek_median": 0.028,
+   "hunyuan_median": 0.0
+  },
+  "paper": {
+   "n": 7,
+   "deepseek_mean": 0.0659,
+   "hunyuan_mean": 0.0832,
+   "deepseek_median": 0.0603,
+   "hunyuan_median": 0.0515
+  },
+  "poster": {
+   "n": 1,
+   "deepseek_mean": 0.0,
+   "hunyuan_mean": 0.0,
+   "deepseek_median": 0.0,
+   "hunyuan_median": 0.0
+  },
+  "resume": {
+   "n": 1,
+   "deepseek_mean": 0.0,
+   "hunyuan_mean": 0.0,
+   "deepseek_median": 0.0,
+   "hunyuan_median": 0.0
+  },
+  "shot": {
+   "n": 4,
+   "deepseek_mean": 0.7448,
+   "hunyuan_mean": 0.5493,
+   "deepseek_median": 0.9415,
+   "hunyuan_median": 0.6299
+  },
+  "table": {
+   "n": 28,
+   "deepseek_mean": 0.101,
+   "hunyuan_mean": 0.0457,
+   "deepseek_median": 0.0384,
+   "hunyuan_median": 0.0121
+  }
+ },
+ "top_corrections": [
+  {
+   "delta": 1.8501,
+   "engine": "hunyuan",
+   "sample": "pubtabnet_PMC2759935_007_01",
+   "old": 2.031,
+   "new": 0.1809
+  },
+  {
+   "delta": 1.7305,
+   "engine": "hunyuan",
+   "sample": "table_02",
+   "old": 1.7668,
+   "new": 0.0363
+  },
+  {
+   "delta": 1.0096,
+   "engine": "deepseek",
+   "sample": "pubtabnet_PMC4312593_002_00",
+   "old": 1.0096,
+   "new": 0.0
+  },
+  {
+   "delta": 0.9528,
+   "engine": "hunyuan",
+   "sample": "pubtabnet_PMC2064926_005_00",
+   "old": 0.9528,
+   "new": 0.0
+  },
+  {
+   "delta": 0.7478,
+   "engine": "deepseek",
+   "sample": "pubtabnet_PMC5679144_002_01",
+   "old": 0.7692,
+   "new": 0.0214
+  },
+  {
+   "delta": 0.7157,
+   "engine": "hunyuan",
+   "sample": "pubtabnet_PMC1626454_002_00",
+   "old": 0.717,
+   "new": 0.0013
+  },
+  {
+   "delta": 0.6684,
+   "engine": "deepseek",
+   "sample": "skew_03",
+   "old": 1.228,
+   "new": 0.5596
+  },
+  {
+   "delta": 0.5403,
+   "engine": "hunyuan",
+   "sample": "pubtabnet_PMC3826085_003_00",
+   "old": 0.5403,
+   "new": 0.0
+  },
+  {
+   "delta": 0.5403,
+   "engine": "deepseek",
+   "sample": "pubtabnet_PMC3826085_003_00",
+   "old": 0.6351,
+   "new": 0.0948
+  },
+  {
+   "delta": 0.4828,
+   "engine": "hunyuan",
+   "sample": "table_01",
+   "old": 0.4914,
+   "new": 0.0086
+  },
+  {
+   "delta": 0.4828,
+   "engine": "deepseek",
+   "sample": "table_01",
+   "old": 0.4914,
+   "new": 0.0086
+  },
+  {
+   "delta": 0.4169,
+   "engine": "hunyuan",
+   "sample": "pubtabnet_PMC3519711_003_00",
+   "old": 0.4227,
+   "new": 0.0058
+  }
+ ]
+}

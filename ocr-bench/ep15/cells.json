@@ -1,0 +1,22 @@
+{
+  "ep15": {
+    "title": "国产双旗舰 OCR 对比（DeepSeek-OCR 2 vs HunyuanOCR 1.5）",
+    "sample": "分层抽样 150 张 ×2 引擎（主库全文 GT 120 张计分，剔除 GT<20 字极端 6 → 主表 114）",
+    "method": "cer-v1：CER=(S+D+I)/N 归一化（去空格标点，保留中英数；预测侧 html 表转文本），池化统计",
+    "deepseek": {
+      "cer_median": 0.1442,
+      "cer_mean": 0.395,
+      "bad_cases": 44,
+      "win": 23
+    },
+    "hunyuan": {
+      "cer_median": 0.0502,
+      "cer_mean": 0.3218,
+      "bad_cases": 27,
+      "win": 72
+    },
+    "tie": 19,
+    "winner": "HunyuanOCR 1.5",
+    "notes": "简单版面（发票/简历/菜单/海报）两引擎接近满分；败例集中在泰语（全页/手写/文本）与拍摄件、SROIE 小票，表格场景经 html 表转文本修正后 DS 10.1%/HY 4.6%"
+  }
+}

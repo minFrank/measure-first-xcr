@@ -1,0 +1,16 @@
+{
+  "deepseek": {
+    "n": 120,
+    "cer_mean": 0.8499,
+    "cer_pooled": 0.5034,
+    "cer_median": 0.1629,
+    "bad_cases": 49
+  },
+  "hunyuan": {
+    "n": 120,
+    "cer_mean": 0.7914,
+    "cer_pooled": 0.2513,
+    "cer_median": 0.0572,
+    "bad_cases": 32
+  }
+}

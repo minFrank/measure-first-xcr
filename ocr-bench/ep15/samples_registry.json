@@ -1,0 +1,267 @@
+{
+ "ep15": {
+  "sample_count": 150,
+  "samples": [
+   "book_01",
+   "book_02",
+   "book_03",
+   "cn_doc_01",
+   "contract_01",
+   "hard_01",
+   "hard_02",
+   "invoice_01",
+   "invoice_02",
+   "lc_01",
+   "lc_02",
+   "lc_03",
+   "lowres_01",
+   "lowres_02",
+   "menu_01",
+   "mixed_01",
+   "paper_01",
+   "poster_01_ep12",
+   "poster_01_ep13",
+   "poster_02",
+   "resume_01",
+   "seal_01",
+   "seal_02",
+   "shot_01",
+   "shot_02",
+   "shot_03",
+   "skew_01",
+   "skew_02",
+   "skew_03",
+   "table_01",
+   "table_02",
+   "vert_01",
+   "vert_02",
+   "sroie_X00016469670",
+   "sroie_X00016469671",
+   "sroie_X51005200931",
+   "sroie_X51005230605",
+   "sroie_X51005230616",
+   "sroie_X51005230621",
+   "sroie_X51005230648",
+   "sroie_X51005230657",
+   "sroie_X51005230659",
+   "sroie_X51005268275",
+   "sroie_X51005288570",
+   "sroie_X51005337867",
+   "sroie_X51005337877",
+   "sroie_X51005361908",
+   "sroie_X51005361912",
+   "sroie_X51005361923",
+   "sroie_X51005433518",
+   "sroie_X51005433543",
+   "sroie_X51005433548",
+   "sroie_X51005442322",
+   "sroie_X51005442334",
+   "sroie_X51005442343",
+   "sroie_X51005442366",
+   "sroie_X51005442375",
+   "sroie_X51005442382",
+   "pubtabnet_PMC1626454_002_00",
+   "pubtabnet_PMC1845143_025_00",
+   "pubtabnet_PMC2064926_005_00",
+   "pubtabnet_PMC2270869_010_00",
+   "pubtabnet_PMC2311275_003_00",
+   "pubtabnet_PMC2753619_002_00",
+   "pubtabnet_PMC2759935_007_01",
+   "pubtabnet_PMC2776013_007_01",
+   "pubtabnet_PMC2838834_005_00",
+   "pubtabnet_PMC2893079_005_00",
+   "pubtabnet_PMC3519711_003_00",
+   "pubtabnet_PMC3563506_005_00",
+   "pubtabnet_PMC3826085_003_00",
+   "pubtabnet_PMC4003957_018_00",
+   "pubtabnet_PMC4312593_002_00",
+   "pubtabnet_PMC4517499_004_00",
+   "pubtabnet_PMC4682394_003_00",
+   "pubtabnet_PMC4840965_004_00",
+   "pubtabnet_PMC5134617_013_00",
+   "pubtabnet_PMC5433414_005_01",
+   "pubtabnet_PMC5467604_003_00",
+   "pubtabnet_PMC5485507_004_00",
+   "pubtabnet_PMC5679144_002_01",
+   "pubtabnet_PMC5709264_003_00",
+   "pubtabnet_PMC5897438_004_00",
+   "iam_test_0_003",
+   "iam_test_0_004",
+   "iam_test_0_011",
+   "iam_test_0_013",
+   "iam_test_0_014",
+   "iam_test_0_017",
+   "iam_test_100_107",
+   "iam_test_100_108",
+   "iam_test_100_109",
+   "iam_test_100_111",
+   "iam_test_100_115",
+   "iam_test_20_034",
+   "iam_test_40_044",
+   "iam_test_40_049",
+   "iam_test_40_055",
+   "iam_test_40_057",
+   "iam_test_60_061",
+   "iam_test_60_066",
+   "iam_test_60_074",
+   "iam_test_80_094",
+   "thai_finegrained_0006",
+   "thai_finegrained_0007",
+   "thai_finegrained_0008",
+   "thai_fullpage_0088",
+   "thai_fullpage_0125",
+   "thai_fullpage_0195",
+   "thai_fullpage_0247",
+   "thai_fullpage_0273",
+   "thai_fullpage_0455",
+   "thai_fullpage_0458",
+   "thai_fullpage_0461",
+   "thai_fullpage_0465",
+   "thai_fullpage_0476",
+   "thai_fullpage_1826",
+   "thai_hand_0295",
+   "thai_hand_0488",
+   "thai_hand_0589",
+   "thai_hand_1283",
+   "thai_hand_2757",
+   "thai_text_0274",
+   "thai_text_0297",
+   "thai_text_0900",
+   "thai_text_0904",
+   "thai_text_2627",
+   "thai_text_2630"
+  ],
+  "ref_copies": [
+   {
+    "name": "eastmoney_e42b6e1cd2d48113ff4db8854e539d828d632bf9b1757e10cb8ddb2cfc7b1393.pdf_12.jpg",
+    "source": "omnidocbench_cn",
+    "path": "data/reference_samples/omnidocbench_cn/images/eastmoney_e42b6e1cd2d48113ff4db8854e539d828d632bf9b1757e10cb8ddb2cfc7b1393.pdf_12.jpg"
+   },
+   {
+    "name": "eastmoney_5c22c7d248262382ae63af18e9ef65bd26ffdf78c2f3af32137e0b4f92a0ba92.pdf_4.jpg",
+    "source": "omnidocbench_cn",
+    "path": "data/reference_samples/omnidocbench_cn/images/eastmoney_5c22c7d248262382ae63af18e9ef65bd26ffdf78c2f3af32137e0b4f92a0ba92.pdf_4.jpg"
+   },
+   {
+    "name": "eastmoney_03e39833d520af7d1abb96dd624dcd15f2b57d061969d196e80922e2f590503f.pdf_22.jpg",
+    "source": "omnidocbench_cn",
+    "path": "data/reference_samples/omnidocbench_cn/images/eastmoney_03e39833d520af7d1abb96dd624dcd15f2b57d061969d196e80922e2f590503f.pdf_22.jpg"
+   },
+   {
+    "name": "eastmoney_fca0676d8b0c4d3926a2d02229fa3372f87a45dbfbf7472773c6dbe04d35af65.pdf_3.jpg",
+    "source": "omnidocbench_cn",
+    "path": "data/reference_samples/omnidocbench_cn/images/eastmoney_fca0676d8b0c4d3926a2d02229fa3372f87a45dbfbf7472773c6dbe04d35af65.pdf_3.jpg"
+   },
+   {
+    "name": "eastmoney_8b3e01e3cd92a034f45945887a5170602774a8480effda5bd791451578a93b7d.pdf_5.jpg",
+    "source": "omnidocbench_cn",
+    "path": "data/reference_samples/omnidocbench_cn/images/eastmoney_8b3e01e3cd92a034f45945887a5170602774a8480effda5bd791451578a93b7d.pdf_5.jpg"
+   },
+   {
+    "name": "eastmoney_7e9f2d3e6d80483c7556fe65fe39f432d669cee3dc80840f126db9c7d7140d52.pdf_1.jpg",
+    "source": "omnidocbench_cn",
+    "path": "data/reference_samples/omnidocbench_cn/images/eastmoney_7e9f2d3e6d80483c7556fe65fe39f432d669cee3dc80840f126db9c7d7140d52.pdf_1.jpg"
+   },
+   {
+    "name": "eastmoney_7c25f92e2ab21d83e1eada0e40a68e3151e7c1c2d673ddb12b0242fa3ab931ab.pdf_13.jpg",
+    "source": "omnidocbench_cn",
+    "path": "data/reference_samples/omnidocbench_cn/images/eastmoney_7c25f92e2ab21d83e1eada0e40a68e3151e7c1c2d673ddb12b0242fa3ab931ab.pdf_13.jpg"
+   },
+   {
+    "name": "eastmoney_5f75d8df19ab34c706ae823d8ed54f845b6a693e31c0fae19b16cdd94c32a636.pdf_2.jpg",
+    "source": "omnidocbench_cn",
+    "path": "data/reference_samples/omnidocbench_cn/images/eastmoney_5f75d8df19ab34c706ae823d8ed54f845b6a693e31c0fae19b16cdd94c32a636.pdf_2.jpg"
+   },
+   {
+    "name": "yanbaopptmerge_2d0d871a074b4818b16b4425cafac8dd221d91fbde8deae28efba2af50359c50.pdf_1.jpg",
+    "source": "omnidocbench_cn",
+    "path": "data/reference_samples/omnidocbench_cn/images/yanbaopptmerge_2d0d871a074b4818b16b4425cafac8dd221d91fbde8deae28efba2af50359c50.pdf_1.jpg"
+   },
+   {
+    "name": "eastmoney_3ad44cb9fef0899c347e83dec4ce05b65deaa17bbe9324bde97c0916afc98e0a.pdf_2.jpg",
+    "source": "omnidocbench_cn",
+    "path": "data/reference_samples/omnidocbench_cn/images/eastmoney_3ad44cb9fef0899c347e83dec4ce05b65deaa17bbe9324bde97c0916afc98e0a.pdf_2.jpg"
+   },
+   {
+    "name": "zh_newspaper_18_indoor_light_top_bend-out_blur.JPEG",
+    "source": "mdpbench",
+    "path": "data/reference_samples/mdpbench/images/zh_newspaper_18_indoor_light_top_bend-out_blur.JPEG"
+   },
+   {
+    "name": "en_newspaper_30_indoor_light_left_blur.JPEG",
+    "source": "mdpbench",
+    "path": "data/reference_samples/mdpbench/images/en_newspaper_30_indoor_light_left_blur.JPEG"
+   },
+   {
+    "name": "en_magazine_20_outdoor_light_top_screen_blur.JPEG",
+    "source": "mdpbench",
+    "path": "data/reference_samples/mdpbench/images/en_magazine_20_outdoor_light_top_screen_blur.JPEG"
+   },
+   {
+    "name": "en_paper_41_outdoor_underexposure_flashlight-on_down_blur.JPEG",
+    "source": "mdpbench",
+    "path": "data/reference_samples/mdpbench/images/en_paper_41_outdoor_underexposure_flashlight-on_down_blur.JPEG"
+   },
+   {
+    "name": "en_paper_39_outdoor_underexposure_flashlight-on_top_wrinkle_blur.JPEG",
+    "source": "mdpbench",
+    "path": "data/reference_samples/mdpbench/images/en_paper_39_outdoor_underexposure_flashlight-on_top_wrinkle_blur.JPEG"
+   },
+   {
+    "name": "en_paper_37_outdoor_underexposure_flashlight-on_top_blur.JPEG",
+    "source": "mdpbench",
+    "path": "data/reference_samples/mdpbench/images/en_paper_37_outdoor_underexposure_flashlight-on_top_blur.JPEG"
+   },
+   {
+    "name": "zh_val_45.jpg",
+    "source": "xfund_zh",
+    "path": "data/reference_samples/xfund_zh/images/zh_val_45.jpg"
+   },
+   {
+    "name": "zh_val_15.jpg",
+    "source": "xfund_zh",
+    "path": "data/reference_samples/xfund_zh/images/zh_val_15.jpg"
+   },
+   {
+    "name": "zh_val_1.jpg",
+    "source": "xfund_zh",
+    "path": "data/reference_samples/xfund_zh/images/zh_val_1.jpg"
+   },
+   {
+    "name": "zh_val_24.jpg",
+    "source": "xfund_zh",
+    "path": "data/reference_samples/xfund_zh/images/zh_val_24.jpg"
+   },
+   {
+    "name": "zh_val_22.jpg",
+    "source": "xfund_zh",
+    "path": "data/reference_samples/xfund_zh/images/zh_val_22.jpg"
+   },
+   {
+    "name": "zh_val_21.jpg",
+    "source": "xfund_zh",
+    "path": "data/reference_samples/xfund_zh/images/zh_val_21.jpg"
+   }
+  ],
+  "scored_main_gt": 120,
+  "excluded_short_gt": [
+   "iam_test_0_011",
+   "iam_test_0_013",
+   "iam_test_20_034",
+   "thai_finegrained_0006",
+   "thai_finegrained_0007",
+   "thai_finegrained_0008"
+  ],
+  "no_gt": [
+   "lowres_01",
+   "lowres_02",
+   "poster_01_ep12",
+   "poster_02",
+   "seal_01",
+   "seal_02",
+   "vert_01",
+   "vert_02"
+  ],
+  "note": "main library samples registered in ocr-bench/samples (episode_refs += ep15); ref copies stay in data/reference_samples (no license for redistribution)"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "episode": "ep15",
+ "date": "2026-12-05",
+ "title": "ep15 双旗舰 OCR（DeepSeek-OCR 2 / HunyuanOCR 1.5）分层抽样 150",
+ "code_git": "HEAD",
+ "spec_version": "V6d",
+ "criteria_ref": "cer-v1@1",
+ "models_dir": "D:/models/models/ocr/ep15-cn/",
+ "prompt_mode": "plain",
+ "engines": {
+  "deepseek_vl_v2": {
+   "display": "DeepSeek-OCR 2",
+   "raw_dir": "data/ep15_raw/deepseek"
+  },
+  "hunyuan_vl": {
+   "display": "HunyuanOCR 1.5",
+   "raw_dir": "data/ep15_raw/hunyuan"
+  }
+ },
+ "counts": {
+  "cells": 300,
+  "engines": 2,
+  "samples": 150,
+  "main_library": 128,
+  "ref_copies": 22,
+  "scored_gt": 120,
+  "headline_n": 114,
+  "excluded_gt_short": [
+   "iam_test_0_011",
+   "iam_test_0_013",
+   "iam_test_20_034",
+   "thai_finegrained_0006",
+   "thai_finegrained_0007",
+   "thai_finegrained_0008"
+  ],
+  "no_gt": [
+   "lowres_01",
+   "lowres_02",
+   "poster_01_ep12",
+   "poster_02",
+   "seal_01",
+   "seal_02",
+   "vert_01",
+   "vert_02"
+  ]
+ },
+ "source": {
+  "file": "data/ep15_results/merged_cer.json",
+  "sha256": "b70f58d452ba461c2452d53fdb0d69bc1712a8db4efb2c9c13b38ef6dd7f49a1",
+  "list": "data/ep15_sample_150.txt"
+ },
+ "notes": [
+  "scoring: CER=(S+D+I)/N, normalize=asr-tn-v1 (strip whitespace+punctuation incl pipe), pred-side html tables converted to text (decision 2026-12-02)",
+  "CER covers main-library full-text GT only; ref copies (22) have no full-text GT in the library and are excluded from CER (outputs archived, coverage 22/22)",
+  "summary headline excludes short GT (<20 normalized chars, 6 samples); per-sample values keep all 120",
+  "full run 623x2 NOT started - waiting for user approval of the pilot report"
+ ]
+}
