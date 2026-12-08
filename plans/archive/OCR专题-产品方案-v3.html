@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OCR 实测专题 · 产品方案 v3</title>
+<style>
+  :root{
+    --ink:#1a1d21; --mut:#5b6470; --line:#e6e9ef;
+    --blue:#2f6feb; --blue-bg:#f2f6ff; --amber:#8a6100; --amber-bg:#fff8e6;
+    --green:#0f7b46; --green-bg:#effaf3; --violet:#6b4fd8; --violet-bg:#f4f1ff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#f7f8fa;color:var(--ink);
+       font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+       line-height:1.75;font-size:16px}
+  .wrap{max-width:940px;margin:0 auto;padding:40px 20px 80px}
+  header.doc{border-bottom:2px solid var(--ink);padding-bottom:18px;margin-bottom:8px}
+  .kicker{font-size:13px;letter-spacing:.18em;color:var(--mut);text-transform:uppercase}
+  h1{font-size:30px;margin:6px 0 4px;letter-spacing:-.01em}
+  .meta{font-size:13px;color:var(--mut)}
+  h2{font-size:21px;margin:46px 0 12px;padding-left:12px;border-left:4px solid var(--blue)}
+  h3{font-size:17px;margin:26px 0 8px;color:#22262b}
+  h4{font-size:15.5px;margin:18px 0 6px}
+  p{margin:9px 0}
+  ul,ol{margin:8px 0;padding-left:22px}
+  li{margin:5px 0}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px;background:#fff}
+  th{background:#f2f4f7;text-align:left;font-weight:600}
+  th,td{border:1px solid var(--line);padding:9px 11px;vertical-align:top}
+  tr:nth-child(even) td{background:#fbfcfd}
+  code{background:#f2f4f7;padding:1px 6px;border-radius:4px;font-size:13.5px;
+       font-family:Consolas,"SF Mono",monospace}
+  pre{background:#1a1d21;color:#e6e9ef;padding:14px 16px;border-radius:8px;
+      overflow-x:auto;font-size:13px;line-height:1.6}
+  pre code{background:none;color:inherit;padding:0}
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:16px 0}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:680px){.grid2{grid-template-columns:1fr}}
+  .pill{display:inline-block;font-size:12px;padding:1px 9px;border-radius:99px;
+        background:var(--blue-bg);color:var(--blue);border:1px solid #c9d9ff;margin-right:6px}
+  .pill.g{background:var(--green-bg);color:var(--green);border-color:#bfe8d0}
+  .pill.a{background:var(--amber-bg);color:var(--amber);border-color:#f0dca8}
+  .pill.v{background:var(--violet-bg);color:var(--violet);border-color:#d9d0ff}
+  .decide{background:var(--amber-bg);border:1px solid #f0dca8;border-left:4px solid #d9a441;
+          border-radius:8px;padding:14px 16px;margin:16px 0}
+  .decide .tag{font-size:12px;font-weight:700;color:var(--amber);letter-spacing:.08em}
+  .decide h4{margin:4px 0 6px}
+  .decide .opts{font-size:14px;color:#4a4f55;margin-top:6px}
+  .num{font-variant-numeric:tabular-nums}
+  .statrow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}
+  @media(max-width:680px){.statrow{grid-template-columns:repeat(2,1fr)}}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+  .stat .n{font-size:26px;font-weight:700}
+  .stat .l{font-size:12.5px;color:var(--mut)}
+  .arch{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:16px 0}
+  @media(max-width:760px){.arch{grid-template-columns:1fr 1fr}}
+  .arch .b{background:#fff;border:1px solid var(--line);border-top:3px solid var(--blue);
+           border-radius:8px;padding:12px}
+  .arch .b b{display:block;font-size:14.5px;margin-bottom:6px}
+  .arch .b span{font-size:12.8px;color:var(--mut);line-height:1.6;display:block}
+  .layers{margin:16px 0}
+  .layer{display:flex;gap:12px;align-items:stretch;margin-bottom:10px}
+  .layer .lb{flex:0 0 118px;background:#f2f4f7;border:1px solid var(--line);border-radius:8px;
+             display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;
+             text-align:center;padding:8px}
+  .layer .lc{flex:1;background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-size:14px}
+  .layer .lc b{font-size:14.5px}
+  .layer .lc span{color:var(--mut);font-size:13.2px;display:block;margin-top:2px}
+  .timeline{border-left:2px solid var(--line);margin:14px 0 14px 8px;padding-left:18px}
+  .timeline .t{position:relative;margin-bottom:14px}
+  .timeline .t::before{content:"";position:absolute;left:-25px;top:7px;width:9px;height:9px;
+                       border-radius:50%;background:var(--blue)}
+  .timeline .t b{font-size:15px}
+  .timeline .t span{display:block;font-size:13.5px;color:var(--mut)}
+  footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);
+         font-size:13px;color:var(--mut)}
+  .muted{color:var(--mut)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="doc">
+  <div class="kicker">产品方案 · Product Proposal · v3</div>
+  <h1>OCR 实测专题：垂直品牌与知识库平台</h1>
+  <div class="meta">v3 ｜ 2026-11-15 ｜ 理念：<b>紧跟开源库动向 · 做专 · 做精 · 做深</b> ｜ v3 新增：<b>知识库 K 系列（对接 spec-V6d 平台规格 + dsh 分工）</b> ｜ 决策点 10 处</div>
+</header>
+
+<h2>一、为什么现在做</h2>
+<div class="statrow">
+  <div class="stat"><div class="n num">3 期</div><div class="l">已产出 OCR 实测（ep11 / ep12 / ep13）</div></div>
+  <div class="stat"><div class="n num">13</div><div class="l">已测引擎变体</div></div>
+  <div class="stat"><div class="n num">79</div><div class="l">已建样本（26+26+27，全带 GT）</div></div>
+  <div class="stat"><div class="n num">156 格</div><div class="l">ep13 单期最大实测规模（已发布）</div></div>
+</div>
+<p>三期读者反响与涨粉显著好于系列平均——<b>OCR 是被验证过的选题</b>。但目前只是 <code>local-ai</code> 系列里的三篇，没有累积：读者记不住、引擎数据散落、动向无人盯、判据口径各期口头相传。</p>
+<p><b>专题 + 新平台要解决的四件事</b>：散点变资产（统一引擎库与样本库）、一次性变持续（动向监控 + 榜单）、栏目变品牌（独立心智）、口头变台账（<b>知识库</b>——判据版本、逐格数据、跨期结论全部可溯）。</p>
+
+<h2>二、定位</h2>
+<div class="card">
+  <p><b>一句话</b>：给要落地 OCR 的人，做「<b>同机一手实测 + 可复现样本 + 持续动向</b>」的垂直参考。</p>
+  <ul>
+    <li><b>用户</b>：选型中的开发者 / 企业技术负责人；跟着看实测的存量粉丝</li>
+    <li><b>价值差异</b>：市面 OCR 内容多为转述与功能罗列；我们给的是同一台机器、同一套 GT、同一把尺子量出来的数字，且样本开源可复跑</li>
+    <li><b>边界</b>：不做教程搬运、不做厂商软文；每期必须有一手实测数据</li>
+  </ul>
+</div>
+
+<h2>三、内容架构：五大板块</h2>
+<div class="arch">
+  <div class="b"><b>① 理论地基</b><span>发展脉络（模板→CNN→CTC/Attention→端到端 VLM）、检测与识别之别、CER 口径、版面分析。1–2 篇长文 + 术语表</span></div>
+  <div class="b"><b>② 技术派系</b><span>传统 CV 派 / 大模型端到端派 / 分段流水线派 / 轻量专用派。可持续更新的派系全景图</span></div>
+  <div class="b"><b>③ 开源引擎</b><span>引擎登记库：名称·出品·许可·权重·星数·版本。每期实测入册，跨期同口径可比，沉淀总榜</span></div>
+  <div class="b"><b>④ 实测场景</b><span>通用文档 → 公式 → 表格 → 手写 → 多语种 → 票据证件 → 端侧加速。每场景一期，判据固定 + 场景专有指标</span></div>
+  <div class="b"><b>⑤ 开源库动向</b><span>监控 GitHub topics / releases / arXiv / 社区，新引擎与大版本 24h 评估入池。双周简报</span></div>
+</div>
+<p class="muted">①② 是引用底座；③ 是数据资产；④ 是更新主力；⑤ 是选题雷达——<b>四者的数据全部沉到下文的知识库里</b>，板块只是「读法」。</p>
+
+<h2>四、实测体系（做精的保障）</h2>
+<h3>4.1 判据：三期已验证，直接沿用不另造</h3>
+<table>
+  <tr><th style="width:110px">层</th><th>指标</th><th>口径与依据</th></tr>
+  <tr><td>速度</td><td>冷启动 / 热态中位耗时</td><td>ep11 定义：冷启动=独立进程 3 次；热态=同进程预热连跑 3 次取中位</td></tr>
+  <tr><td>资源</td><td>峰值 RSS</td><td>单进程峰值，含解释器与模型、不含父进程（ep11 口径）</td></tr>
+  <tr><td>准确</td><td><b>CER</b>（NFKC 归一化、编辑距离 ÷ GT 长）</td><td>ep11/12/13 同口径 → 跨期可比</td></tr>
+  <tr><td>场景专有</td><td>按场景追加（公式的 LaTeX 编辑距离、CDM 渲染相似）</td><td>新增判据必须给业界出处，<b>先定后跑</b>，交你拍板</td></tr>
+</table>
+<h3>4.2 样本纪律</h3>
+<ul>
+  <li><b>GT 先行</b>：没 GT 的样本不进准确率榜（ep12 的 † 标注就是执行）</li>
+  <li><b>自产优先</b>：LaTeX 编译、HTML 渲染产图 → GT 天然精确、零版权风险</li>
+  <li><b>样本开源</b>：样本 + GT + 逐格数据随仓库发布，读者可复跑</li>
+</ul>
+<h3>4.3 质量闸门</h3>
+<p>复用现有流水线：机械六组 → pre_push 10 项 → LLM 独立审查 → 真人闸门 → 回读。三条红线不变：<b>数字现算、引擎身份只认 MANIFEST、许可必读 LICENSE 正文</b>。</p>
+
+<h2>五、知识库管理（平台 K 系列增量）★ 对接 V6d 规格</h2>
+
+<h3>5.1 定位：补平台缺的那一维</h3>
+<div class="card">
+<p>内容运营平台规格（<b>spec-V6d</b>，dsh 六轮评审闭环）已经拍板：<b>扩展 content-admin，不新建服务</b>；核心铁律是<b>期自包含</b>——每期一个目录，代码 + 配置 + 数据 + 产物全在内，<code>EPISODE.json</code> 与 <code>run_id</code> 可反查，一键可清理。</p>
+<p><b>它管「一期之内」，缺「期与期之间」</b>：引擎跨期怎么累计、判据改了怎么追溯、新动向落哪、总榜谁来聚合——这些没有家。知识库就是补这一维，<b>与期自包含不重叠</b>：</p>
+<table>
+  <tr><th></th><th>期资产（V6d 已定）</th><th>知识库（K 系列新增）</th></tr>
+  <tr><td>粒度</td><td>一期</td><td>跨期</td></tr>
+  <tr><td>内容</td><td>cells / runs / samples / gt / control / EPISODE.json</td><td>引擎档案 / 判据版本 / 动向卡 / 样本母本 / 总榜</td></tr>
+  <tr><td>生命周期</td><td>可一键清理（数据可重跑）</td><td><b>只增不删</b>（事实资产，清了就没了）</td></tr>
+  <tr><td>关系</td><td>期内 <code>EPISODE.json</code> 指向判据版本 → 锁进 KB</td><td>聚合自各期 cells → 反向供稿子取数</td></tr>
+</table>
+</div>
+
+<h3>5.2 单源原则（与平台「文件即库」同路线）</h3>
+<ul>
+  <li><b>KB = 仓库根 <code>kb/</code> 目录</b>（markdown + JSON，与期目录同级）——唯一事实源，可开源、Obsidian 可开、agent 按 SCHEMA 读写</li>
+  <li><b>平台只读渲染 + 回写指针</b>：content-admin 新增 <code>routers/kb.py</code> 读 kb/ 出页面；期次锁定判据只写进 <code>EPISODE.json</code>（指针），<b>不在 DB 另存一份实体</b></li>
+  <li>沿用平台已有 YAGNI：单人本机、无多用户、不做实时推送、<b>不新建服务</b></li>
+</ul>
+
+<h3>5.3 数据模型增量（文件，不动现有 DB 表）</h3>
+<pre><code>&lt;repo&gt;/kb/
+├── SCHEMA.md                 # 实体定义、标签体系、判据版本规则
+├── index.md / log.md         # 治理（目录 + 操作留痕）
+├── engines/&lt;slug&gt;.md         # 引擎档案（frontmatter 结构化 + 正文）
+├── criteria/&lt;slug&gt;.md        # 判据（版本化，改一次升一版）
+├── trends/YYYY-MM-&lt;slug&gt;.md  # 动向卡（采集 → 24h 评估 → 入池分级）
+├── samples/                  # 跨期样本母本（图 + GT + SOURCES.md）
+├── leaderboard.json          # 跨期总榜（聚合产物，只增）
+└── episodes.json             # 期索引：期号 → EPISODE.json → 判据版本 → 成绩</code></pre>
+<p class="muted">与 V6d 的 <code>ep_control/&lt;期&gt;/</code>、<code>samples/manifest.json</code> 并存不冲突：期内是该期快照，kb/ 是母本与跨期事实；期内 <code>sets.yaml</code> 记母本 <code>sample_sha</code> 即可反查。</p>
+
+<h3>5.4 功能点（照平台规格风格：名称 + 可断言规则）</h3>
+
+<h4>K1 引擎档案</h4>
+<ul>
+  <li><b>K1.1</b> 每引擎一页 <code>kb/engines/&lt;slug&gt;.md</code>，frontmatter 必填：<code>name / owner / license / license_evidence / weights_ref / star_at / lineage / first_tested / last_tested</code></li>
+  <li><b>K1.2</b> <code>license_evidence</code> 必须指向<b>读过的 LICENSE 正文</b>摘录路径——lint 校验文件存在，缺 → FAIL（红线：许可必读正文）</li>
+  <li><b>K1.3</b> <code>weights_ref</code> 必须指向 MANIFEST 条目（路径 + sha256），<b>禁止凭名字印象写版本号</b>（红线：引擎身份只认 MANIFEST）</li>
+  <li><b>K1.4</b> 正文含技术路线、派系归属、在册状态、<b>历期成绩表</b>（由 cells 聚合生成，不手抄）</li>
+</ul>
+
+<h4>K2 判据版本</h4>
+<ul>
+  <li><b>K2.1</b> 每判据一页 <code>kb/criteria/&lt;slug&gt;.md</code>：<code>version / definition / caliber / basis（业界出处）/ changed_at / supersedes</code></li>
+  <li><b>K2.2</b> 期锁定：<code>EPISODE.json</code> 增 <code>criteria_ref: {slug}@version</code>；<b>无该字段不得开跑</b>（流程门，接进 start 前置校验）</li>
+  <li><b>K2.3</b> 判据内容变更但 <code>version</code> 未升 → lint FAIL；期引用的版本不存在 → lint FAIL</li>
+</ul>
+
+<h4>K3 动向卡</h4>
+<ul>
+  <li><b>K3.1</b> <code>kb/trends/</code> 一卡一事件：<code>type(new_engine|major_release|license_change) / source_url / ingested / sha256 / verdict(必测|选测|观察) / engine_ref</code></li>
+  <li><b>K3.2</b> 采集自 <code>trend_collect</code> 的 OCR 关键词组；新引擎入库必须先有评估卡</li>
+  <li><b>K3.3</b> <code>engine_ref</code> 必须指向已有档案，或显式标 <code>unbuilt</code>——不允许悬空</li>
+</ul>
+
+<h4>K4 跨期总榜</h4>
+<ul>
+  <li><b>K4.1</b> <code>leaderboard.json</code> <b>只聚合判据同版本的期</b>；不同版本分榜或显式标注 <code>criteria_version</code></li>
+  <li><b>K4.2</b> 榜内引擎必须有 K1 档案、榜内期必须有 K2 引用——lint 交叉校验，缺 → FAIL</li>
+  <li><b>K4.3</b> <code>ranking_eligible=false</code> 的引擎（成功率/样本量不达标）不出名次——与平台 G1 口径一致</li>
+</ul>
+
+<h4>K5 样本母本</h4>
+<ul>
+  <li><b>K5.1</b> <code>kb/samples/</code> 存跨期复用的图 + GT + <code>SOURCES.md</code>（来源与许可，缺来源不允许入库）</li>
+  <li><b>K5.2</b> 期内 <code>sets.yaml</code> 引用母本 <code>sample_sha</code>；<b>母本缺 SOURCES 行 → 禁止被任何期引用</b>（lint）</li>
+</ul>
+
+<h4>K6 治理 lint（周跑，结果进平台 W 卡）</h4>
+<ul>
+  <li>断链 / 孤儿页 / frontmatter 缺字段 / stale（&gt;90 天）/ 判据未升版 / 榜单无档案 / 期缺 criteria_ref / 样本无来源</li>
+  <li>结果写 <code>kb/lint-last.json</code>，平台工作台 W3 扩展显示 <b>知识库 x/y</b>；FAIL 项进周报</li>
+</ul>
+
+<h3>5.5 API 增量（挂现有 routers，新增 kb.py）</h3>
+<pre><code>GET  /api/kb/engines                 # 列表 + 历期成绩聚合
+GET  /api/kb/engines/{slug}          # 档案详情
+GET  /api/kb/criteria                # 版本列表 + 变更历史
+GET  /api/kb/leaderboard?cv=         # 跨期总榜（按判据版本过滤）
+GET  /api/kb/trends                  # 动向时间线
+GET  /api/kb/samples                 # 母本清单（含来源状态）
+POST /api/kb/lint                    # 触发治理检查（结果落 json）</code></pre>
+
+<h3><h3>5.6 前端页面（static/index.html 扩展，与 W/R/S/D/P 并列）</h3>
+<table class="tb">
+<tr><th>页面</th><th>字段级设计</th></tr>
+<tr><td><b>K-P1 引擎库</b>（先做）</td>
+<td>列表列：名称 / 出品 / 许可 / 星数 / 派系 / 参测期数 / 最优 CER｜筛选：许可、派系、参测状态｜详情=档案全文（技术路线 + <b>历期成绩表（聚合自 cells）</b> + license_evidence + weights_ref）</td></tr>
+<tr><td><b>K-P2 跨期榜单</b>（先做）</td>
+<td>判据版本切换器（<b>只列同版本的期</b>）｜列：引擎 / 参测期 / 中位 CER / 中位耗时 / 排名｜脚注=机器与口径（链章程）｜数据源 <code>leaderboard.json</code>（aggregate 生成，不手填）</td></tr>
+<tr><td>K-P3 动向时间线</td><td>卡片流（type / source_url / verdict 入池分级），S2 开跑前补齐</td></tr>
+<tr><td>K-P4 判据页</td><td>版本列表 + 变更历史 + 影响期次，S2 开跑前补齐</td></tr>
+</table>
+5.7 dsh 在这个平台里的分工（实测约束下的边界）</h3>
+<table>
+  <tr><th style="width:170px">环节</th><th style="width:70px">谁</th><th>依据（本机实测）</th></tr>
+  <tr><td>规格与设计评审</td><td><b>dsh 主角色</b></td><td>V6d 六轮模式延续：KB 规格先送 dsh 交叉评审再动工</td></tr>
+  <tr><td>动向卡 24h 评估</td><td><b>dsh agent team</b></td><td>并行评估多引擎实测跑通（27.4s，结果与人工核对一字不差）；材料拷进它工作区</td></tr>
+  <tr><td>判据变更评审</td><td><b>dsh</b></td><td>变更必过交叉评审——防口径漂移（r14 血泪：不锁范围会磨格式，prompt 必写「格式不判 FAIL」）</td></tr>
+  <tr><td>lint 报告复核</td><td>dsh 第二意见</td><td>数据层问题 2 轮内修完的实测经验</td></tr>
+  <tr><td>跑测 / 闸门 / 发布 / 采集</td><td><b>Hermes 脚本流水线</b></td><td>dsh shell 不可用（需 WSL2）、沙箱限工作区——skill 定位：不当生产编排层</td></tr>
+  <tr><td>KB 读写</td><td>Hermes 按 SCHEMA</td><td>dsh 只读评审；单写入口径（与决策 10 一致）</td></tr>
+</table>
+
+<h3>5.8 实施顺序（接进里程碑）</h3>
+<div class="timeline">
+  <div class="t"><b>M1</b><span><b>✅ 已完成</b>：品牌名「OCR 实测」（1A）｜ 决策 2–10 全按推荐 ｜ 仓库 <code>ocr-realtest</code> 建立（目录规划 + SCHEMA + 测试章程）｜ ep13 迁入（513 文件 / 19MB，源仓未动）<br><b>⏳ 余项</b>：ep11/12 清洗后迁移 ｜ KB 规格送 dsh 评审 ｜ 监控关键词接入 ｜ S1 选题确认</span></div>
+  <div class="t"><b>M2</b><span>K1 引擎档案（回填 13 个已测变体）+ K2 判据（ep11 口径升版入册）+ <code>routers/kb.py</code> 只读 API</span></div>
+  <div class="t"><b>M3</b><span>K-P1 / K-P2 页面 + K4 总榜首版 + lint 周跑接 W3 卡</span></div>
+</div>
+
+
+<div class="note"><b>仓库实况（2026-11-16）</b>：<code>D:/study/ai-jms/ocr-realtest</code> 已建（本地 git，2 commits）——<code>kb/</code>（SCHEMA + 治理 + 四类实体目录）、<code>ocr-bench/ep13-docparse/</code>（513 文件 19MB 快照迁入）、<code>docs/TEST-CHARTER.md</code>、MIT LICENSE 均就位；<code>engines/criteria/trends/samples</code> 待回填，ep11/12 迁移待清洗后另定。</div>
+<h2>六、动向监控（做深的雷达）</h2>
+<div class="card">
+  <p><b>机制</b>：扩展现有 <code>trend_collect</code>（W46 已跑通 507 条、健康分 100），加 OCR 垂直关键词组：</p>
+  <ul>
+    <li>GitHub topics：<code>ocr</code> <code>document-ai</code> <code>text-recognition</code> <code>document-understanding</code> + 头部仓库 releases</li>
+    <li>arXiv：cs.CV 文档理解 / 公式识别；社区：HN、Reddit r/LocalLLaMA</li>
+  </ul>
+  <p><b>触发规则</b>：新引擎 / 大版本 / 许可变更 → 24h 内评估卡（能不能跑、许可、与在册引擎差异）→ <span class="pill">必测</span><span class="pill a">选测</span><span class="pill g">观察</span> 入候选池 → 落 <code>queries/</code> 并更新 <code>engines/</code>。</p>
+  <p><b>输出</b>：双周「OCR 动向」简报（素材可回流周报）。</p>
+</div>
+
+<h2>七、首季规划（6 期，双周更）</h2>
+<table class="tb">
+<tr><th>期</th><th>主题</th><th>稀缺性</th><th>说明</th><th>判据 · 样本 · 候选</th></tr>
+<tr><td>S1</td><td>派系全景 + 理论地基</td><td><span class="pill">奠基</span></td><td>开篇立框架：一张派系图 + 术语表</td>
+<td>判据=无（框架期）｜样本=不新增｜产出=派系图 + 术语表 + <b>引擎登记库首版</b></td></tr>
+<tr><td>S2</td><td>数学公式 OCR</td><td><span class="pill">★★★★★</span></td><td>79 张样本 0 公式；GT 最硬（LaTeX 源码）</td>
+<td>判据=<b>决策 7 四层照用</b>（CER + LaTeX 编辑距离 + CDM/ExpRate + 耗时内存）｜样本=<b>自产</b>（现库 0 公式，GT=LaTeX 源码）｜候选=GOT-OCR2.0 专项复测 / pix2tex / Nougat / Marker / MinerU / olmOCR</td></tr>
+<tr><td>S3</td><td>复杂表格专项</td><td><span class="pill">★★★★</span></td><td>仅 1 张沾边；高频刚需</td>
+<td>判据=CER + <b>结构还原指标（开跑前定出处）</b>｜样本=<b>自产</b>（含合并单元格 / 跨页）｜候选=Marker / MinerU / olmOCR + PaddleOCR 表格识别（官方功能）</td></tr>
+<tr><td>S4</td><td>手写体识别</td><td><span class="pill">★★★★</span></td><td>0 手写样本；GT 成本高</td>
+<td>判据=CER（印刷 / 手写分列）｜样本=公开手写集 + 抽录｜候选=<b>待 K3 动向卡评估入池后定</b>（不凭印象点名）</td></tr>
+<tr><td>S5</td><td>多语种与竖排</td><td><span class="pill">★★★</span></td><td>日韩阿 + 竖排繁体，本土化差异点</td>
+<td>判据=CER（分语种）｜样本=自产 + 公开｜候选=待 K3 入池后定</td></tr>
+<tr><td>S6</td><td>票据 / 证件 / 印章</td><td><span class="pill">★★★</span></td><td>企业选型最关心的落地场景</td>
+<td>判据=CER + <b>关键字段命中率</b>（业界指标）｜样本=<b>自产</b>（脱敏、避敏感元素）｜候选=待 K3 入池后定</td></tr>
+</table>
+<p class="key">S2 判据已按决策 7 拍板照用；<b>S3 结构指标的出处开跑前必须给出，不自拟</b>。S7 端侧加速、S8 年度总榜视首季数据追加。</p>
+<h2>八、竞品格局与差异化定位</h2>
+<div class="note"><b>一句话：</b>单点都有人做，<b>组合没有</b>——不拼榜单规模，拼「跨期可比 + 可复现 + 持续动向」。</div>
+
+<h3>8.1 市面竞品（实搜，2026-11）</h3>
+<p><b>① Benchmark 平台（权威，但不碰我们的地盘）</b></p>
+<table class="tb">
+<tr><th>产品</th><th>规模</th><th>与我们的差异</th></tr>
+<tr><td><b>OpenCompass</b>（司南）<br><span class="src">https://github.com/open-compass/OpenCompass</span></td><td>80k+ star、4000+ 基准集、V1.5.6</td><td>通用 LLM/VLM 评测，<b>非 OCR 专项</b>、服务器口径、不产 bad case 细节</td></tr>
+<tr><td><b>Open OCR</b><br><span class="src">GitHub + HuggingFace（平台名可搜；确切地址未核，不臆造）</span></td><td><b>200+ OCR/VLM 模型</b>榜单（准确率/速度/内存）</td><td>「榜单」这个形态<b>不稀缺</b>——我们不拼这个</td></tr>
+<tr><td><b>OpenVLM Leaderboard</b><br><span class="src">https://arxiv.org/abs/2601.11296（LMSYS）</span></td><td>83 个 VLM、脱敏防污染</td><td>通用 VLM，<b>不细分中文文档场景</b></td></tr>
+<tr><td><b>BenchLM</b><br><span class="src">https://arxiv.org/abs/2607.33232</span></td><td>可复现基准协议（环境/数据/指标全披露）</td><td>学术协议、<b>不面向运营内容</b>；与我们「可复现」同向，可借鉴其披露格式</td></tr>
+</table>
+<p><b>② 个人实测博客（形态最像我们，须正视）</b></p>
+<table class="tb">
+<tr><th>文章</th><th>做了什么</th><th>局限（也是我们的位置）</th></tr>
+<tr><td><b>刘贺同学</b>《财务票据，本地开源 OCR 到底够不够用？》<br><span class="src">https://liuhedev.github.io/posts/history-20260617-local-ocr-finance（2026-06-17）</span></td><td><b>13 张真实票据 × 6 引擎 × 69 字段</b>逐项打分、CPU/GPU 双口径、决策图</td><td><b>单期一次性</b>、单场景、样本与逐格数据不全——<b>无跨期累计</b></td></tr>
+<tr><td><b>Zhongxiao37</b>《从 PaddleOCR 到 RapidOCR》<br><span class="src">https://zhongxiao37.github.io/blog/2026/07/09/%E4%BB%8E-paddleocr-%E5%88%B0-rapidocr（2026-07-09）</span></td><td><b>同机同图</b> CPU 28.2s→2.0s、42 行逐项对照</td><td>单引擎迁移，非横向评测</td></tr>
+<tr><td><b>知乎·老梁</b>《我装了四款本地 OCR》<br><span class="src">https://zhuanlan.zhihu.com/p/2023055658082117490（2026-04-02）</span></td><td>M2 上 4 库安装 + 同图选型</td><td>选型文，主观判断、无 GT 纪律</td></tr>
+<tr><td><b>TechMoon</b> RapidOCR 繁中实测<br><span class="src">https://techmoon.xyz/rapidocr（2026-10-03）</span></td><td>两模型对照，敢写「换模型反而变差」</td><td>单引擎单图，作者自述「不是基准测试」</td></tr>
+</table>
+
+
+<h3>③ 机构 / 院所横评（有资质，但不持续）</h3>
+<table>
+<tr><th>机构</th><th>做了什么</th><th>局限（也是我们的位置）</th></tr>
+<tr>
+<td><b>广州软件应用技术研究院</b>（广州软件院，第三方测评实验室，CMA/CNAS 资质）</td>
+<td>「开源 OCR 评测系列」——已发第 1 篇《十二款开源 OCR 开箱测评，文字识别哪家强》（2024-06，12 引擎 × 五类数据集，P/R/F1 指标，公众号可下完整报告）；第 2 篇（结构信息）、第 3 篇（OCR Free）为预告、<b>未见发布</b></td>
+<td><b>一次性系列（1 发 2 预告）</b>、用各引擎默认预训练模型、不追新版本、不挖 bad case、不公开逐格数据——<b>有资质没持续</b></td>
+</tr>
+<tr>
+<td><b>非线智能 ReLE 评测</b>（github.com/jeinlee1991/chinese-llm-benchmark）</td>
+<td>中文 LLM 基准（含 OCR/信息提取任务），被腾讯云社区等转载为《大模型 OCR 识别能力实测》</td>
+<td><b>大模型向</b>（比的是 LLM 不是 OCR 引擎）、非文档场景专项、无 bad case 工程实录</td>
+</tr>
+</table>
+<p style="font-size:13.5px;color:#64748b;margin:6px 0 14px;">⚠️ 口径说明（2026-11-25 修正）：广州软件院系列<b>只发了第 1 篇</b>，此前一版写成「三篇已发」有误；个人/自媒体侧「搜到的均为单期」系基于已搜 6 篇的概括，非穷尽证明。</p>
+
+<h3>8.2 差异化：谁有 / 谁没有</h3>
+<table class="tb">
+<tr><th>能力</th><th>市面上有谁</th><th>我们</th></tr>
+<tr><td>大规模模型榜单</td><td>Open OCR（200+）、OpenCompass（4000+）</td><td class="no">❌ 不做（拼不过，也不是受众要的）</td></tr>
+<tr><td>单场景深度实测</td><td>刘贺同学（票据）、TechMoon（繁中）</td><td class="yes">✅ 有，但<b>不是独有</b></td></tr>
+<tr><td><b>跨期同口径累计</b><br>（13 引擎变体、3 期、79 样本 GT、CER 三期不变）</td><td class="no">搜索<b>未找到</b></td><td class="yes">✅ <b>我们的位置</b>（K 系列时间壁垒的现实意义）</td></tr>
+<tr><td>可复现三件套（样本 + 逐格数据 + 代码）</td><td>BenchLM 有协议、无内容</td><td class="yes">✅</td></tr>
+<tr><td>持续动向雷达 + 中文公众号载体</td><td class="no">无</td><td class="yes">✅</td></tr>
+</table>
+<p class="key">别人卖<b>信息</b>，我们卖<b>可验证的测量结果</b>——信息会过期，测量结果会累积。</p>
+
+<h3>8.3 强差异化的五个打法</h3>
+<div class="note"><b>一句话：</b>把「可验证的测量」做成公开承诺，再用时间把它变成资产——竞品抄得了单期数字，抄不了十二期不改的尺子。</div>
+
+<table class="tb">
+<tr><th style="width:22%">打法</th><th>做什么</th><th>为什么有效</th></tr>
+<tr>
+<td><b>一、换战场</b><br>不拼「谁分高」，拼「你该用谁」</td>
+<td>拼<b>场景数</b>：7.1 七个场景逐个做透，每个出一张<b>场景选型表</b>（引擎 × 指标 × 适用/不适用）</td>
+<td>Open OCR 拼 200+ 模型、OpenCompass 拼 4000+ 基准——<b>规模是他们的战场</b>；他们回答「谁强」，我们回答「<b>你该用谁、bad case 长什么样</b>」</td>
+</tr>
+<tr>
+<td><b>二、口径契约</b><br>跨期同口径做成公开承诺</td>
+<td>① 每期稿固定位置放<b>测试章程</b>——模板已落 <code>ocr-realtest/docs/TEST-CHARTER.md</code>，五节：① 环境（本机/时段/档位）② 判据（当前版本 + 出处）③ GT 纪律（版本化不覆盖）④ 三条红线（数字现算 / 身份 MANIFEST / 许可 LICENSE 正文）⑤ 可复现承诺（样本 + 逐格 + 代码公开）<br>② 稿内写「<b>判据 v1，与前 N 期同口径</b>」（K2 版本化对外可见）</td>
+<td>平台不产 bad case、博客<b>单期一次性</b>——没有一家做跨期，因为需要十期不改尺子的纪律；<b>读者第 3 期会说「这系列数字一直能对上」</b>（像 Consumer Reports 的统一测试标准，成为品牌符号）</td>
+</tr>
+<tr>
+<td><b>三、时间复利</b><br>先占位，每期加高一层墙</td>
+<td>① <b>跨期总榜提前做</b>（K4），「已测 3 期 / 13 引擎 / 79 样本」做成显性资产（稿内 + KB 首页）<br>② 样本母本持续扩（K5）</td>
+<td>新进入者要<b>追满 N 期</b>才敢声称「可比」，追的期间我们又出 2 期；<b>79 张 GT 是手工资产</b>，越久越难复制</td>
+</tr>
+<tr>
+<td><b>四、信任防御</b><br>AI 对比文永远做不到</td>
+<td>① bad case + 逐格数据<b>开源</b>（ep13 已是此模式）<br>② 三条红线写进测试章程<b>公开</b>：数字现算 / 身份只认 MANIFEST / 许可必读 LICENSE 正文</td>
+<td>低质「XX vs XX」文会泛滥（AI 三分钟一篇）——防御不是比它快，是比它<b>可验证</b>：AI 文能编数字，<b>给不出跑测代码</b>；公开自己的纪律 = 给读者验货的把手</td>
+</tr>
+<tr>
+<td><b>五、单人杠杆</b><br>一份数据四种形态</td>
+<td>同一份 cells → 主稿 + 跨期榜单 + bad case 图集 + 场景选型表；动向卡 24h 首发（评估卡直接变稿）</td>
+<td>产能上限（双周）的解法不是更快，是<b>复用</b>——写稿时就按「这数据还能出什么」设计</td>
+</tr>
+</table>
+
+<h4>威胁与防御（诚实排序）</h4>
+<table class="tb">
+<tr><th>威胁</th><th>可能性</th><th>防御</th></tr>
+<tr><td><b>刘贺同学式博主系列化</b>（票据→合同→身份证…）</td><td>高、最直接</td><td><b>先占跨期位</b>：他做第 1 个场景时我们已有 3 期同口径，他要追 3 期才可比</td></tr>
+<tr><td>厂商下场做「场景选型」内容</td><td>中</td><td>他们的<b>立场是软肋</b>——我们是独立第三方，且敢放 bad case</td></tr>
+<tr><td>AI 批量产对比文</td><td>高（已在发生）</td><td><b>信任是防御</b>：可复现三件套 AI 给不出</td></tr>
+</table>
+<p class="key">差异化不是说出来的，是<b>累积</b>出来的：竞品可以抄一期数字，抄不了<b>十二期不改的尺子</b>；可以抄结论，抄不了<b>跑一遍就能对上的代码和样本</b>。</p>
+
+<h3>8.4 分层开源策略（壁垒配套，2026-11-25 追加）</h3>
+<p>结论：<b>代码开源是武器不是包袱</b>——核心资产是判据纪律、样本+GT、逐期数据与信任，这些开不开源都拿不走；而「可复现」是唯一信任硬通货，不开源就说不出「自己跑一遍对答案」。分层如下：</p>
+<table>
+<tr><th>层</th><th>开不开</th><th>理由</th></tr>
+<tr><td>跑测 / 复现 / 出图<b>代码</b></td><td>✅ 开</td><td>换不来壁垒，买得来信任（ep25 已是此模式：github.com/minFrank/ai-jms-small-llm-builder，MIT，已核验在线）</td></tr>
+<tr><td><b>已发布期</b>的样本 + GT + 逐格数据</td><td>✅ 开</td><td>「可复现」的本体；随仓库开源已由决策点拍板</td></tr>
+<tr><td><b>判据细则</b>（criteria 定义、口径演进史）</td><td>⏸ 可缓开</td><td>「尺子」是专业深度所在，等攒出体系再开（对应 K2，未拍板）</td></tr>
+<tr><td><b>未启用备用题库</b>、未来选题计划</td><td>❌ 不开</td><td>开了等于剧透</td></tr>
+</table>
+<p><b>与壁垒的关系</b>（推演，非事实）：代码不在壁垒清单里——五层壁垒 = 时间（同口径跑到第 N 期，追平者要重跑全部历史且我们仍在前进）× 数据（样本库 + bad case 库 + 判据版本史）× 流程（三审三校 + 硬闸门，ep25 三轮审查抓出 License 错写为实例）× 信任（开源可复现 + 本人出镜听感的单人 IP）× 方法论（判据设计洞察，如「多音字考点 ASR 看不见须另设指标」）。对手抄得了单期，抄不了乘积。</p>
+
+<h2>九、与现有内容线的关系</h2>
+<ul>
+<li><b>不重复做</b>：本地 AI 实测四系列与 AI 雷达各管各的，OCR 专题不抢它们的选题；反向也一样——雷达出现 OCR 新引擎时先入本专题动向卡，再决定是否成文</li>
+<li><b>纵向打通</b>：选题 → 样本 → 数据 → 榜单，<b>一期四用</b>且跨期累计（这正是 8.2 表里「别人没有」的那行）</li>
+<li><b>反哺各栏</b>：雷达的 OCR 信号 → 本专题动向卡；本专题的引擎对比结论 → 回填雷达；选型判断 → 本地实测四系列</li>
+</ul>
+<h2>十、里程碑</h2>
+<div class="timeline">
+  <div class="t"><b>M1 · 本周（拍板后）</b><span>品牌名定稿 ｜ ep11/12 迁移 ｜ <b>KB 规格送 dsh 评审 → 过 → 建 kb/ 骨架</b> ｜ 监控关键词接入 ｜ S1 选题确认</span></div>
+  <div class="t"><b>M2 · 两周内</b><span>S1 派系全景 ｜ S2 公式判据入册（K2 锁版本）+ 样本自产 + 冒烟 ｜ K1 回填 13 引擎 + kb.py 只读 API</span></div>
+  <div class="t"><b>M3 · 首季末（约 3 个月）</b><span>6 期完成 ｜ 引擎库 25+ ｜ K-P1/K-P2 页面 + 首份跨期总榜 ｜ lint 周跑接 W3 ｜ 复盘涨粉与选题命中</span></div>
+</div>
+
+<h2>十一、风险与对策</h2>
+<table>
+  <tr><th style="width:180px">风险</th><th>对策</th></tr>
+  <tr><td>引擎爆炸，选型成本高</td><td>候选池三级分诊（必测/选测/观察），追「读者真会用的」不追全集</td></tr>
+  <tr><td>GT 成本（手写等）</td><td>优先自产 GT 场景（公式/表格先行），手写放 S4 公开集 + 抽录</td></tr>
+  <tr><td>与前三期同质化</td><td>场景差异化 + 判据升级（结构层指标），S1 先立框架</td></tr>
+  <tr><td>专题分流 local-ai</td><td>local-ai 保留泛测定位，专题承接深度读者——扩盘不是搬家</td></tr>
+  <tr><td><b>KB 沦为摆设</b></td><td>三条硬约束：写稿取数必须回指 KB 条目；<b>EPISODE.json 缺 criteria_ref 不得开跑</b>（接 start 前置校验）；lint 结果进 W3 卡与周报——不维护的库比没有更糟</td></tr>
+  <tr><td><b>与期自包含打架</b></td><td>边界写死：期目录只存快照与指针（sample_sha、criteria_ref），<b>跨期事实一律在 kb/</b>；清理脚本永不碰 kb/</td></tr>
+</table>
+
+<h2>十二、愿景与阶段拆解：国内 OCR 实测第一人</h2>
+<div class="note"><b>内部北极星，对外不用「第一」。</b>《广告法》第九条禁止绝对化用语，公众号写「国内第一人」会违规（限流/删文）——对外只说可验证的事实（「持续 N 期同口径」「唯一做跨期可比的」），<b>让别人说出第一，比自己说安全且有力</b>。</div>
+
+<h3>12.1 「第一」的三条线（判据无业界标准，自定但每条可第三方复核）</h3>
+<table class="tb">
+<tr><th>线</th><th>定义</th><th>判据（读者能自己数出来）</th></tr>
+<tr><td><b>资产第一</b></td><td>数据资产无人能追</td><td>已发布期数 / 样本 GT 数 / 覆盖引擎数 / <b>同口径连续期数</b></td></tr>
+<tr><td><b>影响力第一</b></td><td>品类内传播最大</td><td>OCR 专题粉丝增量、单期阅读、<b>被引用次数</b>（搜索可查）</td></tr>
+<tr><td><b>认知第一</b></td><td>提到「OCR 实测」= 你</td><td>搜「OCR 实测」的结果占位、同行/厂商提及</td></tr>
+</table>
+<p class="key">三条都到才叫第一——只占一条是「某方面不错」。</p>
+
+<h3>12.2 四阶段路径</h3>
+<table class="tb">
+<tr><th style="width:14%">阶段</th><th>目标</th><th>关键动作</th><th>度量</th></tr>
+<tr>
+<td><b>P1 品类占位</b><br>现在 → 3 个月</td>
+<td>「OCR 实测」这个词与专题绑定</td>
+<td>① 首季 6 期<b>双周不断更</b>（证明「这是个系列」）<br>② <b>测试章程公开</b>（与一次性博主拉开）<br>③ <b>跨期总榜上线</b>（K4，唯一能看跨期对比的落点）<br>④ 文内差异化写实（8.3）承接竞品读者</td>
+<td>6 期完成率 100%<br>总榜可访问<br>OCR 专题粉丝较基线 +X%（<b>基线待填</b>：需你后台的前三期涨粉数据）</td>
+</tr>
+<tr>
+<td><b>P2 资产拉开</b><br>3 → 9 个月</td>
+<td>可比期数形成时间壁垒</td>
+<td>① 跑到 <b>≥12 期</b>（新进入者要追 6 个月才可比）<br>② <b>场景纵深</b>：7 场景各 1–2 期 + 场景选型表<br>③ 样本母本 <b>≥200 张</b>（K5 手工 GT 资产）<br>④ bad case + 逐格数据<b>开源</b>（ep13 模式固化）</td>
+<td>期数 ≥12<br>样本 ≥200<br>场景 ≥5<br>仓库被 star/fork</td>
+</tr>
+<tr>
+<td><b>P3 权威形成</b><br>9 → 18 个月</td>
+<td>从「我发内容」到「别人引用我」</td>
+<td>① <b>被引用</b>：媒体/博主/厂商 README 引用我们的数据<br>② 与开源社区互动（提 issue/PR、被官方提及）<br>③ 破圈事件储备（重磅对比 / bad case 揭丑）</td>
+<td>被引用次数 ≥N（第三方可搜）<br>至少 1 次官方互动</td>
+</tr>
+<tr>
+<td><b>P4 认知达成</b><br>18 个月+</td>
+<td>搜「OCR 实测」第一屏有你</td>
+<td>占位与口碑自然发生（前三个阶段的结果）</td>
+<td>关键词搜索占位（可搜验证）<br>同行自发提及<br>后来者以你为参照</td>
+</tr>
+</table>
+
+<h3>12.3 关键路径（诚实版）</h3>
+<p style="text-align:center;font-size:1.02rem;line-height:2.1">
+唯一不可压缩的变量 = <b>时间</b>（跨期需要期数 × 双周）<br>
+唯一加速器 = <b>不断更</b>（断一期，「连续 N 期」的契约就断）<br>
+一切的前提 = <b>判据纪律</b>（一改口径，前三期的「可比」作废）
+</p>
+<p class="key">拆到最后只有一件事：<b>把双周更变成习惯，同时守住判据不漂移</b>——粉丝、引用、占位都是这两件事的结果，不是能直接用力的对象。</p>
+
+<h3>12.4 风险</h3>
+<table class="tb">
+<tr><th>风险</th><th>等级</th><th>预案</th></tr>
+<tr><td><b>断更</b>（单人产能，双周已是上限）</td><td class="warn">最高</td><td>杠杆五（一份数据四种形态）+ <b>样本/GT 提前备产</b>，让最忙的两周也有存稿</td></tr>
+<tr><td><b>口径漂移</b>（中途改判据 = 前期资产清零）</td><td class="warn">致命</td><td>K2 版本化 + 影响期次标注锁死；改判据必过 dsh 交叉评审</td></tr>
+<tr><td><b>竞品加速</b>（博主系列化）</td><td>中</td><td>P1 抢跑：他做第 1 个场景时我们已有 3 期</td></tr>
+</table>
+
+<h2>决策点（请批注）</h2>
+
+<div class="decide">
+  <div class="tag">决策 1 ｜ 品牌名</div>
+  <div class="note" style="margin-top:6px">✅ 已拍板：<b>A「OCR 实测」</b></div>
+  <h4>专题叫什么</h4>
+  <div class="opts">A「OCR 实测」（直白搜索友好）｜ B「字检所」（记忆点，突出检=实测）｜ C「解字」（短雅，辨识度靠内容撑）｜ 你另起</div>
+</div>
+
+<div class="decide">
+  <div class="tag">决策 2 ｜ 与 local-ai 的关系</div>
+  <div class="note" style="margin-top:6px">✅ 已拍板：迁入（ep13 已迁；ep11/12 待清洗另定）</div>
+  <h4>ep11 / ep12（draft）迁入专题？</h4>
+  <div class="opts">推荐 <b>迁入</b>（draft 未发，改挂零成本）；ep13 已发布不动</div>
+</div>
+
+<div class="decide">
+  <div class="tag">决策 3 ｜ 首季顺序</div>
+  <div class="note" style="margin-top:6px">✅ 已拍板：S1 先行</div>
+  <h4>S1 派系先行，还是公式先行？</h4>
+  <div class="opts">推荐 <b>S1 先行</b>（框架先行、低风险快产出）；要最快见差异就公式先行、派系图后补</div>
+</div>
+
+<div class="decide">
+  <div class="tag">决策 4 ｜ 样本库开源</div>
+  <div class="note" style="margin-top:6px">✅ 已拍板：开源（GitHub 公开发布仍需单独点头）</div>
+  <h4>样本 + GT + 逐格数据随仓库开源？</h4>
+  <div class="opts">推荐 <b>开源</b>（可复现是核心差异化；自产样本零版权）。<b>GitHub 公开发布需你点头才推</b></div>
+</div>
+
+<div class="decide">
+  <div class="tag">决策 5 ｜ 动向简报频率</div>
+  <div class="note" style="margin-top:6px">✅ 已拍板：并入周报</div>
+  <h4>双周独立简报，还是并入周报？</h4>
+  <div class="opts">推荐 <b>并入周报</b>（降成本），专题留「动向」归档区；量大再独立</div>
+</div>
+
+<div class="decide">
+  <div class="tag">决策 6 ｜ 更新节奏</div>
+  <div class="note" style="margin-top:6px">✅ 已拍板：双周</div>
+  <h4>实测期更：双周 / 月更？</h4>
+  <div class="opts">推荐 <b>双周</b>（首季 6 期 ≈ 3 个月，与里程碑匹配）</div>
+</div>
+
+<div class="decide">
+  <div class="tag">决策 7 ｜ S2 公式判据</div>
+  <div class="note" style="margin-top:6px">✅ 已拍板：四层照用</div>
+  <h4>CER / LaTeX 编辑距离 / CDM·ExpRate / 耗时内存 四层照用？</h4>
+  <div class="opts">推荐 <b>照用</b>（前三层有出处、第四层沿用 ep11 口径）；改判据我不自己动，等你增删</div>
+</div>
+
+<div class="decide" style="background:var(--violet-bg);border-color:#d9d0ff;border-left-color:var(--violet)">
+  <div class="tag" style="color:var(--violet)">决策 8 ｜ KB 落点 ★ v3</div>
+  <div class="note" style="margin-top:6px">✅ 已拍板：A 仓库根（已建 <code>D:/study/ai-jms/ocr-realtest</code>）</div>
+  <h4><code>kb/</code> 放仓库根，还是 content-admin 数据目录？</h4>
+  <div class="opts">
+    <b>A（推荐）仓库根 <code>&lt;repo&gt;/kb/</code></b>：与期目录同级，开源单位清晰（<code>ocr-bench/</code> + <code>kb/</code> 一起公开），Obsidian 直接开，git 历史即变更史。<br>
+    B <code>content-admin/data/kb/</code>：跟平台数据放一起，但开源要拆目录、且与「期资产在期目录」的既有布局混在一起。
+  </div>
+</div>
+
+<div class="decide" style="background:var(--violet-bg);border-color:#d9d0ff;border-left-color:var(--violet)">
+  <div class="tag" style="color:var(--violet)">决策 9 ｜ 知识库开源 ★ v2</div>
+  <div class="note" style="margin-top:6px">✅ 已拍板：开源</div>
+  <h4><code>ocr-kb/</code> 是否与样本库同仓开源？</h4>
+  <div class="opts">推荐 <b>开源</b>（引擎档案 + 判据版本公开 = 信任背书，且与决策 4 一致）；若你想留一部分内部（如动向卡的选题判断），可 <b>raw/ 动向不公开、其余公开</b>——按目录拆分也可行</div>
+</div>
+
+<div class="decide" style="background:var(--violet-bg);border-color:#d9d0ff;border-left-color:var(--violet)">
+  <div class="tag" style="color:var(--violet)">决策 10 ｜ K 页面优先级 ★ v3</div>
+  <div class="note" style="margin-top:6px">✅ 已拍板：K-P1 引擎库 + K-P2 跨期榜单先做</div>
+  <h4>四个 K 页面先做哪两个？</h4>
+  <div class="opts">推荐 <b>K-P1 引擎库 + K-P2 跨期榜单</b>（写稿取数主入口，回填 13 个已测变体立刻有产出）；K-P3 动向、K-P4 判据随 S2 开跑前补齐。<b>录入仍由 agent 按 SCHEMA 写 md</b>，不做人机两套写入口径</div>
+</div>
+
+</footer>
+
+</div>
+</body>
+</html>

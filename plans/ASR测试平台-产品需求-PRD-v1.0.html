@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>语音转文字测试平台 · 产品需求文档 PRD v1.0</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:"Noto Sans SC","Microsoft YaHei",sans-serif; background:#f7f8fa; color:#1a2233; line-height:1.8; }
+  .wrap { max-width:880px; margin:0 auto; padding:36px 20px 80px; }
+  .brand { display:flex; justify-content:space-between; align-items:baseline; border-bottom:3px solid #0f4c81; padding-bottom:12px; margin-bottom:26px; }
+  .brand h1 { font-size:25px; color:#0f4c81; }
+  .brand .sub { font-size:13px; color:#6b7280; }
+  h2 { font-size:21px; color:#0f4c81; margin:36px 0 14px; padding-left:12px; border-left:5px solid #0f4c81; }
+  h3 { font-size:17px; margin:20px 0 8px; color:#1a2233; }
+  p, li { font-size:15px; color:#374151; }
+  ul, ol { padding-left:24px; margin:8px 0; }
+  table { width:100%; border-collapse:collapse; margin:14px 0; background:#fff; font-size:13.5px; }
+  th, td { border:1px solid #e2e8f0; padding:8px 11px; text-align:left; }
+  th { background:#eef2f8; color:#0f4c81; }
+  .card { background:#fff; border:1px solid #e2e8f0; border-radius:10px; padding:16px 18px; margin:12px 0; }
+  .spec { background:#f8fafc; border:1px dashed #94a3b8; border-radius:8px; padding:12px 14px; margin:8px 0; font-size:13.5px; }
+  .spec b { color:#0f4c81; }
+  .kv { display:flex; gap:10px; flex-wrap:wrap; margin:10px 0; }
+  .kv .k { flex:1; min-width:180px; background:#fff; border:1px solid #e2e8f0; border-radius:8px; padding:10px 12px; font-size:13px; }
+  .kv .k .t { font-weight:700; color:#0f4c81; margin-bottom:3px; }
+  .muted { color:#9ca3af; font-size:12.5px; }
+  .foot { margin-top:50px; font-size:12px; color:#9ca3af; text-align:center; }
+  code { background:#eef2f8; padding:1px 6px; border-radius:4px; font-size:13px; }
+  @media (max-width:760px) {
+    .wrap { padding:20px 14px 60px; }
+    .brand h1 { font-size:20px; }
+    h2 { font-size:18px; }
+    table { display:block; overflow-x:auto; white-space:nowrap; }
+    .kv { flex-direction:column; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">
+    <h1>语音转文字测试平台 · PRD v1.0</h1>
+    <div class="sub">measure-first-asr · 评审稿 2026-12-02</div>
+  </div>
+
+  <h2>一、为什么现在做</h2>
+  <ul>
+    <li><b>内容线已验证需求</b>：10-5《Fun-ASR 与 FireRedASR2 实测》是手工跑的，读者反响说明「ASR 选型实测」有市场，手工跑不可持续。</li>
+    <li><b>方法论可复用</b>：OCR 平台跑通了「样本三件套 → 逐格 → 榜单 → 闸门 → 内容」全流程，语音换域即可。</li>
+    <li><b>业界缺口</b>：公开 ASR 评测多是榜单分数，<b>逐张实测 + 关键值/实体视角</b>的选型对比少（和泰语 OCR 同款稀缺性）。</li>
+  </ul>
+
+  <h2>二、定位</h2>
+  <p><b>measure-first-asr：ASR 选型决策工具</b>（定位 2026-12-02 定案）——面向产品/出海选型人：本地自建样本、中文关键值深度（实体/关键词/数字听对了吗）、全开源可复现三件套、内容线闭环。不做评测框架红海，做选型决策深度。</p>
+
+  <h2>三、内容架构：多期系列（决策 D）</h2>
+  <table>
+    <tr><th>期</th><th>主题</th><th>看点</th></tr>
+    <tr><td>首期</td><td>中文通用实测</td><td>FunASR + FireRedASR + Whisper 对照，接上 10-5 旧文</td></tr>
+    <tr><td>二期</td><td>实体/关键词专项</td><td>KER 视角：数字、人名、地址听对了吗（业界新指标首次落地）</td></tr>
+    <tr><td>三期</td><td>多语种/口音</td><td>泰语等东南亚线（呼应 OCR 东南亚）</td></tr>
+    <tr><td>四期</td><td>噪音鲁棒</td><td>信噪比分桶：安静/中噪/高噪谁稳</td></tr>
+    <tr><td>五期</td><td>流式/实时</td><td>RTF 与延迟实测</td></tr>
+  </table>
+  <p class="muted">每期一个主题、引擎池逐期扩容；排期由用户定（平台只备料）。</p>
+
+  <h2>四、实测体系（做精的保障）</h2>
+  <h3>4.1 判据：多指标体系（决策 B，业界三层）</h3>
+  <table>
+    <tr><th>层</th><th>指标</th><th>说明</th></tr>
+    <tr><td>① 序列主指标</td><td>CER/MER（中文）、WER（英文）</td><td>整体准确率；MER=混合切分（CJK 单字+ASCII 词）</td></tr>
+    <tr><td>② 诊断向量</td><td>ERlex 词汇 / ERnum 数字 / ERent 实体 / ERpunc 标点</td><td>错在哪类，与人类判断相关性比单一 WER 强一档</td></tr>
+    <tr><td>③ 关键值</td><td>KER 关键词错误率 / CTEM 实体精确恢复</td><td>生产可用性：值一字不差吗</td></tr>
+    <tr><td>④ 效率</td><td>RTF 实时率</td><td>耗时 ÷ 音频时长</td></tr>
+  </table>
+  <div class="spec"><b>可断言规则：</b>① 归一化规则（数字/标点/口语折算）入库版本化（asr-tn-v1），换版本=换口径，跨期可比以规则版本为准。② 分桶报数：噪音/口音/场景子集必须分开出数，禁只报总数。③ 判据名固定 <code>asr-metrics-v1</code>。</div>
+
+  <h3>4.2 样本纪律（照搬 OCR 红线）</h3>
+  <ul>
+    <li>音频 + 真值 + 元数据<b>三件套成对才入库</b>；缺真值标 <code>gt_missing</code> 不进榜</li>
+    <li><b>无许可不入库</b>（黑名单同 OCR：待核/unknown/n/a/none/无）；受限源只引用不入仓</li>
+    <li>SHA-256 去重；真值<b>抽样人工核查</b>（ThaiOCRBench 标注瑕疵的教训直接适用）</li>
+    <li>多元+深度（决策 C）：场景×信噪比×口音×时长×领域全覆盖；每条带<b>关键词/实体/标点多层标注</b></li>
+    <li>首期样本量 100-150 条，单条 ≤60 秒（CPU 跑测可行）</li>
+  </ul>
+
+  <h3>4.3 质量闸门（同构换判据）</h3>
+  <ul>
+    <li><b>数字实况</b>：稿内结构性数字对照 <code>/api/summary</code> 实时值</li>
+    <li><b>红线扫描</b>：公开人物姓名清单</li>
+    <li><b>数字溯源</b>：稿内数字可在来源素材中找到</li>
+    <li><b>归一化口径声明</b>：稿内必须写明 asr-tn-v1（新增，ASR 特有）</li>
+  </ul>
+
+  <h2>四·补、三同步（自动化机制）</h2>
+  <table>
+    <tr><th>同步</th><th>做什么</th><th>频率</th></tr>
+    <tr><td>引擎版本同步</td><td>check_engine_updates.py 对比上游（HF/PyPI/GitHub）与 kb/engines 基线，有更新标注「榜单数字基于旧件请评估复测」</td><td>每周一 09:00 飞书周报</td></tr>
+    <tr><td>样本同步</td><td>sync_sources.py 探测 kb/sources.json 各源（新分片/新版本/许可变更），自动补抓+SHA-256 去重+许可复核</td><td>每周一 09:30 飞书周报</td></tr>
+    <tr><td>期数同步</td><td>episodes.json 期数状态机（备料/跑测中/成稿/已发）+ 每日巡检跑测进程，掉跑断点续跑</td><td>每日 10:00 飞书日报</td></tr>
+  </table>
+  <div class="spec"><b>可断言规则：</b>引擎基线变更→复测候选；样本许可变更→publishable 自动降级并告警；期数状态变更→留变更记录；三同步产物落盘供闸门核对。</div>
+
+<h2>五、数据模型（schema 增量）</h2>
+  <div class="card">
+    <div class="spec"><b>samples</b>（音频样本）：sample_id · lang · scene(会议/电话/播客/朗读/对话/指令) · snr_bucket(安静/中噪/高噪) · accent · speakers · duration_sec · domain(通用/实体密集) · keywords[ ] · entities[ ] · license · publishable · pipeline(import/upload/generate)</div>
+    <div class="spec"><b>cells</b>（逐格）：sample_id · engine · config · repeat · wer · cer_mer · er_lex · er_num · er_ent · er_punc · ker · ctem · rtf · status · raw_text</div>
+    <div class="spec"><b>tn_rules</b>（归一化规则库）：rule_id · version(asr-tn-v1) · category(数字/标点/口语/大小写) · pattern · replacement · note</div>
+    <div class="spec"><b>kb/</b>：engines（档案）· candidates（候选池）· episodes · leaderboard.json（三榜：序列/诊断/关键值）</div>
+  </div>
+
+  <h2>六、API（14 只读 + admin 写路径）</h2>
+  <table>
+    <tr><th>端点</th><th>说明</th></tr>
+    <tr><td><code>GET /api/summary</code></td><td>概览统计（样本/引擎/期/格）</td></tr>
+    <tr><td><code>GET /api/samples</code></td><td>样本列表（过滤：场景/信噪比/口音/语言/领域）</td></tr>
+    <tr><td><code>GET /api/samples/{id}/audio</code></td><td>音频流（播放）</td></tr>
+    <tr><td><code>GET /api/cells</code></td><td>逐格结果（三榜同源）</td></tr>
+    <tr><td><code>GET /api/leaderboard</code></td><td>三榜（序列/诊断/关键值）</td></tr>
+    <tr><td><code>GET /api/engines</code> · <code>/api/episodes</code> · <code>/api/tn-rules</code></td><td>档案/期数据/归一化规则</td></tr>
+    <tr><td><code>GET /api/materials</code> · <code>/api/compare</code></td><td>素材 API / 双引擎对照（错误高亮）</td></tr>
+    <tr><td><code>POST /api/admin/*</code></td><td>写路径 W1-W5（同 OCR 结构）</td></tr>
+  </table>
+
+  <h2>七、平台形态（决策 A：独立仓）</h2>
+  <ul>
+    <li><b>仓</b>：<code>measure-first-asr</code>（平台 + 实测一体两仓制照抄：asr 平台仓 / asr 实测仓）</li>
+    <li><b>栈</b>：FastAPI + Vue 3 + SQLite（同 OCR）；<b>前端六 Tab</b>：概览 / 语音样本库 / 跨期分榜 / 档案 / 数据管理 / 设置</li>
+    <li><b>只读保障</b>：四道防线照搬；<b>版本检查</b>：引擎上游版本周报（HF/PyPI/GitHub）</li>
+    <li><b>特有组件</b>：音频播放器 + 错误对照视图（真值 vs 输出，错误高亮：替换/删除/插入）</li>
+  </ul>
+
+  <h2>八、非功能</h2>
+  <div class="kv">
+    <div class="k"><div class="t">性能</div>样本列表分页 ≤200ms；音频流式播放；逐格查询 ≤500ms</div>
+    <div class="k"><div class="t">可复现</div>抓取/跑测/判分脚本全入库；环境指纹 env-lock</div>
+    <div class="k"><div class="t">合规</div>音频许可存证；样本可一键导出（publishable 分区）</div>
+    <div class="k"><div class="t">内容联动</div>素材 API 供 8879 内容平台；稿件取数走 API 不手抄</div>
+  </div>
+
+  <h2>九、验收标准（可断言）</h2>
+  <ol>
+    <li>样本三件套入库：缺 GT 拒收、无许可拒收、SHA-256 去重命中率 100%</li>
+    <li>判分可复跑：同一输出两次判分结果一致（口径版本不漂）</li>
+    <li>三榜数字与 cells 逐格重算一致（抽 10 条人工复算）</li>
+    <li>归一化规则变更触发口径版本升级并留变更记录</li>
+    <li>平台六 Tab 全渲染无报错；手机（≤760px）可预览</li>
+    <li>闸门四项对坏稿全拦截（双向验证）</li>
+  </ol>
+
+  <h2>十、里程碑</h2>
+  <table>
+    <tr><th>阶段</th><th>内容</th><th>依赖</th></tr>
+    <tr><td>P1 数据线</td><td>许可核验 → 抓取管线 → 全库盘点</td><td>无（可与 ep15 并行）</td></tr>
+    <tr><td>P2 跑测线</td><td>asr-tn-v1 判分 → 冒烟 → 全量逐格</td><td>P1</td></tr>
+    <tr><td>P3 平台线</td><td>建仓 measure-first-asr → 六 Tab → <b>三同步</b>（引擎版本/样本/期数）</td><td>决策 A 已定</td></tr>
+    <tr><td>P4 内容线</td><td>首期实测稿 → 闸门 → 草稿箱</td><td>P2</td></tr>
+  </table>
+
+  <div class="foot">AI 积木师 · 先实测，再理论 · PRD v1.0 · 2026-12-02</div>
+</div>
+</body>
+</html>

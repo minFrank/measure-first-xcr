@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>本地 OCR 测试平台 · 设计方案 v1.1（评审稿 · 含平台调研）</title>
+<style>
+:root{--ink:#1f2937;--mut:#64748b;--line:#e5e7eb;--bg:#f6f7f9;--card:#fff;--accent:#16233a;--accent2:#0ea5b7;--warn:#b45309}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.8 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif}
+.wrap{max-width:920px;margin:0 auto;padding:36px 22px 90px}
+header{border-bottom:2px solid var(--accent);padding-bottom:16px;margin-bottom:8px}
+h1{font:700 25px/1.4 Georgia,"Songti SC",serif;margin:6px 0 4px}
+.sub{color:var(--mut);font-size:13.5px}
+.badges{margin-top:10px}
+.badge{display:inline-block;background:var(--accent);color:#7dd3fc;font-size:12px;padding:3px 10px;border-radius:999px;margin-right:6px}
+.badge.warn{background:#fff7ed;color:var(--warn);border:1px solid #fed7aa}
+h2{font:700 19px/1.4 Georgia,"Songti SC",serif;margin:38px 0 12px;padding-left:11px;border-left:4px solid var(--accent2)}
+h3{font-size:15.5px;margin:22px 0 8px}
+p{margin:9px 0}
+table{width:100%;border-collapse:collapse;background:var(--card);font-size:13.8px;margin:10px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th{background:#eef2f6;text-align:left;padding:9px 12px;font-weight:600;border-bottom:1px solid var(--line)}
+td{padding:9px 12px;border-bottom:1px solid #f1f5f9;vertical-align:top}
+tr:last-child td{border-bottom:none}
+code{background:#eef2f6;padding:1.5px 6px;border-radius:5px;font-size:13px;font-family:Consolas,Menlo,monospace}
+pre{background:#111418;color:#d7dde5;padding:14px 16px;border-radius:10px;overflow:auto;font:13px/1.7 Consolas,Menlo,monospace}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0}
+.flow{display:flex;gap:10px;flex-wrap:wrap;align-items:stretch;margin:14px 0}
+.flow .box{flex:1 1 200px;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:13px 15px;font-size:13.5px}
+.flow .box b{display:block;font-size:14.5px;margin-bottom:5px}
+.flow .box .arrow{display:block;text-align:center;color:var(--accent2);font-weight:700;margin-top:8px}
+.flow .box.hi{border-color:var(--accent2);background:#f0fbfd}
+.mut{color:var(--mut);font-size:13.5px}
+.ok{color:#15803d;font-weight:600}
+.todo{color:var(--warn);font-weight:600}
+ul{margin:8px 0;padding-left:22px}
+li{margin:5px 0}
+.decision{background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:12px 16px;margin:12px 0;font-size:14px}
+.foot{color:#94a3b8;font-size:12.5px;text-align:center;margin-top:44px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+<div class="mut">AI 积木师 · OCR 实测专题 · 方案文档</div>
+<h1>本地 OCR 测试平台 · 设计方案 v1.1（评审稿 · 含国内外平台调研）</h1>
+<div class="sub">定位：管理实测流程与过程数据的本地平台；下游内容平台单向消费其数据写文章；按开源实测项目发布。 · 2026-11-28 · v1.1 增补第十章调研与五项增强</div>
+<div class="badges"><span class="badge">状态：待评审（未写一行代码）</span><span class="badge">仓库 ocr-realtest（已有 LICENSE）</span><span class="badge warn">评审通过后才执行</span></div>
+</header>
+
+<h2>一、一句话定位与关系</h2>
+<p><b>ocr-realtest 已经是「数据与脚本仓库」（骨架齐全），缺的是「平台层」</b>——本方案只补这一层：</p>
+<table>
+<tr><th>已有（不动）</th><th>本方案新建</th></tr>
+<tr>
+<td><code>kb/</code> 跨期事实（14 引擎档案、判据、样本母本、跨期总榜）<br>
+<code>ocr-bench/</code> 期自包含数据（EPISODE.json、cells、gates）<br>
+<code>scripts/</code> 跑测/聚合/kb_lint<br>
+<code>LICENSE</code> + README 定位</td>
+<td><code>app/</code> 平台层：本地 Web（页面 + API），<b>只读</b>上述文件<br>
+对外：<b>素材 API</b>（供 8879 写文章）+ 开源发布物</td>
+</tr>
+</table>
+<p class="mut">依据：README 待办里本就写着「K-P1 引擎库 + K-P2 跨期榜单（平台页面）」——本方案即它的完整设计。</p>
+
+<h2>二、架构与数据流（单向，只读）</h2>
+<div class="flow">
+<div class="box"><b>① 测试平台（本方案）</b>ocr-realtest/app/<br>页面：榜单/引擎/期数据/素材<br>API：只读聚合 + 素材打包<span class="arrow">──素材 API──▶</span></div>
+<div class="box"><b>② 内容平台 8879</b>content-ops<br>实测 tab 已读 kb/leaderboard.json ✓<br>文章撰写消费素材 API<span class="arrow">──只引用──▶</span></div>
+<div class="box hi"><b>③ 文件事实源（已有）</b>kb/ + ocr-bench/ + scripts/<br>跨期事实只增不删、期数据可清理<br><b>平台不写、不复制、不改写</b></div>
+</div>
+<p><b>边界铁律（继承仓库 README，不破）</b>：期内只存快照与指针，跨期事实一律在 kb/；<b>平台层是纯读取视图</b>——它挂了、文件与脚本照常可用。</p>
+
+<h2>三、MVP 功能规格（第一期）</h2>
+<h3>3.1 页面（单页，四个 Tab · 含调研后五项增强）</h3>
+<table>
+<tr><th>Tab</th><th>内容</th><th>数据来源</th></tr>
+<tr><td><b>概览</b></td><td>期数 / 引擎档案数 / 在盘格数 / 判据版本 —— 四个数字卡 + 各期一行摘要</td><td>leaderboard + engines/ + ocr-bench/*/</td></tr>
+<tr><td><b>跨期分榜</b></td><td>按期分表（ep11/12/13 各一张）：排名、引擎、CER 中位、wall 中位、峰值内存、有效格；页脚注明「按期分榜、不做跨期总排名」</td><td><code>kb/leaderboard.json</code> 的 boards（原样）</td></tr>
+<tr><td><b>引擎档案</b></td><td>卡片列表：名称、出品方、许可（含证据文件+哈希）、star 数、血统、首测/末测日期；点开看成绩摘要</td><td><code>kb/engines/*.md</code> frontmatter 解析</td></tr>
+<tr><td><b>期数据</b></td><td>每期：EPISODE 元数据（判据锁定 criteria_ref、代码仓、更新时间）+ 格摘要（总数/状态分布/失败清单 top50，可按引擎过滤）</td><td><code>ocr-bench/*/EPISODE.json</code> + <code>cells/*/*.json</code> 聚合</td></tr>
+</table>
+<p><b>九项增强（调研落地 + WorkBuddy 对齐修订，2026-11-28）</b>：① 榜单<b>排序指标可切换</b>（CER / wall 中位 / 峰值内存，默认 CER）；② <b>三视角榜</b>（最准·CER 升序 / 最快·wall 升序 / 最省·内存升序，同页三列或切换）；③ <b>引擎详情页</b>（点行进入：档案 frontmatter + 跨期成绩 + 许可证证据文件与哈希 + EPISODE 环境指纹）；④ <b>引擎勾选对比</b>（选 2–3 个引擎并排列对比）；⑤ <b>跨期趋势</b>（跨期重复出现的引擎，画 CER 变化小图；<b>仅四元组一致的行可比</b>）；⑥ <b>分属性榜 <code>?attr=</code></b>（旋转/中英混合/手写等维度，样本属性已有——由二期提入 MVP，WorkBuddy P1-3）。⑦ <b>CER 统计列</b>（p90 / 成功率 / tie group 并列标注，P1-1）；⑧ <b>bad case 只读路径引用</b>（API 给 image_path 指向期目录正本，P1-5）；⑨ <b>许可清单 lint</b>（license 字段逐项校验 + LICENSES.md，P1-12）。</p>
+<p><b>对标引用</b>（2026-11-28 批）：榜单页加「<b>OmniDocBench 引用卡</b>」——同引擎在其 v1.6 榜的公开成绩以<b>引用块</b>呈现（含出处 URL、版本、核验日期、<b>标注「非本平台实测、口径不同不可比」</b>），<b>不并列排名、不手工抄数入表</b>（遵守数字现算红线：如需结构化对照，走 lint 校验并注明来源）。</p>
+<p class="mut">现状如实：cells 明细目前只有 ep13 在盘（166 格）；ep11/ep12 只有聚合榜（迁移时明细未迁入）——页面按实际显示，不造数。</p>
+
+<h3>3.2 API 清单（全部 GET、只读）</h3>
+<table>
+<tr><th>路径</th><th>返回</th><th>来源</th></tr>
+<tr><td><code>/api/summary</code></td><td>期数、引擎档案数、在盘格数、判据版本列表</td><td>聚合</td></tr>
+<tr><td><code>/api/leaderboard</code></td><td>leaderboard.json 原样（boards 3 期）</td><td>kb/</td></tr>
+<tr><td><code>/api/engines</code></td><td>14 引擎 frontmatter 列表</td><td>kb/engines/*.md</td></tr>
+<tr><td><code>/api/episodes</code></td><td>各期元数据 + 格摘要</td><td>ocr-bench/*/</td></tr>
+<tr><td><code>/api/episode/{dir}/cells</code></td><td>该期格摘要（状态分布、失败清单；<code>?engine=</code> 过滤）</td><td>cells/*/*.json</td></tr>
+<tr><td><code>/api/materials?episode=ep13</code></td><td><b>素材包</b>（见 3.3）</td><td>以上聚合</td></tr>
+<tr><td><code>/api/health</code></td><td>ok / 根路径 / 目录存在性</td><td>—</td></tr>
+</table>
+
+<h3>3.3 素材 API 契约（给 8879 写文章用）</h3>
+<p>契约唯一真源：<code>plans/api-contract.yaml</code>（OpenAPI 3.0；破坏性变更升 <code>?v=2</code> 并同步 8879）。</p>
+<pre>GET /api/materials?episode=ep13
+{
+  "source": "ocr-realtest (kb/ + ocr-bench/)",
+  "boards":   [ { "episode":"ep13", "criteria_ref":"cer-v1@1",
+                  "rows":[ {"engine","cells","cells_ok","cer_median",
+                            "wall_median_s", ...} ] } ],
+  "engines":  [ { "name","owner","license","license_evidence",
+                  "star_at","lineage","first_tested","last_tested" } ],
+  "episodes": [ { "episode","date","criteria_ref",
+                  "cells": {"total","status","engines","fails"} } ],
+  "notes": [...], "criteria_note": "..."
+}</pre>
+<p class="mut">约定：①字段与 kb 文件同名（下游不需二次翻译）；②只含聚合与元数据，<b>不含样本图片与 GT 正本</b>（版权与分层开源边界）；③结构变更视为破坏性变更，须同步 8879。</p>
+
+<h2>四、目录结构与技术选型</h2>
+<pre>ocr-realtest/
+├── kb/  ocr-bench/  scripts/  docs/  plans/   ← 已有，不动
+└── app/                                       ← 本方案新建
+    ├── main.py            FastAPI（约 200 行，只读聚合）
+    ├── static/index.html  单页（浅色简洁，无构建步骤）
+    ├── requirements.txt   fastapi + uvicorn（两个依赖）
+    └── README.md          启动、API 说明、截图</pre>
+<table>
+<tr><th>选型</th><th>理由</th></tr>
+<tr><td><b>FastAPI + Vue SPA（ADR-001 后 · 已批 B）</b></td><td>与 8879 content-ops 同构（评审与使用习惯一致）；<b>dist 提交进仓</b>，开源用户仍是一条命令跑（免装 Node）；原「无构建单页」条款由 ADR-001 修订</td></tr>
+<tr><td><b>存储分层（ADR-001 后）</b></td><td><b>事实源=文件</b>（榜单/引擎/EPISODE/cells，平台只读）；<b>过程态=SQLite</b>（data/platform.db，一期建表零写入、二期存任务/闸门/偏好）——「零状态」条款由 ADR-001 修订为「事实源零写入」</td></tr>
+<tr><td><b>端口 8880</b></td><td>避开 8878（老平台）/8879（内容平台）</td></tr>
+</table>
+
+<h2>五、与 8879 的对接（第二步，平台建成之后）</h2>
+<ul>
+<li><b>现状</b>：8879 实测 tab 已直读 <code>kb/leaderboard.json</code> ✓——榜单面已通；</li>
+<li><b>本方案补</b>：素材 API 上线后，8879 的实测 tab / 写作台可改调 <code>/api/materials</code> 拿到引擎档案摘要与失败清单（写作素材），<b>替代它现在自己拼的部分</b>；</li>
+<li><b>方向不变</b>：8879 → 本平台只读取；本平台不知道 8879 存在。</li>
+</ul>
+
+<h2>六、开源计划（沿用方案 v3.1 §8.4 分层策略）</h2>
+<table>
+<tr><th>层</th><th>开不开</th><th>本方案对应物</th></tr>
+<tr><td>平台代码 + 已发布期数据</td><td class="ok">✅ 开</td><td>app/ + kb/ + ocr-bench/（ep11–13 已发布）；仓库已有 LICENSE</td></tr>
+<tr><td>素材 API</td><td class="ok">✅ 开</td><td>作为对外接口样例（README 附 curl 示例与返回样例）</td></tr>
+<tr><td>判据细则、备用题库</td><td class="todo">⏸ 缓开</td><td>不在本仓库 app/ 暴露面内（现状如此，维持）</td></tr>
+</table>
+<p class="mut">发布物清单（开源时）：README 重写（含架构图 + 快速开始 + 截图）、app/、LICENSE、已发布期数据。对外表述遵守广告法红线（禁绝对化用语）。</p>
+
+<h2>七、分期计划</h2>
+<p class="mut">视觉稿：<b>《OCR 专题产品方案 v3.1》§十五</b>（三主题 × 四视图共 12 屏，已并入产品方案；原独立文件归档 archive/）。</p>
+<table>
+<tr><th>期</th><th>范围</th><th>产出</th></tr>
+<tr><td><b>MVP（本次）</b></td><td>四 Tab 页面 + 8 个只读 API（含素材 API 与主题清单）+ README</td><td>一条命令跑起来；8879 可消费素材 API</td></tr>
+<tr><td>二期</td><td>流程管理：建期向导（EPISODE 脚手架）、判据锁定检查（缺 criteria_ref 不让过）、跑测进度、闸门状态可视化</td><td>把现在靠脚本+手工的环节变成页面状态（依赖 scripts 封装）</td></tr>
+<tr><td>三期（可选）</td><td>bad case 图库浏览、样本库检索、榜单图表化</td><td>写作素材进一步丰富</td></tr>
+</table>
+
+<h2>八、验收标准（评审通过后按此交付）</h2>
+<ul>
+<li><b>一条命令</b>：<code>uvicorn app.main:app --port 8880</code> 启动，首页四数字与文件实况一致（抽样核对 leaderboard/engines/cells 原文件）；</li>
+<li><b>只读验证</b>：平台跑完一轮操作后 <b>事实源零写入</b>（<code>git diff</code> 于 kb/ ocr-bench/ scripts/ 为空）；平台自身写入仅限 <code>data/</code> 与 <code>logs/</code>（gitignore 覆盖）；</li>
+<li><b>素材 API</b>：curl 返回结构与 §3.3 契约一致，ep13 的 rows 与 leaderboard.json 逐字段相同；</li>
+<li><b>页面核验</b>：四 Tab 截图逐个 vision 核验（无错位、数字对得上）；</li>
+<li><b>下游 demo</b>：用 8879 侧一次实际调用证明可消费（或文档给出可复现 curl）；</li>
+<li><b>零破坏</b>：kb/、ocr-bench/、scripts/ 一行未改；8878/8879 两平台不受影响。</li>
+</ul>
+
+<h2>九、风险与对策</h2>
+<table>
+<tr><th>风险</th><th>对策</th></tr>
+<tr><td>ep11/ep12 无 cells 明细，期数据 Tab 只有 ep13 有货</td><td>如实显示（聚合榜三期都有）；明细补齐归入二期（迁移脚本已有先例 migrate_ep11_ep12.py）</td></tr>
+<tr><td>素材 API 字段随 kb schema 演进变动，下游 8879 断</td><td>契约冻结纪律：破坏性变更必须同步 8879（写进两边 README）</td></tr>
+<tr><td>平台与文件两套真相</td><td>不建库、每次现读——平台永远只是视图，删平台零损失</td></tr>
+<tr><td>开源后被拿走数据/榜单</td><td>分层策略已定：已发布期数据本就计划开源；备用题库与判据细则不进暴露面</td></tr>
+</table>
+
+
+<h2>十、国内外实测平台调研（取长舍短 · 2026-11-28）</h2>
+<p class="mut">调研对象：OpenCompass（司南）、lmarena（Chatbot Arena）、Artificial Analysis、Open-Bench、HuggingFace Leaderboard 模板、Codabench、OpenAI/Anthropic 评测最佳实践文档。</p>
+<table>
+<tr><th>来源</th><th>可借鉴</th><th>我们的取舍</th></tr>
+<tr><td><b>Open-Bench</b></td><td>「版本/协议不匹配的行<b>可显示但不进统一排名</b>」；空单元格=没测过（不造数）；主排序指标可选</td><td class="ok">✅ 取：与我们「按期分榜、criteria_ref 锁定」完全同向——补<b>排序指标可切换</b>（CER / wall / 内存）</td></tr>
+<tr><td><b>lmarena</b></td><td>①<b>场景分视角榜</b>（Best Coding / Best WebDev…）②<b>Pareto 前沿</b>（效果 × 成本）③<b>跨期趋势图</b>④分组对比（开源 vs 闭源）</td><td class="ok">✅ 取 ①③：做「<b>最准 / 最快 / 最省内存</b>」三视角榜（贴合「你该用谁」定位）+ 跨期趋势（paddleocr 等跨期引擎）；②Pareto 图归二期；④分组暂无需求（全开源权重）</td></tr>
+<tr><td><b>OpenCompass</b></td><td>表格列=排名/模型（<b>详情页链接</b>）/元信息/多维分列；开源闭源与厂商标记</td><td class="ok">✅ 取：<b>点行进引擎详情页</b>（档案+成绩+许可证据）；元信息列（出品方/许可）</td></tr>
+<tr><td><b>Artificial Analysis</b></td><td>多榜入口（LLM/Image/Agents…）；<b>模型选择器自定义对比</b>；单一综合指数</td><td class="ok">✅ 取选择器：<b>勾选 2–3 引擎并列对比</b>；❌ 舍综合指数（我们的判据是 CER 单一主指标，造指数反而稀释口径）</td></tr>
+<tr><td><b>HF Leaderboard 模板</b></td><td>提交/评测/结果三数据集分离；评测可复现（harness 版本）</td><td>⚠️ 部分取：我们无对外提交流（单人本地），取「<b>结果与解释分离</b>」+ 评测环境指纹展示（EPISODE 已有 fingerprint 字段）</td></tr>
+<tr><td><b>Codabench</b></td><td>自定义排序（均分/任务/子指标）、多种展示</td><td class="ok">✅ 归入「排序可切换」</td></tr>
+<tr><td><b>OpenAI / agentic evals 实践</b></td><td>评测目标先行、持续评测、<b>已知缺陷必须写明</b>、版本与问题报告机制</td><td class="ok">✅ 取：bad case 与失败清单常驻页面（我们已有 fails 列表）；「已知缺陷」即边界章节的页面化</td></tr>
+<tr><td><b>❌ 明确舍掉的</b></td><td>对外提交评测流（HF/Codabench）、众包投票 Elo（Arena）、多模态视频榜、复杂 matrix 网格</td><td>单人本地定位不符 / 超出 OCR 范围 / 3 期×14 引擎用分组表比网格清晰</td></tr>
+</table>
+
+<h3>10.1 国内竞品全景（补充扫描 · 2026-11-28 · 五轮 query、两轮搜索后端失败已声明）</h3>
+<table>
+<tr><th>类</th><th>项目（出品）</th><th>形态与能力</th><th>与我们的关系</th></tr>
+<tr>
+<td rowspan="3"><b>① OCR / 文档解析 benchmark</b><br><span class="mut">数据集 + 跑分脚本，学术向</span></td>
+<td><b>OmniDocBench</b>（上海AI实验室 OpenDataLab）</td>
+<td>1651 页五维评测（端到端/版面/表格/公式/文本 OCR），<b>分页面分属性细粒度</b>（旋转/背景/中英混合/手写），Apache-2.0，2184★；榜单含 OXR/OvisOCR2/PaddleOCR-VL/GLM-OCR</td>
+<td class="ok">引擎与我们 ep13 大量重叠 → <b>权威对标源</b>；其属性维度可借鉴为「分属性榜」</td>
+</tr>
+<tr>
+<td><b>OCRBench v2</b>（华科）</td>
+<td>评测大模型的 OCR 能力（1000 题人工校验）+ 在线 leaderboard，MIT，902★</td>
+<td>测 LMM 而非本地引擎选型；榜单形态可参考</td>
+</tr>
+<tr>
+<td><b>DocParsingBench</b>（SoMarkAI，2026-04 新）</td>
+<td>行业场景数据集（金融/法律/科研/制造/教育）+ CLI 批量评测 + 段匹配 + 可视化 + 榜单生成，15★</td>
+<td>行业场景纵深与我们 7 场景定位同向；<b>最接近的潜在竞对</b>（若它从工具包扩成平台）</td>
+</tr>
+<tr>
+<td rowspan="3"><b>② 通用 LLM 评测平台</b><br><span class="mut">有 UI 有流程，非 OCR 专项</span></td>
+<td><b>EvalScope</b>（魔搭/阿里）</td>
+<td>一站式评测框架 + <b>交互式 Web Dashboard</b>、多维模型对比、性能压测</td>
+<td>Dashboard 对比交互可借鉴；不做 OCR 专项</td>
+</tr>
+<tr>
+<td><b>ZxBench</b></td>
+<td>本地部署、<b>版本化题库</b>（1.47.0）、断点续跑、规则评分 + AI Judge、排行榜</td>
+<td>「版本化题库」= 我们判据版本化的同路，<b>印证设计</b></td>
+</tr>
+<tr>
+<td><b>ByteBrain ai-eval-platform</b> / ChatZoo / llm-bench-pro</td>
+<td><b>Bad Case 归因</b>、弱项挖掘、回归分析；轻量展示站；A/B/N 对比</td>
+<td>「Bad Case 归因」= 我们逐格 bad case 的同路，<b>印证设计</b></td>
+</tr>
+<tr>
+<td><b>③ OCR 工具带实测</b></td>
+<td><b>RapidDoc / RapidOCR</b>（RapidAI）、PaddleOCR（百度）</td>
+<td>工具本体，README 展示同机实测结果（RapidDoc 有 200 份 PDF 同机对比）</td>
+<td>有实测文化但无流程/过程数据管理；RapidOCR 本身是我们的被测对象</td>
+</tr>
+</table>
+<p><b>扫描结论</b>：① <b>空位确认</b>——五轮扫描没有任何一家做「OCR 专项 + 实测流程管理 + 过程数据 + 写稿素材 API」的组合：benchmark 答「多强」、LLM 平台不管 OCR、工具不管流程；② <b>三处印证</b>（ZxBench 版本化题库、ByteBrain Bad Case 归因、OmniDocBench 细粒度痛点）说明我们的设计与业界同向；③ <b>三点新借鉴</b>并入功能面：a) <b>分属性榜</b>（样本按旋转/中英混合/手写等属性切维度，OmniDocBench 思路，数据在 samples 属性里已有）；b) <b>对比交互</b>（EvalScope Dashboard：勾选后并列 + 指标条形对比）；c) <b>行业场景纵深呈现</b>（DocParsingBench：场景作为榜的一级分组维度，与我们 7 场景对齐）；④ <b>竞对监控</b>：DocParsingBench（工具包→平台）、EvalScope（通用→OCR 专项）是最可能的两条演化路径，列入动向卡观察。
+
+</p>
+<p><b>调研结论落进 MVP 的五项增强</b>：① 排序指标可切换（CER/wall/内存）；② 「最准/最快/最省内存」三视角榜；③ 引擎详情页（点行进入：档案+跨期成绩+许可证据+环境指纹）；④ 引擎勾选对比（2–3 列并排）；⑤ 跨期趋势小图（有跨期数据的引擎）。Pareto 图、提交流归二期/不做。</p>
+
+<h2>十一、待你批注的决策点</h2>
+<div class="decision"><b>D1 端口与命名</b>：8880 / 「ocr-realtest 本地测试平台」——是否可用？（或你指定名称，用于 README 与开源仓库名）</div>
+<div class="decision"><b>D2 MVP 范围</b>：四 Tab + 只读 API + 素材 API，<b>不含</b>流程管理（二期）——认可这个切法？</div>
+<div class="decision"><b>D3 素材 API 边界</b>：只出聚合与元数据，<b>不出样本图/GT 正本</b>——同意？</div>
+<div class="decision"><b>D4 执行授权</b>：本稿评审通过后，我按 §八验收标准一次性交付 MVP（含截图核验）——是否照此执行？</div>
+
+<div class="foot">本地 OCR 测试平台 · 设计方案 v1.1 · 现行基线见《现行基线声明》 · plans/README.md 索引</div>
+</div>
+</body>
+</html>

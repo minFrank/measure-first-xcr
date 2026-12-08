@@ -1,0 +1,526 @@
+{
+  "schema": "engine-catalog@1",
+  "note": "OCR 引擎库（国内外），带 origin/version/status",
+  "engines": {
+    "gotocr": {
+      "origin": "国内",
+      "version": "2.0",
+      "status": "tested",
+      "cer": 2.49,
+      "tested_eps": [
+        "ep11"
+      ]
+    },
+    "paddleocr": {
+      "origin": "国内",
+      "version": "2.x/3.x",
+      "status": "tested",
+      "cer": 1.37,
+      "tested_eps": [
+        "ep11",
+        "ep12"
+      ]
+    },
+    "rapidocr": {
+      "origin": "国内",
+      "version": "1.x/2.x",
+      "status": "tested",
+      "cer": 8.89,
+      "tested_eps": [
+        "ep11"
+      ]
+    },
+    "glmocr": {
+      "origin": "国内",
+      "version": "—",
+      "status": "tested",
+      "cer": 1.1,
+      "tested_eps": [
+        "ep12"
+      ]
+    },
+    "deepseek_ocr": {
+      "origin": "国内",
+      "version": "1.x",
+      "status": "tested",
+      "cer": 25.4,
+      "tested_eps": [
+        "ep15"
+      ]
+    },
+    "hunyuanocr": {
+      "origin": "国内",
+      "version": "1.x",
+      "status": "tested",
+      "cer": 16.7,
+      "tested_eps": [
+        "ep15"
+      ]
+    },
+    "paddleocr_vl": {
+      "origin": "国内",
+      "version": "1.3B",
+      "status": "tested",
+      "note": "百度轻量视觉",
+      "tested_eps": [
+        "ep13"
+      ]
+    },
+    "qwen_vl": {
+      "origin": "国内",
+      "version": "2.5",
+      "status": "untained",
+      "note": "阿里视觉"
+    },
+    "olmocr": {
+      "origin": "国际",
+      "version": "0.x/1.x",
+      "status": "tested",
+      "cer": 1.35
+    },
+    "tesseract": {
+      "origin": "国际",
+      "version": "5.3",
+      "status": "untained",
+      "note": "Google 开源鼻祖"
+    },
+    "easyocr": {
+      "origin": "国际",
+      "version": "1.7",
+      "status": "tested",
+      "note": "多语种 80+",
+      "tested_eps": [
+        "ep12"
+      ]
+    },
+    "surya": {
+      "origin": "国际",
+      "version": "0.14",
+      "status": "untained",
+      "note": "多语种 90+"
+    },
+    "marker": {
+      "origin": "国际",
+      "version": "1.7",
+      "status": "untained",
+      "note": "PDF→MD"
+    },
+    "nougat": {
+      "origin": "国际",
+      "version": "0.1",
+      "status": "untained",
+      "note": "Meta 学术"
+    },
+    "florence_2": {
+      "origin": "国际",
+      "version": "0.2",
+      "status": "untained",
+      "note": "Microsoft 视觉"
+    },
+    "doctr": {
+      "origin": "国际",
+      "version": "0.10",
+      "status": "untained",
+      "note": "Mindee 文档"
+    },
+    "mmocr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "OpenMMLab 检测/识别/KIE"
+    },
+    "keras_ocr": {
+      "origin": "国际",
+      "version": "0.9",
+      "status": "untained",
+      "note": "Keras 轻量端到端"
+    },
+    "craft": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "Clova AI 文字检测"
+    },
+    "trocr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "Microsoft Transformer OCR"
+    },
+    "textsnake": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "弯曲文字"
+    },
+    "dbnet": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "文字检测"
+    },
+    "crnn": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "经典识别"
+    },
+    "rapidtable": {
+      "origin": "国内",
+      "version": "1.0",
+      "status": "untained",
+      "note": "表格识别"
+    },
+    "tableformer": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "IBM 表格结构"
+    },
+    "structeqtable": {
+      "origin": "国内",
+      "version": "0.3",
+      "status": "untained",
+      "note": "表格→LaTeX"
+    },
+    "donut": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "Naver 文档理解"
+    },
+    "layoutlm": {
+      "origin": "国际",
+      "version": "3.0",
+      "status": "untained",
+      "note": "Microsoft 版面"
+    },
+    "doclayout_yolo": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "版面检测"
+    },
+    "pix2text": {
+      "origin": "国内",
+      "version": "1.8",
+      "status": "untained",
+      "note": "中文公式"
+    },
+    "umi_ocr": {
+      "origin": "国内",
+      "version": "2.1",
+      "status": "untained",
+      "note": "开箱即用"
+    },
+    "abinet": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "学术 ABINet 注意力"
+    },
+    "parseq": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "学术 PARSeq 场景文字"
+    },
+    "master": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "学术 MASTER 注意力"
+    },
+    "sar": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "学术 SAR 场景文字"
+    },
+    "stn_ocr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "学术 STN 空间变换"
+    },
+    "fots": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "学术 FOTS 端到端"
+    },
+    "mask_textspotter": {
+      "origin": "国际",
+      "version": "3.0",
+      "status": "untained",
+      "note": "学术 Mask TextSpotter"
+    },
+    "charnet": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "学术 CharNet 字符级"
+    },
+    "nrtr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "学术 NRTR Transformer"
+    },
+    "vitstr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "学术 ViTSTR ViT"
+    },
+    "matrn": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "学术 MATRN 多模态"
+    },
+    "testr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "学术 TESTR 场景文字"
+    },
+    "cnocr": {
+      "origin": "国内",
+      "version": "2.4",
+      "status": "untained",
+      "note": "Breezedeus 中文 OCR"
+    },
+    "ocrmypdf": {
+      "origin": "国际",
+      "version": "16.0",
+      "status": "untained",
+      "note": "PDF OCR 加文本层"
+    },
+    "tesserocr": {
+      "origin": "国际",
+      "version": "5.3",
+      "status": "untained",
+      "note": "Tesseract Python 封装"
+    },
+    "pytesseract": {
+      "origin": "国际",
+      "version": "3.1",
+      "status": "untained",
+      "note": "Tesseract 封装"
+    },
+    "ocropus": {
+      "origin": "国际",
+      "version": "0.7",
+      "status": "untained",
+      "note": "Tesseract 工具链"
+    },
+    "kraken": {
+      "origin": "国际",
+      "version": "5.0",
+      "status": "untained",
+      "note": "历史文献 OCR"
+    },
+    "calamari": {
+      "origin": "国际",
+      "version": "2.0",
+      "status": "untained",
+      "note": "历史文献 OCR"
+    },
+    "ocropy": {
+      "origin": "国际",
+      "version": "1.3",
+      "status": "untained",
+      "note": "历史文献 OCR"
+    },
+    "tesseract_js": {
+      "origin": "国际",
+      "version": "5.0",
+      "status": "untained",
+      "note": "JS 版 Tesseract"
+    },
+    "gimagereader": {
+      "origin": "国际",
+      "version": "0.45",
+      "status": "untained",
+      "note": "Tesseract GUI"
+    },
+    "monkey_rec": {
+      "origin": "?",
+      "version": "?",
+      "status": "tested",
+      "tested_eps": [
+        "ep13"
+      ],
+      "note": "ep11-15 实测"
+    },
+    "ovis_ocr2": {
+      "origin": "?",
+      "version": "?",
+      "status": "tested",
+      "tested_eps": [
+        "ep13"
+      ],
+      "note": "ep11-15 实测"
+    },
+    "oxr": {
+      "origin": "?",
+      "version": "?",
+      "status": "tested",
+      "tested_eps": [
+        "ep13"
+      ],
+      "note": "ep11-15 实测"
+    },
+    "surya_2_5": {
+      "origin": "?",
+      "version": "?",
+      "status": "tested",
+      "tested_eps": [
+        "ep13"
+      ],
+      "note": "ep11-15 实测"
+    },
+    "xiaomi_vl": {
+      "origin": "?",
+      "version": "?",
+      "status": "tested",
+      "tested_eps": [
+        "ep13"
+      ],
+      "note": "ep11-15 实测"
+    },
+    "rapidocrlite-medium": {
+      "origin": "?",
+      "version": "?",
+      "status": "tested",
+      "tested_eps": [
+        "ep12"
+      ],
+      "note": "ep11-15 实测"
+    },
+    "simdpaddleocr": {
+      "origin": "?",
+      "version": "?",
+      "status": "tested",
+      "tested_eps": [
+        "ep12"
+      ],
+      "note": "ep11-15 实测"
+    },
+    "vietocr": {
+      "origin": "国际",
+      "version": "0.3",
+      "status": "untained",
+      "note": "越南语专用"
+    },
+    "thai_ocr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "泰语专用"
+    },
+    "indicocr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "印度语系"
+    },
+    "arabic_ocr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "阿拉伯语"
+    },
+    "khmer_ocr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "柬埔寨语"
+    },
+    "lao_ocr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "老挝语"
+    },
+    "myanmar_ocr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "缅甸语"
+    },
+    "bengali_ocr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "孟加拉语"
+    },
+    "tamil_ocr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "泰米尔语"
+    },
+    "hindi_ocr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "印地语"
+    },
+    "urdu_ocr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "乌尔都语"
+    },
+    "persian_ocr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "波斯语"
+    },
+    "hebrew_ocr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "希伯来语"
+    },
+    "korean_ocr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "韩语"
+    },
+    "japanese_ocr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "日语"
+    },
+    "greek_ocr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "希腊语"
+    },
+    "cyrillic_ocr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "西里尔语系"
+    },
+    "wechat_ocr": {
+      "origin": "国内",
+      "version": "—",
+      "status": "untained",
+      "note": "微信自带 OCR（实用）"
+    },
+    "wechat_read_ocr": {
+      "origin": "国内",
+      "version": "—",
+      "status": "untained",
+      "note": "微信读书 OCR"
+    }
+  }
+}

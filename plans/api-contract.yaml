@@ -1,0 +1,175 @@
+# api-contract.yaml — 本地 OCR 测试平台 · API 唯一契约真源（machine-readable）
+# 纪律：两份设计文档只引用本文件、不复制字段表；破坏性变更 = 升 ?v=2 并同步 8879。
+# 版本：1.0.0（2026-11-28 · WorkBuddy 对齐修订 P0-7）
+openapi: 3.0.3
+info:
+  title: ocr-realtest 本地测试平台 API
+  version: 1.0.0
+  description: >
+    只读视图 API。事实源=文件（kb/ + ocr-bench/），本 API 每次现读现聚、不写事实源。
+    素材包供下游 8879 content-ops 写稿消费。
+servers:
+  - url: http://127.0.0.1:8880
+paths:
+  /api/summary:
+    get: {summary: 期数/引擎档案数/在盘格数/判据版本列表}
+  /api/leaderboard:
+    get: {summary: kb/leaderboard.json 原样（boards 按期分榜，无跨期总排名）}
+  /api/engines:
+    get: {summary: 引擎档案 frontmatter 列表（含 weights_ref/license_evidence，缺则 degraded=true）}
+  /api/episodes:
+    get: {summary: 期元数据 + 格摘要}
+  /api/episode/{dir}/cells:
+    get:
+      summary: 期格摘要（状态分布/失败清单）
+      parameters:
+        - {name: dir, in: path, required: true, pattern: '^[A-Za-z0-9_-]+$'}
+        - {name: engine, in: query, required: false, pattern: '^[A-Za-z0-9_.-]+$'}
+  /api/materials:
+    get:
+      summary: 素材包（给 8879 写稿）
+      parameters:
+        - {name: episode, in: query, required: false, description: 缺省=全部期}
+        - {name: v, in: query, required: false, description: 契约版本，默认 1}
+  /api/theme:
+    get: {summary: 主题清单（a/b/c + default）}
+  /api/health:
+    get: {summary: ok/root/kb/bench}
+  /api/candidates:
+  get:
+    summary: 候选池（kb/candidates.json 动向登记 · 非实测数据）
+    parameters: [{name: status, in: query, required: false, description: must/pick/watch/toolkit}]
+/api/engine-updates:
+    get: {summary: 引擎版本状态快照（kb/engine-updates.json · scripts/check_engine_updates.py 产出）}
+  /api/samples:
+    get:
+      summary: 全局样本库（v1.3）：卡片墙 + 过滤
+      parameters:
+      - {name: scene, in: query, required: false}
+      - {name: attr, in: query, required: false}
+      - {name: source, in: query, required: false, description: synthetic/external/upload}
+      - {name: episode, in: query, required: false}
+  /api/samples/{sample_id}/img:
+    get:
+      summary: 样本图预览（只读引用 · 不进 materials）
+      parameters: [{name: sample_id, in: path, required: true, pattern: '^[A-Za-z0-9_-]+$'}]
+  /api/samples/{sample_id}/gt:
+    get:
+      summary: 样本 GT 预览（只读引用 · 不进 materials）
+      parameters: [{name: sample_id, in: path, required: true, pattern: '^[A-Za-z0-9_-]+$'}]
+  /api/admin/samples/upload:
+    post:
+      summary: 手动上传入库（图+GT 成对 · v1.3 唯一写路径之一）
+      body: {img_b64: string(base64), gt_b64: string(base64), scene: string, attrs: array, license: string, license_evidence: string}
+      errors: {'400': 缺 GT / 无场景 / 无许可（含「待核」）拒收}
+  /api/admin/samples/import:
+    post:
+      summary: 三方抓取登记入库
+      body: {img_b64: string(base64), gt_b64: string(base64), source_url: string, license: string, license_evidence: string(required), scene: string}
+      errors: {'400': 无许可文本或无许可证据拒收}
+  /api/admin/samples/generate:
+    post:
+      summary: 按场景模板生成入库（PIL 排版模板 · LaTeX/HTML 列 S2 升级 · 参数全量入溯源 · attrs 并入渲染）
+      body: {scene: string, count: integer, params: object(seed, attrs), sample_id: string}
+      errors: {'400': 场景/属性不在字典、count 越界；错误响应带 batch_id 可回滚}
+  /api/admin/queue:
+    get: {summary: 入库批次队列（active/rolled_back · 复评 P1-03 定案二态）}
+  /api/admin/coverage:
+    get: {summary: 场景覆盖看板（各场景样本数/来源分布）}
+  /api/admin/batch/{batch_id}/rollback:
+    post:
+      summary: 整批撤销一次入库（连带 audit 记录）
+      parameters:
+      - {name: batch_id, in: path, required: true, pattern: '^[A-Za-z0-9_-]+$'}
+
+components:
+  envelope:
+    # 所有 200 响应的统一外壳（降级信息显式化，空态不是错误）
+    type: object
+    required: [items]
+    properties:
+      items: {type: array}
+      errors: {type: array, items: {type: string}, description: 降级明细（坏文件等），空=无}
+      degraded: {type: boolean}
+      source:
+        type: object
+        properties:
+          commit: {type: string, description: leaderboard.json 内 source_commit 字段（scripts 写入，非实时 git）}
+          generated_at: {type: string}
+  MaterialPack:
+    type: object
+    required: [source, boards, engines, episodes]
+    properties:
+      source: {type: string}
+      boards:
+        type: array
+        items:
+          type: object
+          required: [episode, rows]
+          properties:
+            episode: {type: string}
+            date: {type: string}
+            criteria_ref: {type: string}
+            ranked_by: {type: string}
+            rows:
+              type: array
+              items:
+                type: object
+                required: [engine, cer_median]
+                properties:
+                  engine: {type: string}
+                  weights_sha: {type: string, description: 四元组主键成员（P0-3）}
+                  criteria_version: {type: string}
+                  gt_version: {type: string}
+                  env_fingerprint: {type: string}
+                  cells: {type: integer}
+                  cells_ok: {type: integer}
+                  cer_median: {type: number}
+                  cer_p90: {type: number, description: P1-1，有则给}
+                  success_rate: {type: number, description: P1-1}
+                  wall_median_s: {type: number}
+                  peak_rss_mb_median: {type: number, description: kb 源字段名（peak rss median），原样透传}
+                  tie_group: {type: string, description: 并列组标注（P1-1）}
+      engines:
+        type: array
+        items:
+          type: object
+          properties:
+            name: {type: string}
+            owner: {type: string}
+            license: {type: string}
+            license_evidence: {type: string}
+            weights_ref: {type: string, description: P0-8 必填，缺=identity_verified:false}
+            identity_verified: {type: boolean}
+            degraded: {type: boolean, description: true=档案残缺，不入榜不进素材包}
+            star_at: {type: string}
+            first_tested: {type: string}
+            last_tested: {type: string}
+      episodes:
+        type: array
+        items:
+          type: object
+          properties:
+            episode: {type: string}
+            date: {type: string}
+            criteria_ref: {type: string}
+            cells: {type: object, properties: {total: {type: integer}, status: {type: object}, engines: {type: object}, fails: {type: array}, fails_total: {type: integer}}}
+            badcases:
+              type: array
+              description: P1-5 只读引用（路径指向期目录正本，不内联内容）
+              items: {type: object, properties: {cell: {type: string}, engine: {type: string}, image_path: {type: string}}}
+      notes: {type: array, items: {type: string}}
+      criteria_note: {type: string}
+  errors:
+    '400': {description: 参数非法（含路径白名单拒绝 ..）}
+    '404': {description: 期/目录不存在（detail 字符串）}
+    '500': {description: 主文件损坏（detail 含文件名与异常）}
+
+x-contract-rules:
+  - 字段名与 kb 源文件同名冻结；破坏性变更升 ?v=2 并同步 8879
+  - 样本图与 GT 正本不进契约（D3 已批）；badcase 只给路径引用（P1-5）
+  - degraded 对象不得被下游当作合格数据静默消费（P0-8）
+  - 出处 = leaderboard.json 的 source_commit 字段（scripts 生成时写入），不依赖实时 git（P0-7）
+  - v1.3：写方法只存在于 /api/admin/*（其余端点 GET-only 不变）；admin 组写操作必过入库四校验（图GT成对/sha256去重/许可必填且拒「待核」/场景必填）、必记 audit、返回 batch_id 可回滚（系统设计 8.1 W1-W5）
+  - v1.3 复评修订：envelope 例外=/api/leaderboard 与 /api/materials 返回派生/聚合裸对象（历史契约形态，显式声明）；其余 200 响应套 envelope
+  - v1.3 复评修订：许可口径=新入库硬拒「待核/unknown」、import 必附 license_evidence；历史迁移待核样本 publishable:false 不进公开清单

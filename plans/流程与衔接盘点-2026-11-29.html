@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>测评平台 · 流程与数据流盘点（含内容平台衔接）2026-11-29</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f9;font:14.5px/1.75 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;color:#1f2937}
+.wrap{max-width:1080px;margin:0 auto;padding:30px 18px 60px}
+h1{font-size:22px;margin:0 0 6px}
+h2{font-size:17px;margin:34px 0 10px;padding-bottom:6px;border-bottom:2px solid #1f2937}
+h3{font-size:15px;margin:20px 0 8px}
+.sub{color:#64748b;font-size:13px;margin-bottom:22px}
+.flow{display:flex;flex-direction:column;gap:0;margin:14px 0}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.box{flex:1;min-width:200px;background:#fff;border:1.5px solid #cbd5e1;border-radius:10px;padding:11px 14px;font-size:13.2px}
+.box b{display:block;font-size:13.8px;margin-bottom:3px}
+.box.hi{border-color:#0e7490;background:#ecfeff}
+.box.ro{border-style:dashed;background:#fafafa}
+.box.warn{border-color:#d97706;background:#fffbeb}
+.arrow{text-align:center;color:#64748b;font-size:12px;margin:5px 0}
+.arrow::before{content:"↓ "}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #e2e8f0;border-radius:10px;overflow:hidden;font-size:13.2px;margin:10px 0}
+th{background:#f1f5f9;text-align:left;padding:8px 12px;font-size:12.5px;color:#475569}
+td{padding:8px 12px;border-top:1px solid #f1f5f9;vertical-align:top}
+td.num{font-family:Consolas,monospace;font-size:12.5px}
+.tag{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-right:4px}
+.t-red{background:#fef2f2;color:#b91c1c;border:1px solid #fecaca}
+.t-amb{background:#fffbeb;color:#b45309;border:1px solid #fde68a}
+.t-grn{background:#f0fdf4;color:#15803d;border:1px solid #bbf7d0}
+.t-blu{background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe}
+.decision{background:#fffbeb;border:1.5px dashed #d97706;border-radius:10px;padding:12px 16px;margin:12px 0;font-size:13.5px}
+.decision b{color:#b45309}
+.note{background:#f8fafc;border-left:3px solid #94a3b8;padding:9px 14px;font-size:12.8px;color:#475569;margin:10px 0}
+code{background:#f1f5f9;padding:1px 5px;border-radius:4px;font-size:12.3px}
+@media(max-width:760px){
+  .wrap{padding:18px 12px 40px}
+  .row{flex-direction:column}
+  table{display:block;overflow-x:auto;white-space:nowrap}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>测评平台 · 流程与数据流盘点</h1>
+<div class="sub">ocr-realtest（8880）内部流程 + 与内容平台（8879 content-ops / 8878 content-admin）衔接 · 现状实测核对 · 2026-11-29 · <b>问题清单在第四节</b></div>
+
+<h2>一、全景流程图（现状实测核对版）</h2>
+<div class="flow">
+  <div class="row">
+    <div class="box"><b>数据三管线（写入口）</b>生成（PIL 场景模板）/ 抓取（5 源+专项）/ 上传（图+GT 成对）</div>
+    <div class="box"><b>跑测（脚本层）</b>scripts/ 手工驱动：引擎逐格跑 → cells/*/*.json（420 格）</div>
+    <div class="box"><b>聚合出榜</b>cells → kb/leaderboard.json、引擎档案、bad case</div>
+  </div>
+  <div class="arrow">唯一写入者：admin_io（四校验+审计+批次）；kb/ 只增不删；期正本零写</div>
+  <div class="row">
+    <div class="box ro"><b>文件事实源</b>kb/（榜单 3 板/档案 14/判据/候选池 32）+ ocr-bench/（samples 261 · cells 420 · 期 3）</div>
+    <div class="box ro"><b>SQLite（过程态）</b>ingest_batch/audit_log（在用）· run_task/gate_record 等 6 表<b>建了零写入</b></div>
+  </div>
+  <div class="arrow">每次请求现读（无缓存态）</div>
+  <div class="row">
+    <div class="box hi"><b>8880 测评平台（只读+写路径）</b>七 Tab · 只读 API 14 个 · 素材 API /api/materials（boards/engines/episodes+badcases✓）· admin 写路径（入库/生成/回滚）</div>
+  </div>
+  <div class="arrow">设计：素材 API → 8879 写稿消费 ← <b>现状：此段无自动衔接（见 P1）</b></div>
+  <div class="row">
+    <div class="box warn"><b>8879 content-ops（内容筹备）</b>作品库/实测/知识库 · OCR 稿件取材<b>现为手工</b>（仓库内无 ocr-realtest 引用，实测核对）</div>
+  </div>
+  <div class="arrow">稿件 → pre_push_check.py 硬闸门 → 推送</div>
+  <div class="row">
+    <div class="box"><b>8878 content-admin（公众号）</b>草稿箱推送 / 拉回改稿回环 · 号「AI 积木师」</div>
+    <div class="box"><b>读者反馈</b>阅读/留言/私信 —— <b>无回流到选题/测评（见 P3）</b></div>
+  </div>
+</div>
+
+<h2>二、测评平台内部数据流（核对结论：与设计一致）</h2>
+<table>
+<tr><th>段</th><th>流</th><th>防线</th><th>核对结果</th></tr>
+<tr><td><b>入库</b></td><td>三管线 → admin_io.ingest → ocr-bench/samples/（img+gt+meta 三件套）</td><td>四校验（图+GT 成对/许可/黑名单/场景）· SHA-256 去重 · 审计 · 批次回滚</td><td><span class="tag t-grn">✓</span>261 样本（公开 243/隔离 18），闸门 10/10</td></tr>
+<tr><td><b>跑测</b></td><td>引擎逐格 → cells/&lt;engine&gt;/*.json（ep11 98/ep12 156/ep13 166）</td><td>期正本 EPISODE.json 零写；cells=归档正本</td><td><span class="tag t-grn">✓</span>420 格全读出；失败格显式标注</td></tr>
+<tr><td><b>聚合</b></td><td>cells → kb/leaderboard.json（3 板）+ 档案 + bad case</td><td>跨期四元组可比规则（引擎+权重 sha+判据@GT+环境指纹）</td><td><span class="tag t-grn">✓</span>素材 API 实测返回 boards 3/engines 14/badcases 带图路径</td></tr>
+<tr><td><b>展示</b></td><td>14 只读 API → 七 Tab（概览/分榜/档案/期数据/样本/数据管理/设置）</td><td>Web 层永不写文件（admin 写路径除外，走 admin_io）</td><td><span class="tag t-grn">✓</span>契约 17/17</td></tr>
+<tr><td><b>版本管理</b></td><td>引擎版本基线 → check_engine_updates.py（HF/PyPI/GitHub）→ 周一 cron 飞书周报</td><td>版本事实源只认 manifest/config.json</td><td><span class="tag t-grn">✓</span>本周新上</td></tr>
+</table>
+
+<h2>三、与内容平台衔接现状（重点核对段）</h2>
+<h3>3.1 设计口径（总方案 v4 §二）</h3>
+<div class="note">设计：8880 素材 API → 8879 写稿消费。<b>「现状直读 kb/leaderboard.json，迁移到只调素材 API」</b>——设计稿自己就标注了这是待迁移项。二期设计还有：建期 → 任务入队 → worker 跑测 → 人签闸门（gate_record）→ 素材 API → 写稿。</div>
+
+<h3>3.2 实测现状（2026-11-29 现场核对）</h3>
+<table>
+<tr><th>衔接点</th><th>设计</th><th>现状</th><th>判定</th></tr>
+<tr><td>素材 API</td><td>/api/materials 供写稿取数</td><td><b>已实现且完备</b>：boards（判据/GT 版本/rows）、engines 14（含版本基线）、episodes（cells 汇总+<b>badcases 带 image_path</b>）</td><td><span class="tag t-grn">✓ 就绪</span></td></tr>
+<tr><td>8879 消费</td><td>调素材 API 取数写稿</td><td><b>零衔接</b>：content-ops 仓库内无任何 ocr-realtest 引用（实测搜索 0 命中）；写稿取材全靠手工（agent 人肉抄数）</td><td><span class="tag t-red">✗ P1</span></td></tr>
+<tr><td>跑测流程</td><td>二期：任务入队→worker→人签闸门</td><td><b>未建</b>：SQLite 6 表建好零写入；跑测=scripts 手工驱动</td><td><span class="tag t-amb">△ P2</span></td></tr>
+<tr><td>按期素材端点</td><td>（契约）/api/materials/{episode}</td><td>404 不存在（可用全量接口过滤替代）</td><td><span class="tag t-amb">△ P4</span></td></tr>
+<tr><td>数字一致性</td><td>稿内数字=平台实况</td><td>内容侧有 pre_push_check.py 硬闸门，但<b>不核对测评平台数字</b>；稿内数字靠人工抄写，存在过期风险（本周就发生过 PRD 数字 111→231 未同步）</td><td><span class="tag t-red">✗ P5</span></td></tr>
+<tr><td>反馈回流</td><td>（PRD 八 动向监控擦边）</td><td><b>无设计无实现</b>：公众号阅读/留言 → 选题/测评方向没有回流通道</td><td><span class="tag t-red">✗ P3</span></td></tr>
+</table>
+
+<h2>四、问题清单（按影响排序）+ 决策点</h2>
+
+<h3><span class="tag t-red">P1</span>衔接断层：素材 API 就绪但无人消费</h3>
+<p>素材 API 质量不错（badcase 都带图路径），但 8879 侧零接入，写稿取材全靠手工抄——手工就有抄错/过期风险，且「可验证的测量」链条在最后一公里断了：读者拿到的数字不是从平台 API 流过去的，是人肉搬的。</p>
+<div class="decision"><b>决策点 A：</b>① 轻接——写稿流程定死「数字只从 /api/materials 取」并写进 content-ops 的写作 skill（零开发，纪律约束）；② 硬接——8879 做素材 API 消费模块（取数/引用/落稿自动带出处）；③ 保持现状但加核对闸门（见 P5）。<b>推荐 ①+③ 组合</b>（成本低、直接消掉数字错险）。</div>
+
+<h3><span class="tag t-red">P5</span>稿内数字与平台实况无自动核对</h3>
+<p>本周实例：PRD 里 111/103 的旧数字直到 doc_audit 抓到才更新为 231/223。公众号稿子的数字同样靠人工核——pre_push_check 只查内容规范不查数字实况。</p>
+<div class="decision"><b>决策点 B：</b>给 pre_push_check.py 加「数字实况核对」步骤（稿内 N 个样本/引擎/成绩数字 vs /api/summary 与 /api/leaderboard 实况自动比对，不一致挡推送）。这是把「数字现算」红线从纪律变成闸门。</div>
+
+<h3><span class="tag t-amb">P2</span>跑测流程未自动化（二期欠账）</h3>
+<p>现在每期跑测是 scripts 手工驱动，出错/漏跑靠人盯。二期设计的任务队列+worker+人签闸门表都建了但零写入。影响：每期成本高、难规模化（候选池 32 条要测就更明显）。</p>
+<div class="decision"><b>决策点 C：</b>候选池排期跑测前，是否先补最小队列（run_task 入队+worker 跑+gate_record 签收）？纯手工跑 2-3 期没问题，超过就是重复劳动。<b>建议：ep14 先手工跑（验证候选池流程），ep15 起上最小队列。</b></div>
+
+<h3><span class="tag t-red">P3</span>反馈回流缺失（选题与测评无数据驱动）</h3>
+<p>公众号端的阅读/留言/私信数据现在没有通道流回测评平台和选题决策——「动向监控」只盯了引擎上游，没盯读者。选题目前靠调研稀缺性判断（今天这轮就是），没有读者侧数据校准。</p>
+<div class="decision"><b>决策点 D：</b>① 每期发后人工复盘一条（阅读/在看/留言要点）记入 content-ops 知识库，选题会引用；② 轻量自动化（content-admin 拉数据 → 周报对比）。<b>建议 ① 先跑通习惯，量大再自动化。</b></div>
+
+<h3><span class="tag t-amb">P4</span>按期素材端点缺失（小）</h3>
+<p>/api/materials/ep13 是 404（设计稿提过 per-episode 素材）。现在全量接口 boards 里已按期分组，可替代。写稿消费侧接入时再补即可。</p>
+
+<h2>五、结论一句话</h2>
+<div class="decision"><b>数据链是干净的（入库→跑测→出榜全有防线），断的是「出榜→写稿」最后一公里和「读者→选题」反向回流。</b>P1/P5 一组（取数纪律+数字闸门）成本最低收益最大，建议先做；P2 看排期节奏；P3 是内容线长期资产。</div>
+
+<div class="note">核对方法说明：本报告结论均来自 2026-11-29 现场实测（API 实调 /api/materials、/api/leaderboard、/api/summary，content-ops 仓库全文搜索，SQLite 表状态，闸门实跑 10/10），非设计稿推断。设计稿口径引自 plans/archive/OCR总方案-v4.html §二。</div>
+
+</div>
+</body>
+</html>

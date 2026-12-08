@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OCR 实测专题 · 产品方案 v1</title>
+<style>
+  :root{
+    --ink:#1a1d21; --mut:#5b6470; --line:#e6e9ef; --bg:#fff;
+    --blue:#2f6feb; --blue-bg:#f2f6ff; --amber:#8a6100; --amber-bg:#fff8e6;
+    --green:#0f7b46; --green-bg:#effaf3;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#f7f8fa;color:var(--ink);
+       font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+       line-height:1.75;font-size:16px}
+  .wrap{max-width:920px;margin:0 auto;padding:40px 20px 80px}
+  header.doc{border-bottom:2px solid var(--ink);padding-bottom:18px;margin-bottom:8px}
+  .kicker{font-size:13px;letter-spacing:.18em;color:var(--mut);text-transform:uppercase}
+  h1{font-size:30px;margin:6px 0 4px;letter-spacing:-.01em}
+  .meta{font-size:13px;color:var(--mut)}
+  h2{font-size:21px;margin:44px 0 12px;padding-left:12px;border-left:4px solid var(--blue)}
+  h3{font-size:17px;margin:26px 0 8px;color:#22262b}
+  p{margin:9px 0}
+  ul,ol{margin:8px 0;padding-left:22px}
+  li{margin:5px 0}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px;background:#fff}
+  th{background:#f2f4f7;text-align:left;font-weight:600}
+  th,td{border:1px solid var(--line);padding:9px 11px;vertical-align:top}
+  tr:nth-child(even) td{background:#fbfcfd}
+  code{background:#f2f4f7;padding:1px 6px;border-radius:4px;font-size:13.5px;
+       font-family:Consolas,"SF Mono",monospace}
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:16px 0}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:680px){.grid2{grid-template-columns:1fr}}
+  .pill{display:inline-block;font-size:12px;padding:1px 9px;border-radius:99px;
+        background:var(--blue-bg);color:var(--blue);border:1px solid #c9d9ff;margin-right:6px}
+  .pill.g{background:var(--green-bg);color:var(--green);border-color:#bfe8d0}
+  .pill.a{background:var(--amber-bg);color:var(--amber);border-color:#f0dca8}
+  .decide{background:var(--amber-bg);border:1px solid #f0dca8;border-left:4px solid #d9a441;
+          border-radius:8px;padding:14px 16px;margin:16px 0}
+  .decide .tag{font-size:12px;font-weight:700;color:var(--amber);letter-spacing:.08em}
+  .decide h4{margin:4px 0 6px;font-size:15.5px}
+  .decide .opts{font-size:14px;color:#4a4f55;margin-top:6px}
+  .num{font-variant-numeric:tabular-nums}
+  .big{font-size:34px;font-weight:700;letter-spacing:-.02em}
+  .statrow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}
+  @media(max-width:680px){.statrow{grid-template-columns:repeat(2,1fr)}}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+  .stat .n{font-size:26px;font-weight:700}
+  .stat .l{font-size:12.5px;color:var(--mut)}
+  .arch{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:16px 0}
+  @media(max-width:760px){.arch{grid-template-columns:1fr 1fr}}
+  .arch .b{background:#fff;border:1px solid var(--line);border-top:3px solid var(--blue);
+           border-radius:8px;padding:12px 12px 14px}
+  .arch .b b{display:block;font-size:14.5px;margin-bottom:6px}
+  .arch .b span{font-size:12.8px;color:var(--mut);line-height:1.6;display:block}
+  .timeline{border-left:2px solid var(--line);margin:14px 0 14px 8px;padding-left:18px}
+  .timeline .t{position:relative;margin-bottom:14px}
+  .timeline .t::before{content:"";position:absolute;left:-25px;top:7px;width:9px;height:9px;
+                       border-radius:50%;background:var(--blue)}
+  .timeline .t b{font-size:15px}
+  .timeline .t span{display:block;font-size:13.5px;color:var(--mut)}
+  footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);
+         font-size:13px;color:var(--mut)}
+  .muted{color:var(--mut)}
+  .hi{background:#fff3cd;padding:0 3px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="doc">
+  <div class="kicker">产品方案 · Product Proposal</div>
+  <h1>OCR 实测专题：从系列栏目到垂直品牌</h1>
+  <div class="meta">版本 v1 ｜ 2026-11-15 ｜ 核心理念：<b>紧跟开源库动向 · 做专 · 做精 · 做深</b> ｜ 决策点 7 处（见文末批注）</div>
+</header>
+
+<h2>一、为什么现在做</h2>
+<div class="statrow">
+  <div class="stat"><div class="n num">3 期</div><div class="l">已产出 OCR 实测（ep11 / ep12 / ep13）</div></div>
+  <div class="stat"><div class="n num">13</div><div class="l">已测引擎变体</div></div>
+  <div class="stat"><div class="n num">79</div><div class="l">已建样本（26+26+27 张，全带 GT）</div></div>
+  <div class="stat"><div class="n num">156 格</div><div class="l">ep13 单期最大实测规模（已发布）</div></div>
+</div>
+<p>三期读者反响与涨粉显著好于系列平均——说明 <b>OCR 是被验证过的选题</b>。但它目前只是 <code>local-ai</code> 系列里的三篇，没有累积效应：读者记不住、引擎数据散落在各期、动向无人盯。</p>
+<p><b>专题要解决的正是这三件事</b>：把散点变资产（统一判据的引擎库与样本库）、把一次性变持续（动向监控 + 榜单更新）、把栏目变品牌（独立心智）。</p>
+
+<h2>二、定位</h2>
+<div class="card">
+  <p><b>一句话</b>：给要落地 OCR 的人，做「<b>同机一手实测 + 可复现样本 + 持续动向</b>」的垂直参考。</p>
+  <ul>
+    <li><b>用户</b>：选型中的开发者 / 企业技术负责人；以及跟着看实测的存量粉丝</li>
+    <li><b>价值差异</b>：市面 OCR 内容多为转述与功能罗列；我们给的是<b>同一台机器、同一套 GT、同一把尺子</b>量出来的数字，且样本开源可复跑</li>
+    <li><b>边界</b>：不做教程搬运、不做厂商软文；每期必须有一手实测数据</li>
+  </ul>
+</div>
+
+<h2>三、内容架构：五大板块</h2>
+<div class="arch">
+  <div class="b"><b>① 理论地基</b><span>发展脉络（模板→CNN→CTC/Attention→端到端 VLM）、检测与识别之别、CER 口径、版面分析。1–2 篇长文 + 术语表，后续各期引用</span></div>
+  <div class="b"><b>② 技术派系</b><span>传统 CV 派 / 大模型端到端派 / 分段流水线派 / 轻量专用派。派系全景图（可持续更新的「一张图」）</span></div>
+  <div class="b"><b>③ 开源引擎</b><span>引擎登记库：名称·出品·许可·权重·星数·版本。每期实测入册，<b>跨期同口径可比</b>，沉淀总榜</span></div>
+  <div class="b"><b>④ 实测场景</b><span>通用文档 → 公式 → 表格 → 手写 → 多语种 → 票据证件 → 端侧加速。<b>每场景一期</b>，判据固定 + 场景专有指标</span></div>
+  <div class="b"><b>⑤ 开源库动向</b><span>监控 GitHub topics / releases / arXiv / 社区，新引擎与大版本触发评估入测。双周简报，素材可回流周报</span></div>
+</div>
+<p class="muted">依赖关系：①② 是引用底座（只写一次，持续修订）；③ 是数据资产（只增不改）；④ 是更新主力（期更）；⑤ 是选题雷达（双周）。</p>
+
+<h2>四、实测体系（做精的保障）</h2>
+<h3>4.1 判据：三期已验证，直接沿用不另造</h3>
+<table>
+  <tr><th style="width:120px">层</th><th>指标</th><th>口径与依据</th></tr>
+  <tr><td>速度</td><td>冷启动 / 热态中位耗时</td><td>ep11 已定义：冷启动=独立进程 3 次；热态=同进程预热后连跑 3 次取中位</td></tr>
+  <tr><td>资源</td><td>峰值 RSS</td><td>单进程峰值，含解释器与模型、不含父进程（ep11 口径）</td></tr>
+  <tr><td>准确</td><td><b>CER</b>（NFKC 归一化、编辑距离 ÷ GT 长）</td><td>ep11/12/13 同口径 → <b>跨期可比</b></td></tr>
+  <tr><td>场景专有</td><td>按场景追加（如公式的 LaTeX 编辑距离、CDM 渲染相似）</td><td>新增判据必须给业界出处，<b>先定后跑</b>，交你拍板</td></tr>
+</table>
+<h3>4.2 样本纪律</h3>
+<ul>
+  <li><b>GT 先行</b>：没有 GT 的样本不进准确率榜（ep12 的 † 标注就是这条纪律的执行结果）</li>
+  <li><b>自产优先</b>：LaTeX 编译、HTML 渲染产图 → GT 天然精确、零版权风险</li>
+  <li><b>样本开源</b>：样本 + GT + 逐格数据随仓库发布，读者可复跑（ep13 的 <code>gt_audit.json</code> 模式推广）</li>
+</ul>
+<h3>4.3 质量闸门</h3>
+<p>复用现有流水线：机械六组 → pre_push 10 项 → LLM 独立审查 2 轮 → 真人闸门 → 回读。<b>数字现算、引擎身份只认 MANIFEST、许可必读 LICENSE 正文</b>——三条红线不变。</p>
+
+<h2>五、动向监控（做深的雷达）</h2>
+<div class="card">
+  <p><b>机制</b>：扩展现有 <code>trend_collect</code> 采集（W46 已跑通 507 条、健康分 100），加入 OCR 垂直关键词组：</p>
+  <ul>
+    <li>GitHub topics：<code>ocr</code> <code>document-ai</code> <code>text-recognition</code> <code>document-understanding</code> + 头部仓库 releases</li>
+    <li>arXiv：<code>cs.CV</code> 文档理解 / 公式识别</li>
+    <li>社区：Hacker News、Reddit <code>r/LocalLLaMA</code>、少数派技术位</li>
+  </ul>
+  <p><b>触发规则</b>：新引擎 / 大版本 / 许可变更 → 24h 内出评估卡（能不能跑、许可、与在册引擎差异）→ 进候选池分级：<span class="pill">必测</span><span class="pill a">选测</span><span class="pill g">观察</span></p>
+  <p><b>输出</b>：双周「OCR 动向」简报（可并入周报栏目，也可独立成条）——这是「紧跟开源库动向」的可执行形态。</p>
+</div>
+
+<h2>六、首季规划（6 期，双周更）</h2>
+<table>
+  <tr><th>期</th><th>主题</th><th>稀缺性</th><th>说明</th></tr>
+  <tr><td>S1</td><td>派系全景 + 理论地基</td><td><span class="pill">奠基</span></td><td>开篇立框架：一张派系图 + 术语表，后续各期引用</td></tr>
+  <tr><td>S2</td><td><b>数学公式 OCR</b></td><td><span class="pill">★★★★★</span></td><td>79 张样本 <b>0 公式</b>；GT 最硬（LaTeX 源码）；候选 GOT-OCR2.0 专项复测 / pix2tex / Nougat / Marker / MinerU / olmOCR</td></tr>
+  <tr><td>S3</td><td>复杂表格专项</td><td><span class="pill">★★★★</span></td><td>仅 1 张沾边；高频刚需；结构还原判据</td></tr>
+  <tr><td>S4</td><td>手写体识别</td><td><span class="pill">★★★★</span></td><td>0 手写样本；GT 成本高（需公开集 + 抽录）</td></tr>
+  <tr><td>S5</td><td>多语种与竖排</td><td><span class="pill">★★★</span></td><td>日韩阿 + 竖排繁体，本土化差异点</td></tr>
+  <tr><td>S6</td><td>票据 / 证件 / 印章（垂直场景）</td><td><span class="pill">★★★</span></td><td>企业选型最关心的落地场景</td></tr>
+</table>
+<p class="muted">S2 的完整判据（CER + LaTeX 编辑距离 + CDM/ExpRate + 耗时内存）已在上一轮方案给出，<b>待你确认后才开跑</b>。S7 端侧加速、S8 年度总榜视首季数据追加。</p>
+
+<h2>七、与现有内容线的关系</h2>
+<table>
+  <tr><th>线</th><th>关系</th></tr>
+  <tr><td><code>local-ai</code> 系列</td><td>ep11/ep12（draft）<b>迁入专题</b>作为 S0 存量；已发布不动。local-ai 回归「引擎泛测」（声音/文生图/ASR 等）</td></tr>
+  <tr><td>周报</td><td>OCR 动向简报作为素材源回流；周报不重复专题深度</td></tr>
+  <tr><td>开源仓库</td><td>专题的样本库 / 逐格数据 / 榜单 JSON 独立目录发布（<code>ocr-bench/</code>），与各期代码同仓</td></tr>
+</table>
+
+<h2>八、差异化：为什么是我们</h2>
+<div class="grid2">
+  <div class="card"><b>① 一手实测</b><p class="muted">同机 156 格体系、GT 纪律、bad case 配图——转述型内容无法复制</p></div>
+  <div class="card"><b>② 跨期可比</b><p class="muted">同一把尺子量 13+ 引擎，累计总榜是时间资产，越晚做越追不上</p></div>
+  <div class="card"><b>③ 可复现</b><p class="muted">样本 + GT + 逐格数据开源，读者能自己跑——信任来自可验证</p></div>
+  <div class="card"><b>④ 持续雷达</b><p class="muted">监控机制让专题「活」着：新引擎 24h 评估，而非一次性合集</p></div>
+</div>
+
+<h2>九、里程碑</h2>
+<div class="timeline">
+  <div class="t"><b>M1 · 本周（拍板后）</b><span>品牌名定稿 ｜ ep11/12 迁移与去重 ｜ 监控关键词组接入 trend_collect ｜ S1 选题确认</span></div>
+  <div class="t"><b>M2 · 两周内</b><span>S1 派系全景产出（含派系图）｜ S2 公式判据定稿 + 样本自产 + 冒烟跑测</span></div>
+  <div class="t"><b>M3 · 首季末（约 3 个月）</b><span>6 期完成 ｜ 引擎库达 25+ 引擎 ｜ 首份跨期总榜 ｜ 复盘涨粉与选题命中</span></div>
+</div>
+
+<h2>十、风险与对策</h2>
+<table>
+  <tr><th style="width:180px">风险</th><th>对策</th></tr>
+  <tr><td>引擎爆炸，选型成本高</td><td>候选池三级分诊（必测/选测/观察），不追全集，追「读者真会用的」</td></tr>
+  <tr><td>GT 成本（手写等场景）</td><td>优先自产 GT 场景（公式/表格先行），手写放 S4 并用公开集 + 抽录结合</td></tr>
+  <tr><td>与前三期同质化</td><td>场景差异化 + 判据升级（结构层指标），S1 先立框架再进场景</td></tr>
+  <tr><td>专题分流 local-ai 粉丝</td><td>local-ai 保留泛测定位，专题承接深度读者——是扩盘不是搬家</td></tr>
+</table>
+
+<h2>决策点（请批注）</h2>
+
+<div class="decide">
+  <div class="tag">决策 1 ｜ 品牌名</div>
+  <h4>专题叫什么</h4>
+  <div class="opts">候选：<b>A「OCR 实测」</b>（直白，搜索友好）｜ <b>B「字检所」</b>（有记忆点，突出「检」= 实测）｜ <b>C「解字」</b>（短、雅，但辨识度靠内容撑）｜ 你另起</div>
+</div>
+
+<div class="decide">
+  <div class="tag">决策 2 ｜ 与 local-ai 的关系</div>
+  <h4>ep11 / ep12（draft）迁入专题，还是留在 local-ai？</h4>
+  <div class="opts">推荐 <b>迁入</b>（两期都是 draft 未发，改挂专题零成本）；ep13 已发布不动，文内标注归属即可</div>
+</div>
+
+<div class="decide">
+  <div class="tag">决策 3 ｜ 首季顺序</div>
+  <h4>按 S1 派系 → S2 公式 走，还是公式先行？</h4>
+  <div class="opts">推荐 <b>S1 先行</b>（框架先行，公式期可引用派系图与术语表，且 S1 是低风险快产出）；若你要最快见差异化，可 <b>公式先行</b>、派系图后补</div>
+</div>
+
+<div class="decide">
+  <div class="tag">决策 4 ｜ 样本库开源发布</div>
+  <h4>样本 + GT + 逐格数据随仓库开源？</h4>
+  <div class="opts">推荐 <b>开源</b>（可复现是核心差异化；样本自产零版权问题）。涉及 GitHub 公开发布，<b>需你点头才推</b></div>
+</div>
+
+<div class="decide">
+  <div class="tag">决策 5 ｜ 动向简报频率</div>
+  <h4>双周独立简报，还是并入周报？</h4>
+  <div class="opts">推荐 <b>并入周报</b>（降成本、避免栏目过碎），专题页只留「动向」归档区；若 OCR 动向量大再独立</div>
+</div>
+
+<div class="decide">
+  <div class="tag">决策 6 ｜ 更新节奏</div>
+  <h4>实测期更频率：双周 / 月更？</h4>
+  <div class="opts">推荐 <b>双周</b>（首季 6 期 ≈ 3 个月，与里程碑匹配）；月更会把首季拖到 6 个月，动向积累变慢</div>
+</div>
+
+<div class="decide">
+  <div class="tag">决策 7 ｜ S2 公式判据</div>
+  <h4>上一轮给的四层判据（CER / LaTeX 编辑距离 / CDM·ExpRate / 耗时内存）是否照用？</h4>
+  <div class="opts">推荐 <b>照用</b>（前三层有出处、第四层沿用 ep11 口径）；改判据我不会自己动，等你增删</div>
+</div>
+
+<footer>
+  OCR 实测专题 · 产品方案 v1 ｜ 数据盘点截至 2026-11-15（ep11/12/13 实测记录）｜
+  批注方式：直接回复「决策 N + 选项」，例如「决策 1 B、决策 4 开源」
+</footer>
+
+</div>
+</body>
+</html>

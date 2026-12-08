@@ -1,0 +1,426 @@
+{
+  "schema": "asr-engine-catalog@1",
+  "note": "ASR 语音转文本引擎/模型库（国内外），带 origin/version/status；版本更新走 ocr-engine-version-sync 同款 cronjob",
+  "engines": {
+    "paddlespeech": {
+      "origin": "国内",
+      "version": "1.4",
+      "status": "untained",
+      "note": "百度语音套件（ASR/TTS/VAD 全家桶）"
+    },
+    "wenet": {
+      "origin": "国内",
+      "version": "2.0",
+      "status": "untained",
+      "note": "西工大/出门问问 Conformer"
+    },
+    "telespeech": {
+      "origin": "国内",
+      "version": "1.0",
+      "status": "untained",
+      "note": "中国电信·中文方言 30 种"
+    },
+    "funasr_paraformer": {
+      "origin": "国内",
+      "version": "1.0",
+      "status": "untained",
+      "note": "阿里 Paraformer 非自回归"
+    },
+    "sense_voice": {
+      "origin": "国内",
+      "version": "1.0",
+      "status": "untained",
+      "note": "阿里 SenseVoice 多语种情感"
+    },
+    "paraformer_zh": {
+      "origin": "国内",
+      "version": "1.0",
+      "status": "untained",
+      "note": "阿里中文大模型"
+    },
+    "glm4_voice": {
+      "origin": "国内",
+      "version": "4.0",
+      "status": "untained",
+      "note": "智谱端到端语音"
+    },
+    "kimi_audio": {
+      "origin": "国内",
+      "version": "1.0",
+      "status": "untained",
+      "note": "月之暗面音频 LLM"
+    },
+    "qwen2_audio": {
+      "origin": "国内",
+      "version": "2.0",
+      "status": "untained",
+      "note": "阿里音频 LLM"
+    },
+    "qwen_audio": {
+      "origin": "国内",
+      "version": "1.0",
+      "status": "untained",
+      "note": "阿里音频 LLM 初版"
+    },
+    "salmonn": {
+      "origin": "国内",
+      "version": "1.0",
+      "status": "untained",
+      "note": "字节/清华语音 LLM"
+    },
+    "whisper_tiny": {
+      "origin": "国际",
+      "version": "tiny",
+      "status": "untained",
+      "note": "OpenAI Whisper 轻量"
+    },
+    "whisper_base": {
+      "origin": "国际",
+      "version": "base",
+      "status": "untained",
+      "note": "Whisper 基础"
+    },
+    "whisper_medium": {
+      "origin": "国际",
+      "version": "medium",
+      "status": "untained",
+      "note": "Whisper 中量"
+    },
+    "whisper_large_v2": {
+      "origin": "国际",
+      "version": "large-v2",
+      "status": "untained",
+      "note": "Whisper 大 v2"
+    },
+    "whisper_large_v3": {
+      "origin": "国际",
+      "version": "large-v3",
+      "status": "untained",
+      "note": "Whisper 大 v3（最新）"
+    },
+    "whisper_large_v3_turbo": {
+      "origin": "国际",
+      "version": "large-v3-turbo",
+      "status": "untained",
+      "note": "Whisper 加速版"
+    },
+    "faster_whisper": {
+      "origin": "国际",
+      "version": "1.1",
+      "status": "untained",
+      "note": "CTranslate2 加速 Whisper"
+    },
+    "whisperx": {
+      "origin": "国际",
+      "version": "3.0",
+      "status": "untained",
+      "note": "说话人分离+时间戳"
+    },
+    "distil_whisper": {
+      "origin": "国际",
+      "version": "large-v3",
+      "status": "untained",
+      "note": "蒸馏 Whisper（快 6 倍）"
+    },
+    "whisper_cpp": {
+      "origin": "国际",
+      "version": "1.7",
+      "status": "untained",
+      "note": "C++ 推理（CPU/边缘）"
+    },
+    "moonshine": {
+      "origin": "国际",
+      "version": "0.3",
+      "status": "untained",
+      "note": "Useful Sensors 超轻量"
+    },
+    "vosk": {
+      "origin": "国际",
+      "version": "0.3",
+      "status": "untained",
+      "note": "Alpha Cephei 离线小模型"
+    },
+    "mms": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "Meta 1000+ 语种（多语种神器）"
+    },
+    "xlsr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "Meta 多语种自监督"
+    },
+    "wav2vec2": {
+      "origin": "国际",
+      "version": "2.0",
+      "status": "untained",
+      "note": "Meta 自监督"
+    },
+    "wavlm": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "微软自监督"
+    },
+    "hubert": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "Meta 自监督"
+    },
+    "nemo_canary": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "NVIDIA Canary 多语种翻译"
+    },
+    "nemo_parakeet": {
+      "origin": "国际",
+      "version": "2.0",
+      "status": "untained",
+      "note": "NVIDIA Parakeet"
+    },
+    "kaldi": {
+      "origin": "国际",
+      "version": "5.5",
+      "status": "untained",
+      "note": "工具链鼻祖"
+    },
+    "espnet": {
+      "origin": "国际",
+      "version": "2024",
+      "status": "untained",
+      "note": "学术工具包"
+    },
+    "speechbrain": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "学术工具包"
+    },
+    "k2_icefall": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "新一代训练框架"
+    },
+    "zipformer": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "最新 SOTA 架构（icefall）"
+    },
+    "deepspeech": {
+      "origin": "国际",
+      "version": "0.9",
+      "status": "untained",
+      "note": "Mozilla（已停更）"
+    },
+    "google_usm": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "Google 通用语音模型"
+    },
+    "voxtral": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "Mistral 音频 LLM"
+    },
+    "indic_whisper": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "印度语系 Whisper"
+    },
+    "sherpa_onnx": {
+      "origin": "国际",
+      "version": "1.10",
+      "status": "untained",
+      "note": "部署侧（端侧）"
+    },
+    "whisper_js": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "浏览器端 Whisper"
+    },
+    "mimo_audio": {
+      "origin": "国内",
+      "version": "1.0",
+      "status": "untained",
+      "note": "小米音频模型"
+    },
+    "qwen3_omni": {
+      "origin": "国内",
+      "version": "3.0",
+      "status": "untained",
+      "note": "阿里全模态（音频）"
+    },
+    "pocketsphinx": {
+      "origin": "国际",
+      "version": "5.0",
+      "status": "untained",
+      "note": "CMU 传统轻量"
+    },
+    "julius": {
+      "origin": "国际",
+      "version": "4.6",
+      "status": "untained",
+      "note": "日语传统"
+    },
+    "coqui_stt": {
+      "origin": "国际",
+      "version": "1.4",
+      "status": "untained",
+      "note": "DeepSpeech 后继"
+    },
+    "pyannote": {
+      "origin": "国际",
+      "version": "3.3",
+      "status": "untained",
+      "note": "说话人分离（会议配套）"
+    },
+    "audio_flamingo": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "NVIDIA 音频 LLM"
+    },
+    "seamless_m4t": {
+      "origin": "国际",
+      "version": "2.0",
+      "status": "untained",
+      "note": "Meta 语音翻译+ASR 100 语种（大缺口）"
+    },
+    "seed_asr": {
+      "origin": "国内",
+      "version": "1.0",
+      "status": "untained",
+      "note": "字节 Seed-ASR 中文强"
+    },
+    "kyutai_stt": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "法国 Kyutai 开源流式"
+    },
+    "gemma3n_audio": {
+      "origin": "国际",
+      "version": "3n",
+      "status": "untained",
+      "note": "Google 开源音频理解"
+    },
+    "nemo_fastconformer": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "NVIDIA 流式 SOTA"
+    },
+    "insanely_fast_whisper": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "Whisper 极速推理"
+    },
+    "whisper_at": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "Whisper 音频事件标记"
+    },
+    "hunyuan_audio": {
+      "origin": "国内",
+      "version": "1.0",
+      "status": "untained",
+      "note": "腾讯混元音频"
+    },
+    "picovoice_cheetah": {
+      "origin": "国际",
+      "version": "2.0",
+      "status": "untained",
+      "note": "Picovoice 免费层流式"
+    },
+    "koasr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "韩语 ASR"
+    },
+    "vietasr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "越南语 ASR"
+    },
+    "thaiasr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "泰语 ASR"
+    },
+    "omnilingual_asr": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "Meta Omnilingual ASR（新开源）"
+    },
+    "granite_speech": {
+      "origin": "国际",
+      "version": "5.0",
+      "status": "untained",
+      "note": "IBM Granite 5.0 语音"
+    },
+    "qwen3_asr": {
+      "origin": "国内",
+      "version": "3.0-1.7B",
+      "status": "untained",
+      "note": "Qwen3-ASR 独立版"
+    },
+    "nemotron_transcribe": {
+      "origin": "国际",
+      "version": "3.5",
+      "status": "untained",
+      "note": "NVIDIA Nemotron 3.5 Transcribe"
+    },
+    "rumble_2_flash": {
+      "origin": "国际",
+      "version": "2.0",
+      "status": "untained",
+      "note": "0.5B 40+ 语种（轻量多语种）"
+    },
+    "whisperlive": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "Collabora 流式 Whisper"
+    },
+    "realtimestt": {
+      "origin": "国际",
+      "version": "1.0",
+      "status": "untained",
+      "note": "低延迟 VAD+唤醒词"
+    },
+    "aeneas": {
+      "origin": "国际",
+      "version": "1.8",
+      "status": "untained",
+      "note": "强制对齐（字幕/后处理，AGPL）"
+    },
+    "parakeet_tdt_v3": {
+      "origin": "国际",
+      "version": "0.6B-v3",
+      "status": "untained",
+      "note": "NVIDIA Parakeet TDT 0.6B v3（英文最强开源）"
+    },
+    "distil_whisper_v35": {
+      "origin": "国际",
+      "version": "large-v3.5",
+      "status": "untained",
+      "note": "Distil-Whisper v3.5（短音频改进）"
+    }
+  }
+}

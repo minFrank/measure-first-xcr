@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>本地 OCR 测试平台 · 页面设计三套（高保真评审稿）</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eceef1;font:14.5px/1.7 -apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;color:#1f2937}
+.pagehead{max-width:1180px;margin:0 auto;padding:34px 22px 6px}
+.pagehead h1{font:700 24px/1.4 Georgia,"Songti SC",serif;margin:6px 0 4px}
+.pagehead .sub{color:#64748b;font-size:13.5px}
+.legend{max-width:1180px;margin:14px auto 0;padding:0 22px;display:flex;gap:10px;flex-wrap:wrap}
+.legend span{font-size:12.5px;background:#fff;border:1px solid #e5e7eb;border-radius:999px;padding:4px 12px;color:#475569}
+.screen{max-width:1180px;margin:26px auto 0;padding:0 22px}
+.screen .tag{display:flex;align-items:baseline;gap:12px;margin-bottom:10px}
+.screen .tag b{font:700 17px/1.3 Georgia,"Songti SC",serif}
+.screen .tag i{font-style:normal;font-size:12.5px;color:#64748b}
+.frame{border-radius:16px;overflow:hidden;box-shadow:0 10px 34px rgba(15,23,42,.14);border:1px solid rgba(15,23,42,.08)}
+
+/* ================= A 晴空·工作台 ================= */
+.a{background:#fbfcfe;color:#182230;font-size:14px}
+.a .top{display:flex;align-items:center;gap:14px;padding:13px 22px;border-bottom:1px solid #e8ecf1;background:#fff}
+.a .logo{font:700 15px Georgia,serif;letter-spacing:.5px}
+.a .logo em{font-style:normal;color:#0e94a8}
+.a .tabs{display:flex;gap:4px;margin-left:8px}
+.a .tabs span{font-size:13px;padding:6px 13px;border-radius:8px;color:#5b6675}
+.a .tabs span.on{background:#eef7f9;color:#0b7c8d;font-weight:600}
+.a .rt{margin-left:auto;font-size:12.5px;color:#8b95a3}
+.a .body{padding:20px 22px 26px}
+.a .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.a .kpi{background:#fff;border:1px solid #e8ecf1;border-radius:12px;padding:13px 16px}
+.a .kpi b{display:block;font-size:25px;font-weight:700;letter-spacing:-.5px}
+.a .kpi i{font-style:normal;font-size:12px;color:#8b95a3}
+.a .kpi u{text-decoration:none;color:#0e94a8}
+.a h4{margin:20px 0 9px;font-size:13.5px;color:#5b6675;font-weight:600;letter-spacing:.4px}
+.a table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #e8ecf1;border-radius:12px;overflow:hidden;font-size:13px}
+.a th{background:#f4f7fa;color:#5b6675;text-align:left;padding:8px 13px;font-weight:600;font-size:12px}
+.a td{padding:8px 13px;border-top:1px solid #f1f4f8}
+.a td.num{font-family:Consolas,monospace;font-size:12.5px}
+.a .pill{font-size:11px;padding:2px 8px;border-radius:999px;background:#eef7f9;color:#0b7c8d}
+.a .pill.g{background:#ecfdf3;color:#15803d}
+.a .pill.y{background:#fff7ed;color:#b45309}
+.a .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.a .eng{background:#fff;border:1px solid #e8ecf1;border-radius:12px;padding:13px 15px}
+.a .eng b{font-size:14.5px}
+.a .eng .meta{font-size:12px;color:#8b95a3;margin-top:3px}
+.a .eng .lic{display:inline-block;margin-top:8px;font-size:11px;background:#f4f7fa;border:1px solid #e8ecf1;border-radius:6px;padding:2px 8px;color:#475569;font-family:Consolas,monospace}
+
+/* ================= B 夜航·数据驾驶舱 ================= */
+.b{background:#0e1622;color:#dfe7f0;font-size:14px}
+.b .top{display:flex;align-items:center;gap:14px;padding:13px 22px;border-bottom:1px solid #1c2a3d;background:#101b2b}
+.b .logo{font:700 15px Georgia,serif;color:#7dd3fc;letter-spacing:.5px}
+.b .logo em{font-style:normal;color:#e2e8f0}
+.b .tabs{display:flex;gap:4px;margin-left:8px}
+.b .tabs span{font-size:13px;padding:6px 13px;border-radius:8px;color:#8fa3bb}
+.b .tabs span.on{background:#153048;color:#7dd3fc;font-weight:600;box-shadow:inset 0 0 0 1px #1f4a6b}
+.b .rt{margin-left:auto;font-size:12.5px;color:#5f7590}
+.b .body{padding:20px 22px 26px;background:
+ linear-gradient(180deg,#0e1622 0%,#0e1622 100%)}
+.b .scan{position:relative}
+.b .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.b .kpi{background:#101d2e;border:1px solid #1e3348;border-radius:12px;padding:13px 16px;position:relative;overflow:hidden}
+.b .kpi::after{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#22d3ee}
+.b .kpi b{display:block;font-size:25px;font-weight:700;color:#e6f6fb;letter-spacing:-.5px;font-family:Consolas,monospace}
+.b .kpi i{font-style:normal;font-size:12px;color:#7d93ad}
+.b .kpi u{text-decoration:none;color:#22d3ee}
+.b h4{margin:20px 0 9px;font-size:13.5px;color:#8fa3bb;font-weight:600;letter-spacing:.6px}
+.b h4::before{content:"▌";color:#22d3ee;margin-right:6px}
+.b table{width:100%;border-collapse:collapse;background:#101d2e;border:1px solid #1e3348;border-radius:12px;overflow:hidden;font-size:13px}
+.b th{background:#14233a;color:#8fa3bb;text-align:left;padding:8px 13px;font-weight:600;font-size:12px;letter-spacing:.5px}
+.b td{padding:8px 13px;border-top:1px solid #17293e}
+.b td.num{font-family:Consolas,monospace;font-size:12.5px;color:#bfe9f5}
+.b .rank{color:#22d3ee;font-family:Consolas,monospace;font-weight:700}
+.b .pill{font-size:11px;padding:2px 8px;border-radius:999px;background:#153048;color:#7dd3fc;border:1px solid #1f4a6b}
+.b .pill.g{background:#0d2b1f;color:#4ade80;border-color:#14532d}
+.b .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.b .eng{background:#101d2e;border:1px solid #1e3348;border-radius:12px;padding:13px 15px}
+.b .eng b{font-size:14.5px;color:#e6f6fb}
+.b .eng .meta{font-size:12px;color:#7d93ad;margin-top:3px}
+.b .eng .lic{display:inline-block;margin-top:8px;font-size:11px;background:#14233a;border:1px solid #1f4a6b;border-radius:6px;padding:2px 8px;color:#9fd7e8;font-family:Consolas,monospace}
+
+/* ================= C 墨白·测评志 ================= */
+.c{background:#faf9f6;color:#26221c;font-size:14.5px}
+.c .top{display:flex;align-items:center;gap:16px;padding:15px 26px;border-bottom:2px solid #26221c;background:#faf9f6}
+.c .logo{font:700 16px Georgia,"Songti SC",serif;letter-spacing:1px}
+.c .logo em{font-style:normal;border-bottom:2px solid #b45309}
+.c .tabs{display:flex;gap:16px;margin-left:10px}
+.c .tabs span{font-size:13px;color:#6b645a;padding-bottom:2px}
+.c .tabs span.on{color:#26221c;font-weight:700;border-bottom:2px solid #b45309}
+.c .rt{margin-left:auto;font-size:12.5px;color:#8a8175;font-family:Consolas,monospace}
+.c .body{padding:24px 26px 30px;max-width:1080px}
+.c .mast{border-bottom:1px solid #ddd6c9;padding-bottom:12px;margin-bottom:16px}
+.c .mast b{font:700 21px Georgia,"Songti SC",serif}
+.c .mast i{font-style:normal;color:#8a8175;font-size:13px;margin-left:10px}
+.c .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1.5px solid #26221c;background:#fff}
+.c .kpi{padding:13px 16px;border-right:1px solid #ddd6c9}
+.c .kpi:last-child{border-right:none}
+.c .kpi b{display:block;font:700 26px Georgia,serif;letter-spacing:-.5px}
+.c .kpi i{font-style:normal;font-size:12px;color:#8a8175;letter-spacing:1px}
+.c h4{margin:22px 0 9px;font:700 14.5px Georgia,"Songti SC",serif;letter-spacing:1.5px}
+.c h4::after{content:"";display:block;border-bottom:1px solid #26221c;margin-top:5px}
+.c table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #26221c;font-size:13.5px}
+.c th{background:#f1efe8;text-align:left;padding:8px 13px;font-weight:700;font-size:12.5px;border-bottom:1.5px solid #26221c}
+.c td{padding:8px 13px;border-bottom:1px solid #e7e2d6}
+.c td.num{font-family:Consolas,monospace;font-size:12.5px}
+.c .rank{font-family:Georgia,serif;font-weight:700}
+.c .pill{font-size:11px;padding:1px 8px;border:1px solid #b45309;color:#b45309;border-radius:3px;background:#fff}
+.c .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.c .eng{background:#fff;border:1px solid #26221c;padding:13px 15px}
+.c .eng b{font-size:15px;font-family:Georgia,"Songti SC",serif}
+.c .eng .meta{font-size:12.5px;color:#6b645a;margin-top:3px}
+.c .eng .lic{display:inline-block;margin-top:8px;font-size:11px;border:1px solid #ddd6c9;background:#f1efe8;padding:2px 8px;color:#475569;font-family:Consolas,monospace}
+.c .foot{margin-top:14px;font-size:12.5px;color:#8a8175;font-style:italic}
+
+.note{max-width:1180px;margin:10px auto 0;padding:0 22px;font-size:13px;color:#64748b}
+.note b{color:#1f2937}
+</style>
+
+<style>
+.a .ctl{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.a .ctl .seg{display:flex;border:1px solid #e8ecf1;border-radius:9px;overflow:hidden;background:#fff}
+.a .ctl .seg span{font-size:12.5px;padding:6px 12px;color:#5b6675}
+.a .ctl .seg span.on{background:#eef7f9;color:#0b7c8d;font-weight:600}
+.a .ctl select{font:12.5px inherit;padding:6px 10px;border:1px solid #e8ecf1;border-radius:9px;background:#fff;color:#475569}
+.a .ctl .cmp{margin-left:auto;font-size:12.5px;background:#0e94a8;color:#fff;border-radius:9px;padding:6px 14px}
+.a .cbx{width:14px;height:14px;accent-color:#0e94a8}
+.a .det{color:#0b7c8d;font-size:12px;text-decoration:none}
+.b .ctl{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.b .ctl .seg{display:flex;border:1px solid #1e3348;border-radius:9px;overflow:hidden;background:#101d2e}
+.b .ctl .seg span{font-size:12.5px;padding:6px 12px;color:#8fa3bb}
+.b .ctl .seg span.on{background:#153048;color:#7dd3fc;font-weight:600}
+.b select{font:12.5px inherit;padding:6px 10px;border:1px solid #1e3348;border-radius:9px;background:#101d2e;color:#9fd7e8}
+.b .ctl .cmp{margin-left:auto;font-size:12.5px;background:#22d3ee;color:#062031;border-radius:9px;padding:6px 14px;font-weight:600}
+.b .cbx{width:14px;height:14px;accent-color:#22d3ee}
+.b .det{color:#7dd3fc;font-size:12px;text-decoration:none}
+.c .ctl{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:0 0 10px}
+.c .ctl .seg{display:flex;border:1.5px solid #26221c;background:#fff}
+.c .ctl .seg span{font-size:12.5px;padding:5px 13px;color:#6b645a}
+.c .ctl .seg span.on{background:#26221c;color:#faf9f6;font-weight:700}
+.c select{font:12.5px inherit;padding:5px 10px;border:1.5px solid #26221c;background:#fff;color:#26221c}
+.c .ctl .cmp{margin-left:auto;font-size:12.5px;background:#b45309;color:#fff;border-radius:4px;padding:6px 14px}
+.c .cbx{width:14px;height:14px;accent-color:#b45309}
+.c .det{color:#b45309;font-size:12px;text-decoration:none}
+</style>
+
+<style>
+/* supplementary views: episode data / engine detail / compare */
+.vh{display:flex;align-items:baseline;gap:10px;margin:26px 0 8px}
+.vh b{font:700 15px Georgia,"Songti SC",serif}
+.vh i{font-style:normal;font-size:12.5px;color:#64748b}
+.a .meta-t{width:100%;border-collapse:collapse;background:#fff;border:1px solid #e8ecf1;border-radius:10px;overflow:hidden;font-size:12.8px}
+.a .meta-t td{padding:7px 12px;border-top:1px solid #f1f4f8}
+.a .meta-t td:first-child{color:#8b95a3;width:150px}
+.a .bar-row{display:flex;gap:8px;margin:10px 0}
+.a .bar{flex:1;background:#fff;border:1px solid #e8ecf1;border-radius:9px;padding:9px 12px;font-size:12.5px}
+.a .bar b{display:block;font-size:17px}
+.a .fail{font-family:Consolas,monospace;font-size:11.8px;color:#b45309}
+.b .meta-t{width:100%;border-collapse:collapse;background:#101d2e;border:1px solid #1e3348;border-radius:10px;overflow:hidden;font-size:12.8px;color:#dfe7f0}
+.b .meta-t td{padding:7px 12px;border-top:1px solid #17293e}
+.b .meta-t td:first-child{color:#7d93ad;width:150px}
+.b .bar-row{display:flex;gap:8px;margin:10px 0}
+.b .bar{flex:1;background:#101d2e;border:1px solid #1e3348;border-radius:9px;padding:9px 12px;font-size:12.5px;color:#bfe9f5}
+.b .bar b{display:block;font-size:17px;color:#e6f6fb;font-family:Consolas,monospace}
+.b .fail{font-family:Consolas,monospace;font-size:11.8px;color:#fbbf24}
+.c .meta-t{width:100%;border-collapse:collapse;background:#fff;border:1.5px solid #26221c;font-size:13px}
+.c .meta-t td{padding:7px 12px;border-bottom:1px solid #e7e2d6}
+.c .meta-t td:first-child{color:#8a8175;width:150px}
+.c .bar-row{display:flex;gap:8px;margin:10px 0}
+.c .bar{flex:1;background:#fff;border:1.5px solid #26221c;padding:9px 12px;font-size:12.5px}
+.c .bar b{display:block;font-size:17px;font-family:Georgia,serif}
+.c .fail{font-family:Consolas,monospace;font-size:11.8px;color:#b45309}
+.cmp-t th,.cmp-t td{padding:8px 12px;text-align:left}
+</style>
+</head>
+<body>
+
+<div class="pagehead">
+<h1>本地 OCR 测试平台 · 页面设计三套（高保真）</h1>
+<div class="sub">同一内容、三种视觉方向 · 数据为真实实测值（ep11/ep12/ep13 榜单与引擎档案） · 评审用，非实现代码 · 2026-11-28</div>
+</div>
+<div class="legend"><span>A · 晴空工作台（浅色简洁 · Linear 风）</span><span>B · 夜航驾驶舱（深蓝数据 · 科技质感）</span><span>C · 墨白测评志（纸感衬线 · 期刊权威感）</span></div>
+
+<!-- ============================ A ============================ -->
+<div class="screen">
+<div class="tag"><b>A · 晴空工作台</b><i>白底细线、青色点缀 —— 贴合既有浅色简洁品味，长期盯屏不累</i></div>
+<div class="frame a">
+  <div class="top">
+    <div class="logo">先测 <em>MEASURE FIRST</em></div>
+    <div class="tabs"><span class="on">概览</span><span>跨期分榜</span><span>引擎档案</span><span>期数据</span></div>
+    <div class="rt">ocr-realtest · 只读视图 · 8880</div>
+  </div>
+  <div class="body">
+    <div class="kpis">
+      <div class="kpi"><b>3</b><i>期已发布 · <u>按期分榜</u></i></div>
+      <div class="kpi"><b>14</b><i>引擎档案 · 许可可溯</i></div>
+      <div class="kpi"><b>166</b><i>在盘格（ep13）· 13 失败可见</i></div>
+      <div class="kpi"><b>cer-v1@1</b><i>当前判据 · 版本锁定</i></div>
+    </div>
+
+    <div class="ctl">
+  <div class="seg"><span class="on">最准</span><span>最快</span><span>最省内存</span></div>
+  <select><option>排序：CER 中位 ↑</option><option>排序：wall 中位 ↑</option><option>排序：峰值内存 ↑</option></select>
+  <span style="font-size:12.5px;color:#8b95a3">跨期趋势 · paddleocr CER 0.0137→0.0352</span>
+  <span class="cmp">对比已选（2）</span>
+</div>
+<h4>跨期分榜（按期分榜 · 不做跨期总排名）</h4>
+    <table>
+      <tr><th>期</th><th>#</th><th>引擎</th><th>CER 中位</th><th>wall 中位 (s)</th><th>峰值内存</th><th>有效格</th></tr>
+      <tr><td rowspan="3"><b>ep13</b><br><span style="font-size:11.5px;color:#8b95a3">2026-11-10</span></td><td class="num">1</td><td><input type="checkbox" class="cbx" checked> paddleocr_vl <a class="det" href="#">&#8594;</a></td><td class="num">0.0455</td><td class="num">48.7</td><td class="num">—</td><td><span class="pill">28/33</span></td></tr>
+      <tr><td class="num">2</td><td>monkey_rec</td><td class="num">0.0664</td><td class="num">100.3</td><td class="num">—</td><td><span class="pill g">26/26</span></td></tr>
+      <tr><td class="num">3</td><td>xiaomi_vl</td><td class="num">0.0722</td><td class="num">66.8</td><td class="num">—</td><td><span class="pill g">26/26</span></td></tr>
+      <tr><td rowspan="3"><b>ep12</b><br><span style="font-size:11.5px;color:#8b95a3">2026-10-26</span></td><td class="num">1</td><td>glmocr</td><td class="num">0.0000</td><td class="num">52.7</td><td class="num">3361 MB</td><td><span class="pill">25/26</span></td></tr>
+      <tr><td class="num">2</td><td>paddleocr</td><td class="num">0.0352</td><td class="num">22.5</td><td class="num">1844 MB</td><td><span class="pill g">26/26</span></td></tr>
+      <tr><td class="num">3</td><td>simdpaddleocr</td><td class="num">0.0391</td><td class="num">2.9</td><td class="num">754 MB</td><td><span class="pill g">26/26</span></td></tr>
+      <tr><td rowspan="2"><b>ep11</b><br><span style="font-size:11.5px;color:#8b95a3">2026-10-23</span></td><td class="num">1</td><td>gotocr</td><td class="num">0.0000</td><td class="num">227.7</td><td class="num">4857 MB</td><td><span class="pill y">15/16</span></td></tr>
+      <tr><td class="num">2</td><td>paddleocr</td><td class="num">0.0137</td><td class="num">45.3</td><td class="num">1406 MB</td><td><span class="pill g">26/26</span></td></tr>
+    </table>
+
+    <h4>引擎档案（14 · 许可带证据文件）</h4>
+    <div class="grid3">
+      <div class="eng"><b>GLM-OCR</b><div class="meta">zai-org（智谱）· VLM 文档 OCR · ★7606（2026-11-24）</div><span class="lic">Apache-2.0 · 证据 sha256:5be8fe09</span></div>
+      <div class="eng"><b>PaddleOCR-VL</b><div class="meta">Baidu · 端到端 VLM · 首测 2026-11-10</div><span class="lic">license 见档案</span></div>
+      <div class="eng"><b>RapidOCR</b><div class="meta">RapidAI · 轻量推理栈 · 首测 2026-10-23</div><span class="lic">Apache-2.0</span></div>
+    </div>
+  </div>
+</div>
+</div>
+<div class="note"><b>A 套</b>：最稳妥的方向，与现有方案文档/公众号视觉同源；青色只做状态点缀，表格是主角。</div>
+
+<!-- ============================ B ============================ -->
+<div class="screen">
+<div class="tag"><b>B · 夜航驾驶舱</b><i>深蓝底 + 霓虹青数据高亮 —— 对应品牌夜航档，数据平台的「驾驶舱」感</i></div>
+<div class="frame b">
+  <div class="top">
+    <div class="logo">先测 <em>MEASURE FIRST</em></div>
+    <div class="tabs"><span class="on">概览</span><span>跨期分榜</span><span>引擎档案</span><span>期数据</span></div>
+    <div class="rt">ocr-realtest · READ-ONLY · :8880</div>
+  </div>
+  <div class="body scan">
+    <div class="kpis">
+      <div class="kpi"><b>3</b><i>期已发布 · <u>按期分榜</u></i></div>
+      <div class="kpi"><b>14</b><i>引擎档案 · 许可可溯</i></div>
+      <div class="kpi"><b>166</b><i>在盘格（ep13）· 13 失败可见</i></div>
+      <div class="kpi"><b>cer-v1@1</b><i>当前判据 · 版本锁定</i></div>
+    </div>
+
+    <div class="ctl">
+  <div class="seg"><span>最准</span><span class="on">最快</span><span>最省内存</span></div>
+  <select><option>sort: wall_median ASC</option><option>sort: cer_median ASC</option><option>sort: peak_mem ASC</option></select>
+  <span style="font-size:12.5px;color:#7d93ad">TREND · paddleocr CER 0.0137 → 0.0352</span>
+  <span class="cmp">COMPARE (2)</span>
+</div>
+<h4>跨期分榜 · RANKING BY EPISODE（当前视角：最快）</h4>
+    <table>
+      <tr><th>期</th><th>#</th><th>引擎</th><th>CER 中位</th><th>wall 中位 (s)</th><th>峰值内存</th><th>有效格</th></tr>
+      <tr><td rowspan="3"><b>ep13</b><br><span style="font-size:11.5px;color:#5f7590">2026-11-10</span></td><td class="rank">1</td><td><input type="checkbox" class="cbx" checked> paddleocr_vl <a class="det" href="#">&#8594;</a></td><td class="num">0.0455</td><td class="num">48.7</td><td class="num">—</td><td><span class="pill">28/33</span></td></tr>
+      <tr><td class="rank">2</td><td>monkey_rec</td><td class="num">0.0664</td><td class="num">100.3</td><td class="num">—</td><td><span class="pill g">26/26</span></td></tr>
+      <tr><td class="rank">3</td><td>xiaomi_vl</td><td class="num">0.0722</td><td class="num">66.8</td><td class="num">—</td><td><span class="pill g">26/26</span></td></tr>
+      <tr><td rowspan="3"><b>ep12</b><br><span style="font-size:11.5px;color:#5f7590">2026-10-26</span></td><td class="rank">1</td><td>glmocr</td><td class="num">0.0000</td><td class="num">52.7</td><td class="num">3361 MB</td><td><span class="pill">25/26</span></td></tr>
+      <tr><td class="rank">2</td><td>paddleocr</td><td class="num">0.0352</td><td class="num">22.5</td><td class="num">1844 MB</td><td><span class="pill g">26/26</span></td></tr>
+      <tr><td class="rank">3</td><td>simdpaddleocr</td><td class="num">0.0391</td><td class="num">2.9</td><td class="num">754 MB</td><td><span class="pill g">26/26</span></td></tr>
+      <tr><td rowspan="2"><b>ep11</b><br><span style="font-size:11.5px;color:#5f7590">2026-10-23</span></td><td class="rank">1</td><td>gotocr</td><td class="num">0.0000</td><td class="num">227.7</td><td class="num">4857 MB</td><td><span class="pill">15/16</span></td></tr>
+      <tr><td class="rank">2</td><td>paddleocr</td><td class="num">0.0137</td><td class="num">45.3</td><td class="num">1406 MB</td><td><span class="pill g">26/26</span></td></tr>
+    </table>
+
+    <h4>引擎档案 · ENGINES</h4>
+    <div class="grid3">
+      <div class="eng"><b>GLM-OCR</b><div class="meta">zai-org（智谱）· VLM 文档 OCR · ★7606</div><span class="lic">Apache-2.0 · sha256:5be8fe09</span></div>
+      <div class="eng"><b>PaddleOCR-VL</b><div class="meta">Baidu · 端到端 VLM · 首测 2026-11-10</div><span class="lic">license 见档案</span></div>
+      <div class="eng"><b>RapidOCR</b><div class="meta">RapidAI · 轻量推理栈 · 首测 2026-10-23</div><span class="lic">Apache-2.0</span></div>
+    </div>
+  </div>
+</div>
+</div>
+<div class="note"><b>B 套</b>：品牌夜航色系；等宽数字、霓虹青状态条 —— 夜间/投屏看数据更有「仪器感」，但浅色派会觉得偏重。</div>
+
+<!-- ============================ C ============================ -->
+<div class="screen">
+<div class="tag"><b>C · 墨白测评志</b><i>纸色 + 衬线刊头 + 双线表格 —— 测评报告的期刊权威感，与方案文档同语言</i></div>
+<div class="frame c">
+  <div class="top">
+    <div class="logo">先测 <em>测评台</em></div>
+    <div class="tabs"><span class="on">概览</span><span>跨期分榜</span><span>引擎档案</span><span>期数据</span></div>
+    <div class="rt">VOL.3 · 2026-11-28</div>
+  </div>
+  <div class="body">
+    <div class="mast"><b>OCR 实测 · 本地测试平台</b><i>同口径 · 可复现 · 跨期累计 —— 榜单回答谁强，我们回答你该用谁</i></div>
+    <div class="kpis">
+      <div class="kpi"><b>3</b><i>期已发布</i></div>
+      <div class="kpi"><b>14</b><i>引擎档案</i></div>
+      <div class="kpi"><b>166</b><i>在盘格 · ep13</i></div>
+      <div class="kpi"><b>CER-v1@1</b><i>判据锁定</i></div>
+    </div>
+
+    <div class="ctl">
+  <div class="seg"><span>最准</span><span>最快</span><span class="on">最省内存</span></div>
+  <select><option>排序 · 峰值内存 ↑</option><option>排序 · CER 中位 ↑</option><option>排序 · wall 中位 ↑</option></select>
+  <span style="font-size:12.5px;color:#8a8175">跨期趋势：paddleocr CER 0.0137 → 0.0352</span>
+  <span class="cmp">对比已选（2）</span>
+</div>
+<h4>跨期分榜 · 按期分榜，不做跨期总排名（当前视角：最省内存）</h4>
+    <table>
+      <tr><th>期</th><th>#</th><th>引擎</th><th>CER 中位</th><th>wall 中位 (s)</th><th>峰值内存</th><th>有效格</th></tr>
+      <tr><td rowspan="3"><b>ep13</b> · 11-10</td><td class="rank">1</td><td><input type="checkbox" class="cbx" checked> paddleocr_vl <a class="det" href="#">&#8594;</a></td><td class="num">0.0455</td><td class="num">48.7</td><td class="num">—</td><td><span class="pill">28/33</span></td></tr>
+      <tr><td class="rank">2</td><td>monkey_rec</td><td class="num">0.0664</td><td class="num">100.3</td><td class="num">—</td><td>26/26</td></tr>
+      <tr><td class="rank">3</td><td>xiaomi_vl</td><td class="num">0.0722</td><td class="num">66.8</td><td class="num">—</td><td>26/26</td></tr>
+      <tr><td rowspan="3"><b>ep12</b> · 10-26</td><td class="rank">1</td><td>glmocr</td><td class="num">0.0000</td><td class="num">52.7</td><td class="num">3361 MB</td><td><span class="pill">25/26</span></td></tr>
+      <tr><td class="rank">2</td><td>paddleocr</td><td class="num">0.0352</td><td class="num">22.5</td><td class="num">1844 MB</td><td>26/26</td></tr>
+      <tr><td class="rank">3</td><td>simdpaddleocr</td><td class="num">0.0391</td><td class="num">2.9</td><td class="num">754 MB</td><td>26/26</td></tr>
+      <tr><td rowspan="2"><b>ep11</b> · 10-23</td><td class="rank">1</td><td>gotocr</td><td class="num">0.0000</td><td class="num">227.7</td><td class="num">4857 MB</td><td><span class="pill">15/16</span></td></tr>
+      <tr><td class="rank">2</td><td>paddleocr</td><td class="num">0.0137</td><td class="num">45.3</td><td class="num">1406 MB</td><td>26/26</td></tr>
+    </table>
+
+    <h4>引擎档案 · 许可与证据</h4>
+    <div class="grid3">
+      <div class="eng"><b>GLM-OCR</b><div class="meta">zai-org（智谱）· VLM 文档 OCR · ★7606（11-24）</div><span class="lic">Apache-2.0 · sha256:5be8fe09</span></div>
+      <div class="eng"><b>PaddleOCR-VL</b><div class="meta">Baidu · 端到端 VLM · 首测 11-10</div><span class="lic">LICENSE 见档案</span></div>
+      <div class="eng"><b>RapidOCR</b><div class="meta">RapidAI · 轻量推理栈 · 首测 10-23</div><span class="lic">Apache-2.0</span></div>
+    </div>
+    <div class="foot">数据源自 kb/leaderboard.json 与 kb/engines/*.md · 平台只读 · 样本与 GT 正本在各期目录</div>
+  </div>
+</div>
+</div>
+<div class="note"><b>C 套</b>：把「测评报告」的气质搬进界面——刊头、双线表、衬线数字；适合强调权威感，但工具效率感弱于 A。</div>
+
+
+<div class="screen"><div class="tag"><b>补充视图（三套 × 期数据 / 引擎详情 / 对比）</b><i>对应系统设计 §7.1 与九项增强②③④⑥ · WorkBuddy 对齐后补画</i></div></div>
+
+<div class="screen">
+<div class="vh"><b>A · 晴空 · 补充视图 1/3 —— 期数据</b><i>EPISODE 元数据 + 格摘要 + 失败清单（按引擎过滤）</i></div>
+<div class="frame A · 晴空">
+  <div class="body">
+    <div class="meta-t">
+      <table style="width:100%;border-collapse:collapse"><tr><td style="width:150px;color:#0b7c8d">episode / date</td><td>ep13-docparse · 2026-11-10 · spec v6d</td></tr>
+      <tr><td style="color:#0b7c8d">criteria_ref</td><td><b>cer-v1@1</b>（判据锁定 · 缺失不得开跑）</td></tr>
+      <tr><td style="color:#0b7c8d">code_git / fingerprint</td><td>ocr-realtest · weights_sha=see-MANIFEST · deps=see-venv · config_hash=engines.yaml</td></tr>
+      <tr><td style="color:#0b7c8d">updated_at</td><td>2026-11-22 18:04</td></tr></table>
+    </div>
+    <div class="bar-row">
+      <div class="bar"><b>166</b>盘上格 total</div>
+      <div class="bar"><b>153</b>complete</div>
+      <div class="bar"><b>13</b>失败（err/非 complete）</div>
+      <div class="bar"><b>6</b>引擎 · set S26</div>
+    </div>
+    <div class="meta-t" style="margin-top:10px">
+      <table style="width:100%;border-collapse:collapse">
+      <tr><td style="width:150px;color:#0b7c8d">失败清单（top）</td>
+          <td class="fail">9a0f8269…__paddleocr_vl__p1 · HTTP 503 · wall 600.6s<br>
+          b1-cer-verify__monkey_rec · timeout 300s ×2<br>
+          <span style="color:#0e94a8">?engine= 过滤 · 分页 · image_path 指向期目录正本（只读引用）</span></td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="screen">
+<div class="vh"><b>A · 晴空 · 补充视图 2/3 —— 引擎详情</b><i>档案全字段 + 跨期成绩 + 许可证据 + 环境指纹</i></div>
+<div class="frame A · 晴空">
+  <div class="body">
+    <div class="meta-t">
+      <table style="width:100%;border-collapse:collapse">
+      <tr><td style="width:150px;color:#0b7c8d">name / owner</td><td><b>GLM-OCR</b> · zai-org（智谱）· VLM（GLM 系）文档 OCR</td></tr>
+      <tr><td style="color:#0b7c8d">license</td><td>Apache-2.0 · 证据 kb/engines/_evidence/glmocr-repo-license.txt（sha256:5be8fe0979b2）</td></tr>
+      <tr><td style="color:#0b7c8d">weights_ref</td><td>HF zai-org/GLM-OCR · manifest_sha 见 MANIFEST · <span style="color:#15803d">identity_verified ✓</span></td></tr>
+      <tr><td style="color:#0b7c8d">star_at / tested</td><td>7606（2026-11-24 GitHub API）· first 2026-10-26 · last 2026-11-10</td></tr>
+      </table>
+    </div>
+    <div class="meta-t" style="margin-top:10px">
+      <table style="width:100%;border-collapse:collapse">
+      <tr><td style="width:150px;color:#0b7c8d">跨期成绩</td><td class="fail" style="color:inherit">ep12 · CER 中位 0.0000 · wall 52.7s · 内存 3361MB · 25/26</td></tr>
+      <tr><td style="color:#0b7c8d">tie group / CI</td><td>与 gotocr 并列组 G1（差异不显著，bootstrap 95%CI 重叠）</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="screen">
+<div class="vh"><b>A · 晴空 · 补充视图 3/3 —— 引擎对比</b><i>勾选 2–3 引擎并列（九项增强④）</i></div>
+<div class="frame A · 晴空">
+  <div class="body">
+    <div class="meta-t cmp-t">
+      <table style="width:100%;border-collapse:collapse">
+      <tr><td style="width:150px;color:#0b7c8d">指标</td><td><b>paddleocr_vl</b> ✓</td><td><b>monkey_rec</b> ✓</td><td><b>xiaomi_vl</b></td></tr>
+      <tr><td style="color:#0b7c8d">CER 中位 / p90</td><td>0.0455 / 0.0612</td><td>0.0664 / 0.0890</td><td>0.0722 / 0.0951</td></tr>
+      <tr><td style="color:#0b7c8d">成功率 / 失败格</td><td>84.8% / 5</td><td>100% / 0</td><td>100% / 0</td></tr>
+      <tr><td style="color:#0b7c8d">wall 中位 / 内存</td><td>48.7s / —</td><td>100.3s / —</td><td>66.8s / —</td></tr>
+      <tr><td style="color:#0b7c8d">许可 / 身份</td><td>Apache-2.0 ✓</td><td>AGPL ✓ identity ✓</td><td>Apache-2.0 ✓</td></tr>
+      <tr><td style="color:#0b7c8d">属性维度</td><td>中英混合 0.041</td><td>手写 0.112 ⚠</td><td>旋转90 0.088</td></tr>
+      </table>
+    </div>
+    <div style="font-size:12.5px;color:#0e94a8;margin-top:8px">对比列 = 素材 API 的 boards.rows 子集 · 四元组一致才可并列（P0-3）</div>
+  </div>
+</div>
+</div>
+
+<div class="screen">
+<div class="vh"><b>B · 夜航 · 补充视图 1/3 —— 期数据</b><i>EPISODE 元数据 + 格摘要 + 失败清单（按引擎过滤）</i></div>
+<div class="frame B · 夜航">
+  <div class="body">
+    <div class="meta-t">
+      <table style="width:100%;border-collapse:collapse"><tr><td style="width:150px;color:#7dd3fc">episode / date</td><td>ep13-docparse · 2026-11-10 · spec v6d</td></tr>
+      <tr><td style="color:#7dd3fc">criteria_ref</td><td><b>cer-v1@1</b>（判据锁定 · 缺失不得开跑）</td></tr>
+      <tr><td style="color:#7dd3fc">code_git / fingerprint</td><td>ocr-realtest · weights_sha=see-MANIFEST · deps=see-venv · config_hash=engines.yaml</td></tr>
+      <tr><td style="color:#7dd3fc">updated_at</td><td>2026-11-22 18:04</td></tr></table>
+    </div>
+    <div class="bar-row">
+      <div class="bar"><b>166</b>盘上格 total</div>
+      <div class="bar"><b>153</b>complete</div>
+      <div class="bar"><b>13</b>失败（err/非 complete）</div>
+      <div class="bar"><b>6</b>引擎 · set S26</div>
+    </div>
+    <div class="meta-t" style="margin-top:10px">
+      <table style="width:100%;border-collapse:collapse">
+      <tr><td style="width:150px;color:#7dd3fc">失败清单（top）</td>
+          <td class="fail">9a0f8269…__paddleocr_vl__p1 · HTTP 503 · wall 600.6s<br>
+          b1-cer-verify__monkey_rec · timeout 300s ×2<br>
+          <span style="color:#22d3ee">?engine= 过滤 · 分页 · image_path 指向期目录正本（只读引用）</span></td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="screen">
+<div class="vh"><b>B · 夜航 · 补充视图 2/3 —— 引擎详情</b><i>档案全字段 + 跨期成绩 + 许可证据 + 环境指纹</i></div>
+<div class="frame B · 夜航">
+  <div class="body">
+    <div class="meta-t">
+      <table style="width:100%;border-collapse:collapse">
+      <tr><td style="width:150px;color:#7dd3fc">name / owner</td><td><b>GLM-OCR</b> · zai-org（智谱）· VLM（GLM 系）文档 OCR</td></tr>
+      <tr><td style="color:#7dd3fc">license</td><td>Apache-2.0 · 证据 kb/engines/_evidence/glmocr-repo-license.txt（sha256:5be8fe0979b2）</td></tr>
+      <tr><td style="color:#7dd3fc">weights_ref</td><td>HF zai-org/GLM-OCR · manifest_sha 见 MANIFEST · <span style="color:#4ade80">identity_verified ✓</span></td></tr>
+      <tr><td style="color:#7dd3fc">star_at / tested</td><td>7606（2026-11-24 GitHub API）· first 2026-10-26 · last 2026-11-10</td></tr>
+      </table>
+    </div>
+    <div class="meta-t" style="margin-top:10px">
+      <table style="width:100%;border-collapse:collapse">
+      <tr><td style="width:150px;color:#7dd3fc">跨期成绩</td><td class="fail" style="color:inherit">ep12 · CER 中位 0.0000 · wall 52.7s · 内存 3361MB · 25/26</td></tr>
+      <tr><td style="color:#7dd3fc">tie group / CI</td><td>与 gotocr 并列组 G1（差异不显著，bootstrap 95%CI 重叠）</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="screen">
+<div class="vh"><b>B · 夜航 · 补充视图 3/3 —— 引擎对比</b><i>勾选 2–3 引擎并列（九项增强④）</i></div>
+<div class="frame B · 夜航">
+  <div class="body">
+    <div class="meta-t cmp-t">
+      <table style="width:100%;border-collapse:collapse">
+      <tr><td style="width:150px;color:#7dd3fc">指标</td><td><b>paddleocr_vl</b> ✓</td><td><b>monkey_rec</b> ✓</td><td><b>xiaomi_vl</b></td></tr>
+      <tr><td style="color:#7dd3fc">CER 中位 / p90</td><td>0.0455 / 0.0612</td><td>0.0664 / 0.0890</td><td>0.0722 / 0.0951</td></tr>
+      <tr><td style="color:#7dd3fc">成功率 / 失败格</td><td>84.8% / 5</td><td>100% / 0</td><td>100% / 0</td></tr>
+      <tr><td style="color:#7dd3fc">wall 中位 / 内存</td><td>48.7s / —</td><td>100.3s / —</td><td>66.8s / —</td></tr>
+      <tr><td style="color:#7dd3fc">许可 / 身份</td><td>Apache-2.0 ✓</td><td>AGPL ✓ identity ✓</td><td>Apache-2.0 ✓</td></tr>
+      <tr><td style="color:#7dd3fc">属性维度</td><td>中英混合 0.041</td><td>手写 0.112 ⚠</td><td>旋转90 0.088</td></tr>
+      </table>
+    </div>
+    <div style="font-size:12.5px;color:#22d3ee;margin-top:8px">对比列 = 素材 API 的 boards.rows 子集 · 四元组一致才可并列（P0-3）</div>
+  </div>
+</div>
+</div>
+
+<div class="screen">
+<div class="vh"><b>C · 墨白 · 补充视图 1/3 —— 期数据</b><i>EPISODE 元数据 + 格摘要 + 失败清单（按引擎过滤）</i></div>
+<div class="frame C · 墨白">
+  <div class="body">
+    <div class="meta-t">
+      <table style="width:100%;border-collapse:collapse"><tr><td style="width:150px;color:#b45309">episode / date</td><td>ep13-docparse · 2026-11-10 · spec v6d</td></tr>
+      <tr><td style="color:#b45309">criteria_ref</td><td><b>cer-v1@1</b>（判据锁定 · 缺失不得开跑）</td></tr>
+      <tr><td style="color:#b45309">code_git / fingerprint</td><td>ocr-realtest · weights_sha=see-MANIFEST · deps=see-venv · config_hash=engines.yaml</td></tr>
+      <tr><td style="color:#b45309">updated_at</td><td>2026-11-22 18:04</td></tr></table>
+    </div>
+    <div class="bar-row">
+      <div class="bar"><b>166</b>盘上格 total</div>
+      <div class="bar"><b>153</b>complete</div>
+      <div class="bar"><b>13</b>失败（err/非 complete）</div>
+      <div class="bar"><b>6</b>引擎 · set S26</div>
+    </div>
+    <div class="meta-t" style="margin-top:10px">
+      <table style="width:100%;border-collapse:collapse">
+      <tr><td style="width:150px;color:#b45309">失败清单（top）</td>
+          <td class="fail">9a0f8269…__paddleocr_vl__p1 · HTTP 503 · wall 600.6s<br>
+          b1-cer-verify__monkey_rec · timeout 300s ×2<br>
+          <span style="color:#8a8175">?engine= 过滤 · 分页 · image_path 指向期目录正本（只读引用）</span></td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="screen">
+<div class="vh"><b>C · 墨白 · 补充视图 2/3 —— 引擎详情</b><i>档案全字段 + 跨期成绩 + 许可证据 + 环境指纹</i></div>
+<div class="frame C · 墨白">
+  <div class="body">
+    <div class="meta-t">
+      <table style="width:100%;border-collapse:collapse">
+      <tr><td style="width:150px;color:#b45309">name / owner</td><td><b>GLM-OCR</b> · zai-org（智谱）· VLM（GLM 系）文档 OCR</td></tr>
+      <tr><td style="color:#b45309">license</td><td>Apache-2.0 · 证据 kb/engines/_evidence/glmocr-repo-license.txt（sha256:5be8fe0979b2）</td></tr>
+      <tr><td style="color:#b45309">weights_ref</td><td>HF zai-org/GLM-OCR · manifest_sha 见 MANIFEST · <span style="color:#15803d">identity_verified ✓</span></td></tr>
+      <tr><td style="color:#b45309">star_at / tested</td><td>7606（2026-11-24 GitHub API）· first 2026-10-26 · last 2026-11-10</td></tr>
+      </table>
+    </div>
+    <div class="meta-t" style="margin-top:10px">
+      <table style="width:100%;border-collapse:collapse">
+      <tr><td style="width:150px;color:#b45309">跨期成绩</td><td class="fail" style="color:inherit">ep12 · CER 中位 0.0000 · wall 52.7s · 内存 3361MB · 25/26</td></tr>
+      <tr><td style="color:#b45309">tie group / CI</td><td>与 gotocr 并列组 G1（差异不显著，bootstrap 95%CI 重叠）</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+</div>
+
+<div class="screen">
+<div class="vh"><b>C · 墨白 · 补充视图 3/3 —— 引擎对比</b><i>勾选 2–3 引擎并列（九项增强④）</i></div>
+<div class="frame C · 墨白">
+  <div class="body">
+    <div class="meta-t cmp-t">
+      <table style="width:100%;border-collapse:collapse">
+      <tr><td style="width:150px;color:#b45309">指标</td><td><b>paddleocr_vl</b> ✓</td><td><b>monkey_rec</b> ✓</td><td><b>xiaomi_vl</b></td></tr>
+      <tr><td style="color:#b45309">CER 中位 / p90</td><td>0.0455 / 0.0612</td><td>0.0664 / 0.0890</td><td>0.0722 / 0.0951</td></tr>
+      <tr><td style="color:#b45309">成功率 / 失败格</td><td>84.8% / 5</td><td>100% / 0</td><td>100% / 0</td></tr>
+      <tr><td style="color:#b45309">wall 中位 / 内存</td><td>48.7s / —</td><td>100.3s / —</td><td>66.8s / —</td></tr>
+      <tr><td style="color:#b45309">许可 / 身份</td><td>Apache-2.0 ✓</td><td>AGPL ✓ identity ✓</td><td>Apache-2.0 ✓</td></tr>
+      <tr><td style="color:#b45309">属性维度</td><td>中英混合 0.041</td><td>手写 0.112 ⚠</td><td>旋转90 0.088</td></tr>
+      </table>
+    </div>
+    <div style="font-size:12.5px;color:#8a8175;margin-top:8px">对比列 = 素材 API 的 boards.rows 子集 · 四元组一致才可并列（P0-3）</div>
+  </div>
+</div>
+</div>
+
+<div class="pagehead" style="padding-top:30px">
+<div class="sub">三套共用同一信息架构（四 Tab / 四数字卡 / 分榜表 / 引擎卡），仅视觉方向不同 —— 选定后按该套实现 MVP。可混搭（如 A 的布局 + C 的刊头）。</div>
+</div>
+
+</body>
+</html>
