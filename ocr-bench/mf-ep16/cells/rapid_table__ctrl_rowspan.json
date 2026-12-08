@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_rowspan",
+  "engine": "rapid_table",
+  "teds": 0.8,
+  "cer": 0.2727,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1.004,
+  "pred_text": "语文 期中 90 期末 88 数学 期中 95 期末 92",
+  "pred_html": "<html><body><table><tr><td rowspan=\"2\">语文</td><td>期中</td><td>90</td><td rowspan=\"6\"></td></tr><tr><td>期末</td><td></td></tr><tr><td></td><td>88</td><td></td></tr><tr><td rowspan=\"2\">数学</td><td>期中</td><td>95</td></tr><tr><td>期末 92</td><td></td></tr><tr><td colspan=\"3\"></td></tr></table></body></html>"
+}

@@ -1,0 +1,47 @@
+{
+  "engines": [
+    {
+      "engine": "paddleocr_vl",
+      "license": "Apache-2.0",
+      "ref": "PaddlePaddle/PaddleOCR-VL",
+      "commercial_ok": true
+    },
+    {
+      "engine": "hunyuanocr",
+      "license": "custom(腾讯混元，需核实商用条款)",
+      "ref": "HunyuanOCR model card",
+      "commercial_ok": true
+    },
+    {
+      "engine": "deepseek_ocr",
+      "license": "MIT",
+      "ref": "deepseek-ai/DeepSeek-OCR",
+      "commercial_ok": true
+    },
+    {
+      "engine": "glmocr",
+      "license": "MIT",
+      "ref": "HF zai-org/GLM-OCR",
+      "commercial_ok": true
+    },
+    {
+      "engine": "rapid_table",
+      "license": "Apache-2.0",
+      "ref": "RapidAI/RapidTable",
+      "commercial_ok": true
+    },
+    {
+      "engine": "struct_eqtable",
+      "license": "Apache-2.0",
+      "ref": "U4R/StructTable-InternVL2-1B",
+      "commercial_ok": true
+    },
+    {
+      "engine": "paddleocr",
+      "license": "Apache-2.0",
+      "ref": "PaddlePaddle/PaddleOCR",
+      "commercial_ok": true
+    }
+  ],
+  "source": "模型卡/仓库 LICENSE 逐个核实（2026-12-08）"
+}

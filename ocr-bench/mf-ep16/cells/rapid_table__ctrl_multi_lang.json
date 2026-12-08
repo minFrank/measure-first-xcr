@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_multi_lang",
+  "engine": "rapid_table",
+  "teds": 0.2682,
+  "cer": 0.648,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 0.867,
+  "pred_text": "Model / 模型 Params/参数量 WER/词错率 Status / 状态 Whisper-large-v3 1550M 9.8% Released /已发布 FunASR-Paraformer 220M 11.2% Released /已发布 SenseVoice-Small 234M 10.5% Released /已发布",
+  "pred_html": "<html><body><table><tr><td rowspan=\"7\"></td><td colspan=\"4\"></td></tr><tr><td>Model / 模型</td><td>Params/参数量</td><td>WER/词错率</td><td>Status / 状态</td></tr><tr><td>Whisper-large-v3 1550M</td><td>9.8%</td><td>Released /已发布</td><td></td></tr><tr><td>FunASR-Paraformer</td><td>220M</td><td>11.2%</td><td>Released /已发布</td></tr><tr><td>SenseVoice-Small</td><td>234M 10.5%</td><td>Released /已发布</td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr></table></body></html>"
+}

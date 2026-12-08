@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC5134617_013_00",
+  "engine": "paddleocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 6.299,
+  "pred_text": "Date\nMean\nStd.\nMAE\nAE ≤ 60 s\nAE ≤ 120 s\nAE ≤ 180 s\nAE ≤ 200 s\n11 August\n30.27\n177.30\n137.14\n32.99%\n49.48%\n71.13%\n76.29%\n12 August\n54.80\n167.90\n147.97\n19.59%\n45.36%\n64.95%\n74.23%\n71.13%\n13 August\n16.52\n189.23\n143.07\n28.87%\n51.55%\n69.07%\n14 August\n44.25\n175.83\n147.38\n23.71%\n45.36%\n67.01%\n70.10%\n15 August\n-66.91\n247.02\n197.20\n21.65%\n37.11%\n58.76%\n61.86%\n16 August\n40.12\n186.46\n142.63\n24.74%\n57.73%\n77.32%\n78.35%\n17 August\n16.53\n163.20\n133.65\n23.71%\n49.48%\n72.16%\n77.32%\n18 August\n58.41\n143.63\n123.12\n27.84%\n60.82%\n73.20%\n79.38%",
+  "pred_html": "<table><tr><td>Date</td><td>Mean</td><td>Std.</td><td>MAE</td><td>AE ≤ 60 s</td><td>AE ≤ 120 s</td><td>AE ≤ 180 s</td><td>AE ≤ 200 s</td><td>11 August</td><td>30.27</td><td>177.30</td><td>137.14</td></tr></table>"
+}

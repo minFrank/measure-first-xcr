@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_ultra_wide",
+  "engine": "rapid_table",
+  "teds": 0.8182,
+  "cer": 0.2262,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1.263,
+  "pred_text": "编号 W-0012 名称 规格 φ45×120 材质 铸铁 HT250 单重(g) 库存 单价(元) 供应商 轴承座 860 1,280 45.60 恒力精工 W-0013 连接轴 φ32×305 45#钢 1,420 640 88.20 中信机械 W-0014 密封圈 φ58×3.5 氟橡胶 18 12,500 2.35 华密橡塑 W-0015 齿轮 m2 z28 20CrMnTi 2,150 320 156.00 恒力精工",
+  "pred_html": "<html><body><table><tr><td rowspan=\"9\"></td><td colspan=\"8\"></td></tr><tr><td>编号 W-0012</td><td>名称</td><td>规格 φ45×120</td><td>材质 铸铁 HT250</td><td>单重(g)</td><td>库存</td><td>单价(元)</td><td>供应商</td></tr><tr><td></td><td>轴承座</td><td></td><td></td><td>860</td><td>1,280</td><td>45.60</td><td>恒力精工</td></tr><tr><td>W-0013</td><td>连接轴</td><td>φ32×305</td><td>45#钢</td><td>1,420</td><td>640</td><td>88.20</td><td>中信机械</td></tr><tr><td>W-0014</td><td>密封圈</td><td>φ58×3.5</td><td>氟橡胶</td><td>18</td><td>12,500</td><td>2.35</td><td>华密橡塑</td></tr><tr><td>W-0015</td><td>齿轮</td><td>m2 z28</td><td>20CrMnTi</td><td>2,150</td><td>320</td><td>156.00</td><td>恒力精工</td></tr></table></body></html>"
+}

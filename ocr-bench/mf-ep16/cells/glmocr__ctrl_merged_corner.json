@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_merged_corner",
+  "engine": "glmocr",
+  "text": "<table class=\"table table-bordered\"><thead><tr><th rowspan=\"2\" colspan=\"2\">区域</th><th colspan=\"3\">季度达成率</th></tr><tr><th>Q1</th><th>Q2</th><th>Q3</th></tr></thead><tbody><tr><td rowspan=\"2\">北方</td><td>北京</td><td>102%</td><td>98%</td><td>105%</td></tr><tr><td>天津</td><td>96%</td><td>101%</td><td>99%</td></tr><tr><td rowspan=\"2\">南方</td><td>上海</td><td>110%</td><td>108%</td><td>112%</td></tr><tr><td>广州</td><td>99%</td><td>97%</td><td>103%</td></tr></tbody></table>",
+  "confidence": 1.0,
+  "table_html": "<table class=\"table table-bordered\"><thead><tr><th rowspan=\"2\" colspan=\"2\">区域</th><th colspan=\"3\">季度达成率</th></tr><tr><th>Q1</th><th>Q2</th><th>Q3</th></tr></thead><tbody><tr><td rowspan=\"2\">北方</td><td>北京</td><td>102%</td><td>98%</td><td>105%</td></tr><tr><td>天津</td><td>96%</td><td>101%</td><td>99%</td></tr><tr><td rowspan=\"2\">南方</td><td>上海</td><td>110%</td><td>108%</td><td>112%</td></tr><tr><td>广州</td><td>99%</td><td>97%</td><td>103%</td></tr></tbody></table>",
+  "error_type": "",
+  "teds": 0.9818,
+  "cer": 0.0,
+  "excluded": false
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC5334698_008_02",
+  "engine": "paddleocr",
+  "teds": 0.4423,
+  "cer": 0.6236,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 4.71,
+  "pred_text": "Tools/Resources\n(%) of Experts Aware of the\nTools/Resources\nn\n(%)\n1. International Organization for Migration Publications (n = 30)\n22\n26\n(86.7)\n2. Health (Equity) Impact Assessment (n = 29)\n(79.3)\n3. WHO Essential Drug Program (n = 28)\n21\n(75.0)\n4. Evidence Based Migrant Health Guidelines (n = 29)\n19\n(69.0)\n6. Migrant Health Expert Opinion guidelines (n = 30)\n5. Community Health Mediators (n = 29)\n18\n(62.1)\n18\n(60.0)\n7. Machine translation for medical care (n = 29)\n15\n(51.7)\n8. Community Engagement Guidelines (n = 29)\n15\n(51.7)\n9. Migration Integration Policy Index (MIPEX) (n = 30)\n11\n(36.7)",
+  "pred_html": "<table><tr><td>Tools/Resources</td><td>(%) of Experts Aware of the</td><td>Tools/Resources</td><td>n</td><td>(%)</td><td>1. International Organization for Migration Publications (n = 30)</td><td>22</td><td>26</td><td>(86.7)</td><td>2. Health (Equity) Impact Assessment (n = 29)</td><td>(79.3)</td><td>3. WHO Essential Drug Program (n = 28)</td></tr></table>"
+}

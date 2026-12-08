@@ -1,0 +1,13 @@
+{
+  "sample_id": "pubtabnet_PMC5366109_003_00",
+  "engine": "hunyuanocr",
+  "text": "<table><tr><td></td><td></td><td>PPV (95% CI)</td><td>NPV (95% CI)</td><td>LR+(95% CI)</td><td>LR=(95% CI)</td></tr><tr><td rowspan=\"2\">Self-report VL (from CHIWOS)</td><td>Laboratory-confirmed VL (from BC-CfE)a</td><td></td><td></td><td></td><td></td></tr><tr><td>VL&lt;50 copies/mL</td><td>VL≥50 copies/mL</td><td></td><td></td><td></td></tr><tr><td>Undetectable (i.e. &lt;50 copies/mL)</td><td>267</td><td>18</td><td>93.7 (90.2–96.2)</td><td>80.4 (66.9–90.2)</td><td>3.2 (2.1–4.6)</td><td>0.05 (0.03–0.10)</td></tr><tr><td>Detectable (i.e. ≥50 copies/mLb)</td><td>10</td><td>41</td><td></td><td></td><td></td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<table><tr><td></td><td></td><td>PPV (95% CI)</td><td>NPV (95% CI)</td><td>LR+(95% CI)</td><td>LR=(95% CI)</td></tr><tr><td rowspan=\"2\">Self-report VL (from CHIWOS)</td><td>Laboratory-confirmed VL (from BC-CfE)a</td><td></td><td></td><td></td><td></td></tr><tr><td>VL&lt;50 copies/mL</td><td>VL≥50 copies/mL</td><td></td><td></td><td></td></tr><tr><td>Undetectable (i.e. &lt;50 copies/mL)</td><td>267</td><td>18</td><td>93.7 (90.2–96.2)</td><td>80.4 (66.9–90.2)</td><td>3.2 (2.1–4.6)</td><td>0.05 (0.03–0.10)</td></tr><tr><td>Detectable (i.e. ≥50 copies/mLb)</td><td>10</td><td>41</td><td></td><td></td><td></td></tr></table>",
+  "error_type": "",
+  "teds": 0.8448,
+  "cer": 0.5385,
+  "excluded": false,
+  "pred_html": "<table><tr><td></td><td></td><td>PPV (95% CI)</td><td>NPV (95% CI)</td><td>LR+(95% CI)</td><td>LR=(95% CI)</td></tr><tr><td rowspan=\"2\">Self-report VL (from CHIWOS)</td><td>Laboratory-confirmed VL (from BC-CfE)a</td><td></td><td></td><td></td><td></td></tr><tr><td>VL&lt;50 copies/mL</td><td>VL≥50 copies/mL</td><td></td><td></td><td></td></tr><tr><td>Undetectable (i.e. &lt;50 copies/mL)</td><td>267</td><td>18</td><td>93.7 (90.2–96.2)</td><td>80.4 (66.9–90.2)</td><td>3.2 (2.1–4.6)</td><td>0.05 (0.03–0.10)</td></tr><tr><td>Detectable (i.e. ≥50 copies/mLb)</td><td>10</td><td>41</td><td></td><td></td><td></td></tr></table>",
+  "pred_text": "<table><tr><td></td><td></td><td>PPV (95% CI)</td><td>NPV (95% CI)</td><td>LR+(95% CI)</td><td>LR=(95% CI)</td></tr><tr><td rowspan=\"2\">Self-report VL (from CHIWOS)</td><td>Laboratory-confirmed VL (from BC-CfE)a</td><td></td><td></td><td></td><td></td></tr><tr><td>VL&lt;50 copies/mL</td><td>VL≥50 copies/mL</td><td></td><td></td><td></td></tr><tr><td>Undetectable (i.e. &lt;50 copies/mL)</td><td>267</td><td>18</td><td>93.7 (90.2–96.2)</td><td>80.4 (66.9–90.2)</td><td>3.2 (2.1–4.6)</td><td>0.05 (0.03–0.10)</td></tr><tr><td>Detectable (i.e. ≥50 copies/mLb)</td><td>10</td><td>41</td><td></td><td></td><td></td></tr></table>"
+}

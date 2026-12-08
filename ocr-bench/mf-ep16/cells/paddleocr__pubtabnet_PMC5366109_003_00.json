@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC5366109_003_00",
+  "engine": "paddleocr",
+  "teds": 0.4348,
+  "cer": 0.8062,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1.892,
+  "pred_text": "PPV (95% CI)\nNPV (95% CI)\nLR+ (95% CI) LR– (95% CI)\nLaboratory-confirmed V. (from BC-CfE)a\nVL <50 copies/mL VL ≥50 copies/mL\nSelf-report VL (from CHIWOS)\nUndetectable (i.e. <50 copies/mL) 267\n18\n93.7 (90.2–96.2) 80.4 (66.9–90.2) 3.2 (2.1–4.6)\n0.05 (0.03-0.10)\nDetectable (ie ≥50 copies/mL)\n10\n41",
+  "pred_html": "<table><tr><td>PPV (95% CI)</td><td>NPV (95% CI)</td><td>LR+ (95% CI) LR– (95% CI)</td><td>Laboratory-confirmed V. (from BC-CfE)a</td><td>VL <50 copies/mL VL ≥50 copies/mL</td><td>Self-report VL (from CHIWOS)</td><td>Undetectable (i.e. <50 copies/mL) 267</td><td>18</td><td>93.7 (90.2–96.2) 80.4 (66.9–90.2) 3.2 (2.1–4.6)</td><td>0.05 (0.03-0.10)</td><td>Detectable (ie ≥50 copies/mL)</td><td>10</td></tr></table>"
+}

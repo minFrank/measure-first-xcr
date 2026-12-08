@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC2776013_007_01",
+  "engine": "paddleocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 5.353,
+  "pred_text": "SORLI ISOFORM\nBraak\nN\nMean ± SE\nP Value*\nTotal SORLI\n0-11\n20\n2.167 ± 0.150\n0.009\n88-V\n8\n1.507 ± 0.228\n0.031*\nVI\n29\n1.537 ± 0.140\n0.004*\nFL-SORLI\n0-11\n20\n2.121 ± 0.150\n0.008\nIm-V\n8\n1.470 ± 0.222\n0.031*\nVI\n29\n1.493 ± 0.138\n0.003*\nDelta-2-SORLI\n0-11\n20\n0.046 ± 0.003\n0.339\n88-V\n8\n0.037 ± 0.006\nVI\n29\n0.044 ± 0.003\nDelta-2-SORLI (%)\n0-11\n20\n2.26 ± 0.16\n0.002\nII-V\n8\n2.48 ± 0.15 0.454*\nVI\n29\n3.02 ± 0.14 0.001*",
+  "pred_html": "<table><tr><td>SORLI ISOFORM</td><td>Braak</td><td>N</td><td>Mean ± SE</td><td>P Value*</td><td>Total SORLI</td><td>0-11</td><td>20</td><td>2.167 ± 0.150</td><td>0.009</td><td>88-V</td><td>8</td></tr></table>"
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_empty_cells",
+  "engine": "deepseek_ocr",
+  "text": "<|ref|>table<|/ref|><|det|>[[12, 28, 308, 320]]<|/det|>\n<table><tr><td>季度</td><td>收入</td><td>支出</td></tr><tr><td>Q1</td><td>120</td><td></td></tr><tr><td>Q2</td><td></td><td>88</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<|ref|>table<|/ref|><|det|>[[12, 28, 308, 320]]<|/det|>\n<table><tr><td>季度</td><td>收入</td><td>支出</td></tr><tr><td>Q1</td><td>120</td><td></td></tr><tr><td>Q2</td><td></td><td>88</td></tr></table>",
+  "error_type": "",
+  "teds": 0.84,
+  "cer": 1.0,
+  "excluded": false
+}

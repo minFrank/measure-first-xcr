@@ -1,0 +1,13 @@
+{
+  "sample_id": "pubtabnet_PMC4776821_005_00",
+  "engine": "hunyuanocr",
+  "text": "<table><tr><td>Prior Experience</td><td>One</td><td>Two</td><td>Three or More</td><td>Total</td></tr><tr><td>High</td><td>5</td><td>6</td><td>2</td><td>13</td></tr><tr><td>Medium-High/Medium</td><td>4</td><td>8</td><td>5</td><td>17</td></tr><tr><td>Low/Very-Low</td><td>3</td><td>1</td><td>2</td><td>6</td></tr><tr><td>Total</td><td>12</td><td>15</td><td>9</td><td>36</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<table><tr><td>Prior Experience</td><td>One</td><td>Two</td><td>Three or More</td><td>Total</td></tr><tr><td>High</td><td>5</td><td>6</td><td>2</td><td>13</td></tr><tr><td>Medium-High/Medium</td><td>4</td><td>8</td><td>5</td><td>17</td></tr><tr><td>Low/Very-Low</td><td>3</td><td>1</td><td>2</td><td>6</td></tr><tr><td>Total</td><td>12</td><td>15</td><td>9</td><td>36</td></tr></table>",
+  "error_type": "",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "pred_html": "<table><tr><td>Prior Experience</td><td>One</td><td>Two</td><td>Three or More</td><td>Total</td></tr><tr><td>High</td><td>5</td><td>6</td><td>2</td><td>13</td></tr><tr><td>Medium-High/Medium</td><td>4</td><td>8</td><td>5</td><td>17</td></tr><tr><td>Low/Very-Low</td><td>3</td><td>1</td><td>2</td><td>6</td></tr><tr><td>Total</td><td>12</td><td>15</td><td>9</td><td>36</td></tr></table>",
+  "pred_text": "<table><tr><td>Prior Experience</td><td>One</td><td>Two</td><td>Three or More</td><td>Total</td></tr><tr><td>High</td><td>5</td><td>6</td><td>2</td><td>13</td></tr><tr><td>Medium-High/Medium</td><td>4</td><td>8</td><td>5</td><td>17</td></tr><tr><td>Low/Very-Low</td><td>3</td><td>1</td><td>2</td><td>6</td></tr><tr><td>Total</td><td>12</td><td>15</td><td>9</td><td>36</td></tr></table>"
+}

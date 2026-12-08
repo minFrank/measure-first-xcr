@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_numbers_mixed",
+  "engine": "glmocr",
+  "text": "<table class=\"table table-bordered\"><thead><tr><th>指标</th><th>本期</th><th>上期</th><th>变化</th></tr></thead><tbody><tr><td>营业收入（元）</td><td>1,286,450.00</td><td>1,104,320.00</td><td>+16.5%</td></tr><tr><td>毛利率</td><td>38.72%</td><td>41.05%</td><td>-2.33pp</td></tr><tr><td>净利率</td><td>12.48%</td><td>10.91%</td><td>+1.57pp</td></tr><tr><td>资产负债率</td><td>56.3%</td><td>61.8%</td><td>-5.5pp</td></tr><tr><td>每股收益</td><td>0.847</td><td>0.692</td><td>+22.4%</td></tr></tbody></table>",
+  "confidence": 1.0,
+  "table_html": "<table class=\"table table-bordered\"><thead><tr><th>指标</th><th>本期</th><th>上期</th><th>变化</th></tr></thead><tbody><tr><td>营业收入（元）</td><td>1,286,450.00</td><td>1,104,320.00</td><td>+16.5%</td></tr><tr><td>毛利率</td><td>38.72%</td><td>41.05%</td><td>-2.33pp</td></tr><tr><td>净利率</td><td>12.48%</td><td>10.91%</td><td>+1.57pp</td></tr><tr><td>资产负债率</td><td>56.3%</td><td>61.8%</td><td>-5.5pp</td></tr><tr><td>每股收益</td><td>0.847</td><td>0.692</td><td>+22.4%</td></tr></tbody></table>",
+  "error_type": "",
+  "teds": 0.9825,
+  "cer": 0.0,
+  "excluded": false
+}

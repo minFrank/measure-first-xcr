@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC6051025_001_00",
+  "engine": "paddleocr",
+  "teds": 0.3284,
+  "cer": 0.9236,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 7.589,
+  "pred_text": "ICD-9-CM procedural and diagnosis codes\n81.04\nProcedural codes\nDorsal and dorsolumbar fusion, anterior technique\n81.05\n81.06\nLumbar and lumbosacral fusion, anterior technique\nDorsal or dorsolumbar fusion, posterior technique\n81.07\nLumbar and lumbosacral fusion, lateral transverse\n81.08\nLumbar and lumbosacral fusion, posterior technique\nprocess technique\n81.34\nRefusion of dorsal and dorsolumbar spine, anterior\nRefusion of dorsal and dorsolumbar spine, posterior\ntechnique\n81.35\ntechnique\n81.36\nRefusion of lumbar and lumbosacral spine, anterior\nRefusion of lumbar and lumbosacral spine, lateral\ntechnique\n81.37\n81.38\nRefusion of lumbar and lumbosacral spine, posterior\ntechnique\n03.09\nPosterior lumbar decompression without fusion\nDiagnosis codes\n721.3\nLumbosacral spondylosis without myelopathy\n721.42\nLumbar region, spondylogenic compression of\nlumbar spinal cord\n722.1\n722.52\nLumbar intervertebral disc without myelopathy\nLumbar region, intervertebral disc disorder with\nLumbar or lumbosacral intervertebral disc\n722.73\nmyelopathy\n722.83\n722.93\nLumbar region, postlaminectomy syndrome\nLumbar region, other and unspecified disc disorder\n724.02\nLumbar region, spinal stenosis",
+  "pred_html": "<table><tr><td>ICD-9-CM procedural and diagnosis codes</td><td>81.04</td><td>Procedural codes</td><td>Dorsal and dorsolumbar fusion, anterior technique</td><td>81.05</td><td>81.06</td><td>Lumbar and lumbosacral fusion, anterior technique</td><td>Dorsal or dorsolumbar fusion, posterior technique</td><td>81.07</td><td>Lumbar and lumbosacral fusion, lateral transverse</td><td>81.08</td><td>Lumbar and lumbosacral fusion, posterior technique</td></tr></table>"
+}

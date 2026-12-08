@@ -1,0 +1,27 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:900px;background:#fff;font-family:"PingFang SC","Microsoft YaHei",sans-serif;position:relative}
+h2{font-size:19px;color:#0f172a;font-weight:700}
+.note{font-size:11.5px;color:#94a3b8;margin-top:3px}
+.wm{position:absolute;right:14px;bottom:8px;font-size:10px;color:#b6bdc9}
+
+body{padding:26px 30px}
+table{width:100%;border-collapse:separate;border-spacing:3px;margin-top:14px;font-size:13px}
+th{font-size:12px;color:#64748b;font-weight:600;padding:4px 2px}
+td{padding:9px 6px;border-radius:5px}
+.legend{display:flex;gap:6px;align-items:center;margin-top:12px;font-size:11px;color:#94a3b8}
+.sw{width:26px;height:10px;border-radius:2px}
+</style></head><body>
+<h2>七个引擎，五个场景：谁在哪一档</h2>
+<div class="note">TEDS 中位 · 越高越好 · 每格是该场景下该引擎的中位分数</div>
+<table>
+<tr><th style="text-align:left">引擎</th><th>论文</th><th>结构</th><th>形态</th><th>内容</th><th>中文</th></tr>
+<tr><td style="font-weight:600;color:#0f172a">PaddleOCR-VL</td><td style="background:#15803d;color:#fff;text-align:center;font-weight:600">0.930</td><td style="background:#4d9f5f;color:#fff;text-align:center;font-weight:600">0.864</td><td style="background:#15803d;color:#fff;text-align:center;font-weight:600">1.000</td><td style="background:#15803d;color:#fff;text-align:center;font-weight:600">0.915</td><td style="background:#15803d;color:#fff;text-align:center;font-weight:600">1.000</td></tr><tr><td style="font-weight:600;color:#0f172a">HunyuanOCR</td><td style="background:#15803d;color:#fff;text-align:center;font-weight:600">0.910</td><td style="background:#4d9f5f;color:#fff;text-align:center;font-weight:600">0.857</td><td style="background:#15803d;color:#fff;text-align:center;font-weight:600">1.000</td><td style="background:#15803d;color:#fff;text-align:center;font-weight:600">0.911</td><td style="background:#15803d;color:#fff;text-align:center;font-weight:600">1.000</td></tr><tr><td style="font-weight:600;color:#0f172a">DeepSeek-OCR</td><td style="background:#15803d;color:#fff;text-align:center;font-weight:600">0.906</td><td style="background:#4d9f5f;color:#fff;text-align:center;font-weight:600">0.814</td><td style="background:#4d9f5f;color:#fff;text-align:center;font-weight:600">0.853</td><td style="background:#4d9f5f;color:#fff;text-align:center;font-weight:600">0.843</td><td style="background:#15803d;color:#fff;text-align:center;font-weight:600">1.000</td></tr><tr><td style="font-weight:600;color:#0f172a">GLM-OCR</td><td style="background:#a3b56b;color:#fff;text-align:center;font-weight:600">0.779</td><td style="background:#15803d;color:#fff;text-align:center;font-weight:600">0.962</td><td style="background:#4d9f5f;color:#fff;text-align:center;font-weight:600">0.854</td><td style="background:#15803d;color:#fff;text-align:center;font-weight:600">0.974</td><td style="background:#15803d;color:#fff;text-align:center;font-weight:600">1.000</td></tr><tr><td style="font-weight:600;color:#0f172a">RapidTable</td><td style="background:#4d9f5f;color:#fff;text-align:center;font-weight:600">0.872</td><td style="background:#d0a24a;color:#fff;text-align:center;font-weight:600">0.677</td><td style="background:#c97a35;color:#fff;text-align:center;font-weight:600">0.481</td><td style="background:#c97a35;color:#fff;text-align:center;font-weight:600">0.574</td><td style="background:#15803d;color:#fff;text-align:center;font-weight:600">1.000</td></tr><tr><td style="font-weight:600;color:#0f172a">StructEqTable</td><td style="background:#c97a35;color:#fff;text-align:center;font-weight:600">0.495</td><td style="background:#a3b56b;color:#fff;text-align:center;font-weight:600">0.744</td><td style="background:#4d9f5f;color:#fff;text-align:center;font-weight:600">0.800</td><td style="background:#4d9f5f;color:#fff;text-align:center;font-weight:600">0.825</td><td style="background:#15803d;color:#fff;text-align:center;font-weight:600">1.000</td></tr><tr><td style="font-weight:600;color:#0f172a">PaddleOCR 3.x</td><td style="background:#b91c1c;color:#fff;text-align:center;font-weight:600">0.266</td><td style="background:#d0a24a;color:#fff;text-align:center;font-weight:600">0.643</td><td style="background:#4d9f5f;color:#fff;text-align:center;font-weight:600">0.883</td><td style="background:#c97a35;color:#fff;text-align:center;font-weight:600">0.554</td><td style="background:#15803d;color:#fff;text-align:center;font-weight:600">1.000</td></tr>
+</table>
+<div class="legend"><span>低</span>
+<span class="sw" style="background:#b91c1c"></span><span class="sw" style="background:#c97a35"></span>
+<span class="sw" style="background:#d0a24a"></span><span class="sw" style="background:#a3b56b"></span>
+<span class="sw" style="background:#4d9f5f"></span><span class="sw" style="background:#15803d"></span>
+<span>高</span><span style="margin-left:14px">· 中文表单 4 张全满分，无区分度</span></div>
+<div class="wm">公众号 · AI 积木师</div>
+</body></html>

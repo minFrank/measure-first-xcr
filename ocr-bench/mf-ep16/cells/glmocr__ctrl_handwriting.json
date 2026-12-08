@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_handwriting",
+  "engine": "glmocr",
+  "text": "<table class=\"table table-bordered\"><thead><tr><th>姓名</th><th>单位</th><th>电话</th><th>备注</th></tr></thead><tbody><tr><td>李建军</td><td>三车间</td><td>13805623177</td><td>夜班</td></tr><tr><td>王秀兰</td><td>质检部</td><td>13907218843</td><td></td></tr><tr><td>张海涛</td><td>二车间</td><td>15802336610</td><td>调岗</td></tr></tbody></table>",
+  "confidence": 1.0,
+  "table_html": "<table class=\"table table-bordered\"><thead><tr><th>姓名</th><th>单位</th><th>电话</th><th>备注</th></tr></thead><tbody><tr><td>李建军</td><td>三车间</td><td>13805623177</td><td>夜班</td></tr><tr><td>王秀兰</td><td>质检部</td><td>13907218843</td><td></td></tr><tr><td>张海涛</td><td>二车间</td><td>15802336610</td><td>调岗</td></tr></tbody></table>",
+  "error_type": "",
+  "teds": 0.9737,
+  "cer": 0.0,
+  "excluded": false
+}

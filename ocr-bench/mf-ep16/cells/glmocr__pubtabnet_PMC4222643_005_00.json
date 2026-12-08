@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC4222643_005_00",
+  "engine": "glmocr",
+  "text": "<table><thead><tr><th>Factor label</th><th>Mean (SD)</th><th>Median (IQR)</th><th>Cronbach&#x27;s α</th><th>No. of items</th></tr></thead><tbody><tr><td>1 Seeing Functions Interaction</td><td>1.4 (0.50)</td><td>1.2 (0.50)</td><td>0.86</td><td>6</td></tr><tr><td>2 Moving Around and Communication</td><td>1.2 (0.40)</td><td>1.0 (0.20)</td><td>0.85</td><td>5</td></tr><tr><td>3 Emotional Function</td><td>1.5 (0.51)</td><td>1.4 (0.40)</td><td>0.84</td><td>5</td></tr><tr><td>4 Walking Around Obstacles</td><td>1.3 (0.46)</td><td>1.0 (0.33)</td><td>0.81</td><td>3</td></tr><tr><td>5 Light</td><td>1.8 (0.66)</td><td>1.1 (0.00)</td><td>0.86</td><td>5</td></tr><tr><td>6 Seeing Functions Domestic &amp; social Life</td><td>1.6 (0.31)</td><td>1.0 (0.00)</td><td>0.78</td><td>4</td></tr><tr><td>7 Mobility</td><td>1.4 (0.47)</td><td>1.3 (0.67)</td><td>0.68</td><td>3</td></tr></tbody></table>",
+  "confidence": 1.0,
+  "table_html": "<table><thead><tr><th>Factor label</th><th>Mean (SD)</th><th>Median (IQR)</th><th>Cronbach&#x27;s α</th><th>No. of items</th></tr></thead><tbody><tr><td>1 Seeing Functions Interaction</td><td>1.4 (0.50)</td><td>1.2 (0.50)</td><td>0.86</td><td>6</td></tr><tr><td>2 Moving Around and Communication</td><td>1.2 (0.40)</td><td>1.0 (0.20)</td><td>0.85</td><td>5</td></tr><tr><td>3 Emotional Function</td><td>1.5 (0.51)</td><td>1.4 (0.40)</td><td>0.84</td><td>5</td></tr><tr><td>4 Walking Around Obstacles</td><td>1.3 (0.46)</td><td>1.0 (0.33)</td><td>0.81</td><td>3</td></tr><tr><td>5 Light</td><td>1.8 (0.66)</td><td>1.1 (0.00)</td><td>0.86</td><td>5</td></tr><tr><td>6 Seeing Functions Domestic &amp; social Life</td><td>1.6 (0.31)</td><td>1.0 (0.00)</td><td>0.78</td><td>4</td></tr><tr><td>7 Mobility</td><td>1.4 (0.47)</td><td>1.3 (0.67)</td><td>0.68</td><td>3</td></tr></tbody></table>",
+  "error_type": "",
+  "teds": 0.7716,
+  "cer": 0.1035,
+  "excluded": false
+}

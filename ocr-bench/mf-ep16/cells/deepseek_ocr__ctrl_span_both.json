@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_span_both",
+  "engine": "deepseek_ocr",
+  "text": "<|ref|>table<|/ref|><|det|>[[306, 44, 690, 435]]<|/det|>\n<table><tr><td rowspan=\"2\" colspan=\"2\">项目</td><td colspan=\"3\">计划</td><td colspan=\"2\">实际</td></tr><tr><td>数量</td><td>金额</td><td>数量</td><td>金额</td></tr><tr><td rowspan=\"2\">A类</td><td>Q1</td><td>120</td><td>36.0</td><td>118</td><td>35.4</td></tr><tr><td>Q2</td><td>135</td><td>40.5</td><td>140</td><td>42.0</td></tr><tr><td rowspan=\"2\">B类</td><td>Q1</td><td>80</td><td>24.0</td><td>76</td><td>22.8</td></tr><tr><td>Q2</td><td>90</td><td>27.0</td><td>93</td><td>27.9</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<|ref|>table<|/ref|><|det|>[[306, 44, 690, 435]]<|/det|>\n<table><tr><td rowspan=\"2\" colspan=\"2\">项目</td><td colspan=\"3\">计划</td><td colspan=\"2\">实际</td></tr><tr><td>数量</td><td>金额</td><td>数量</td><td>金额</td></tr><tr><td rowspan=\"2\">A类</td><td>Q1</td><td>120</td><td>36.0</td><td>118</td><td>35.4</td></tr><tr><td>Q2</td><td>135</td><td>40.5</td><td>140</td><td>42.0</td></tr><tr><td rowspan=\"2\">B类</td><td>Q1</td><td>80</td><td>24.0</td><td>76</td><td>22.8</td></tr><tr><td>Q2</td><td>90</td><td>27.0</td><td>93</td><td>27.9</td></tr></table>",
+  "error_type": "",
+  "teds": 0.8143,
+  "cer": 0.2544,
+  "excluded": false
+}

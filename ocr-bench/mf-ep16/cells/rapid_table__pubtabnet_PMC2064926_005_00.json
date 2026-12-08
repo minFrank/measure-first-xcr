@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC2064926_005_00",
+  "engine": "rapid_table",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1.897,
+  "pred_text": "Condiuon Realstic low category Oversstimators Underestimators Realstic high category QS 16 16.4 17.2 50.4 SQ 17.8 15.2 13.7 53.3",
+  "pred_html": "<html><body><table><tr><td>Condiuon</td><td>Realstic low category</td><td>Oversstimators</td><td>Underestimators</td><td>Realstic high category</td></tr><tr><td>QS</td><td>16</td><td>16.4</td><td>17.2</td><td>50.4</td></tr><tr><td>SQ</td><td>17.8</td><td>15.2</td><td>13.7</td><td>53.3</td></tr></table></body></html>"
+}

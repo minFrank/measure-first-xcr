@@ -1,0 +1,14 @@
+{
+  "scripts": {
+    "score": "D:\\work\\ocr-realtest\\scripts\\mf-ep16-score.py",
+    "adapters": "D:\\work\\ocr-realtest\\scripts\\mf-ep16-adapters.py",
+    "batch": "D:\\work\\ocr-realtest\\scripts\\mf-ep16-batch.py"
+  },
+  "exists": {
+    "score": true,
+    "adapters": true,
+    "batch": true
+  },
+  "scorer_importable": true,
+  "probe": "OK\n"
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_wide_5col",
+  "engine": "struct_eqtable",
+  "teds": 0.8767,
+  "cer": 1.2203,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 312.801,
+  "pred_text": "\\begin{tabular}{|c|c|c|c|c|}\n\\hline\n编号 & 名称 & 型号 & 数量 & 备注 \\\\\n\\hline\nA-01 & 路由器 & AX3000 & 15 & 已入库 \\\\\n\\hline\nA-02 & 交换机 & 24口 & 6 & 待质检 \\\\\n\\hline\n\\end{tabular}",
+  "pred_html": "<table><tr><td>\\begin{tabular}{|c|c|c|c|c|}\n\\hline\n编号</td><td>名称</td><td>型号</td><td>数量</td><td>备注</td></tr><tr><td>\\hline\nA-01</td><td>路由器</td><td>AX3000</td><td>15</td><td>已入库</td></tr><tr><td>\\hline\nA-02</td><td>交换机</td><td>24口</td><td>6</td><td>待质检</td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC5897438_004_00",
+  "engine": "rapid_table",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1.35,
+  "pred_text": "Primer name Primer sequence (5'-3') Tntirsf12a sense CCCCAGTACACACGGAAACAA Tntrsf12a antisense CTCCCTCCOCTCCAAACATTA IL6 sense GOOCADCAAGAACGATAGTCA IL6 antisense ACCAGCATCAGTCCCAAGAAG Col3at sense AGCGGCTGAGTTTTATGACG Col3a1 antisanse CAGGTGTAGAAGGCTGTGGG Pla2g2f sense TACGGCTGCTACTGCGGG Pla2g2f antisense GTAGACCCCAGCGGGACAT GAPDH sense TGGTGAAGCAGGCATCTGAG GAPDH antisense TGCTGTTGAAGTCGCAGGAG",
+  "pred_html": "<html><body><table><tr><td>Primer name</td><td>Primer sequence (5'-3')</td></tr><tr><td>Tntirsf12a sense</td><td>CCCCAGTACACACGGAAACAA</td></tr><tr><td>Tntrsf12a antisense</td><td>CTCCCTCCOCTCCAAACATTA</td></tr><tr><td>IL6 sense</td><td>GOOCADCAAGAACGATAGTCA</td></tr><tr><td>IL6 antisense</td><td>ACCAGCATCAGTCCCAAGAAG</td></tr><tr><td>Col3at sense</td><td>AGCGGCTGAGTTTTATGACG</td></tr><tr><td>Col3a1 antisanse</td><td>CAGGTGTAGAAGGCTGTGGG</td></tr><tr><td>Pla2g2f sense</td><td>TACGGCTGCTACTGCGGG</td></tr><tr><td>Pla2g2f antisense</td><td>GTAGACCCCAGCGGGACAT</td></tr><tr><td>GAPDH sense</td><td>TGGTGAAGCAGGCATCTGAG</td></tr><tr><td>GAPDH antisense</td><td>TGCTGTTGAAGTCGCAGGAG</td></tr></table></body></html>"
+}

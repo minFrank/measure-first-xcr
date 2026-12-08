@@ -1,0 +1,33 @@
+{
+  "target": 62,
+  "coverage": {
+    "paddleocr_vl": {
+      "have": 62,
+      "target": 62
+    },
+    "hunyuanocr": {
+      "have": 62,
+      "target": 62
+    },
+    "deepseek_ocr": {
+      "have": 62,
+      "target": 62
+    },
+    "glmocr": {
+      "have": 62,
+      "target": 62
+    },
+    "rapid_table": {
+      "have": 62,
+      "target": 62
+    },
+    "struct_eqtable": {
+      "have": 38,
+      "target": 62
+    },
+    "paddleocr": {
+      "have": 62,
+      "target": 62
+    }
+  }
+}

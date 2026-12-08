@@ -1,0 +1,35 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><style>
+*{margin:0;padding:0;box-sizing:border-box} body{width:900px;height:383px;background:#fff;font-family:"Microsoft YaHei",sans-serif}
+</style></head><body><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 383" width="900" height="383">
+<rect width="900" height="383" fill="#eef2f8"/>
+<g opacity="0.3" stroke="#aebdd2" stroke-width="1">
+<line x1="100" y1="0" x2="100" y2="383"/><line x1="200" y1="0" x2="200" y2="383"/><line x1="300" y1="0" x2="300" y2="383"/><line x1="400" y1="0" x2="400" y2="383"/><line x1="500" y1="0" x2="500" y2="383"/><line x1="600" y1="0" x2="600" y2="383"/><line x1="700" y1="0" x2="700" y2="383"/><line x1="800" y1="0" x2="800" y2="383"/>
+<line x1="0" y1="100" x2="900" y2="100"/><line x1="0" y1="200" x2="900" y2="200"/><line x1="0" y1="300" x2="900" y2="300"/></g>
+
+<!-- 主标题：单行 -->
+<text x="70" y="112" font-family="Microsoft YaHei" font-size="{{TITLE_SIZE}}" font-weight="700" fill="#0f172a">{{TITLE}}</text>
+
+<!-- 结论行（专题色） -->
+<text x="70" y="168" font-family="Microsoft YaHei" font-size="{{SUB_SIZE}}" font-weight="700" fill="{{COLOR}}">{{SUB}}</text>
+
+<!-- 引擎/对象全量：一行 -->
+<text x="70" y="208" font-family="Microsoft YaHei" font-size="16" fill="#64748b">{{LINE1}}</text>
+
+<!-- 样本说明 -->
+<text x="70" y="238" font-family="Microsoft YaHei" font-size="16" fill="#94a3b8">{{NOTE}}</text>
+
+<!-- 专题色分割线 -->
+<line x1="70" y1="330" x2="270" y2="330" stroke="{{COLOR}}" stroke-width="5" stroke-linecap="round"/>
+
+<!-- 品牌卡（左下，SVG 扫描框 icon = 先测） -->
+<g transform="translate(70,268)">
+  <g transform="translate(0,4) scale(0.42)" fill="none" stroke="{{COLOR}}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="10,92 34,60 52,72 90,10"/><polyline points="68,10 90,10 90,32"/></g>
+  <text x="56" y="24" font-size="24" font-weight="700" fill="#0f172a" letter-spacing="1">码上趋势</text>
+  <text x="56" y="45" font-size="11.5" fill="#64748b" letter-spacing="0.5">每周开源趋势 · L1-L4 四层</text>
+</g>
+
+<defs><linearGradient id="sbc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{{COLOR}}" stop-opacity="0"/><stop offset="0.5" stop-color="{{COLOR}}"/><stop offset="1" stop-color="{{COLOR}}" stop-opacity="0"/></linearGradient></defs>
+<rect x="560" y="180" width="340" height="6" fill="url(#sbc)"/>
+<text x="884" y="368" text-anchor="end" font-size="11" fill="#a8b0bd" letter-spacing="0.6">公众号 · AI 积木师</text>
+</svg></body></html>

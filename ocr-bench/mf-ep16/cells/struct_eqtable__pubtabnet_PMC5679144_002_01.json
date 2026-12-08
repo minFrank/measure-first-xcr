@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC5679144_002_01",
+  "engine": "struct_eqtable",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 801.191,
+  "pred_text": "\\begin{tabular}{llll}\n\\hline\nClinical presentation and physical signs & Rate \\\\\n\\hline\nAbnormal vaginal bleeding & 90.1\\% \\\\\nAbdominal pain & 19.4\\% \\\\\nNausea/vomiting & 15.2\\% \\\\\nAmenorrhea without symptoms & 8.6\\% \\\\\nAbdominal distension & 2.0\\% \\\\\nFatigue & 2.0\\% \\\\\nDizzy & 2.0\\% \\\\\nSyncope & 1.0\\% \\\\\nPreechampsia & 0.9\\% \\\\\nTaxemia/hyperthyroidism/vcaogakupathy & 0\\% \\\\\n\\hline\n\\end{tabular}",
+  "pred_html": "<table><tr><td>\\begin{tabular}{llll}\n\\hline\nClinical presentation and physical signs</td><td>Rate</td></tr><tr><td>\\hline\nAbnormal vaginal bleeding</td><td>90.1\\%</td></tr><tr><td>Abdominal pain</td><td>19.4\\%</td></tr><tr><td>Nausea/vomiting</td><td>15.2\\%</td></tr><tr><td>Amenorrhea without symptoms</td><td>8.6\\%</td></tr><tr><td>Abdominal distension</td><td>2.0\\%</td></tr><tr><td>Fatigue</td><td>2.0\\%</td></tr><tr><td>Dizzy</td><td>2.0\\%</td></tr><tr><td>Syncope</td><td>1.0\\%</td></tr><tr><td>Preechampsia</td><td>0.9\\%</td></tr><tr><td>Taxemia/hyperthyroidism/vcaogakupathy</td><td>0\\%</td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}

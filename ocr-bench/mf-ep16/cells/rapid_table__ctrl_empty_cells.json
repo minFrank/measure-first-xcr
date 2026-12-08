@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_empty_cells",
+  "engine": "rapid_table",
+  "teds": 0.5753,
+  "cer": 1.1154,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 0.942,
+  "pred_text": "季度 收入 支出 Q1 120 Q2 88",
+  "pred_html": "<html><body><table><tr><td>季度</td><td>收入</td><td>支出</td><td rowspan=\"6\"></td></tr><tr><td>Q1</td><td>120</td><td></td></tr><tr><td>Q2</td><td></td><td>88</td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table></body></html>"
+}

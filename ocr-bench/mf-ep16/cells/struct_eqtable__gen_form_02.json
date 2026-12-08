@@ -1,0 +1,11 @@
+{
+  "sample_id": "gen_form_02",
+  "engine": "struct_eqtable",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 793.336,
+  "pred_text": "\\begin{tabular}{|l|l|l|l|}\n\\hline\n\\multicolumn{4}{|c|}{\\textbf{设备登记表（样例583）}} \\\\ \\hline\n设备名称 & 规格型号 & 数量 & 保管人（样例681） \\\\ \\hline\n扫描仪 & SK-993 & 7459 & 周敏 \\\\ \\hline\n打印机 & PR-873 & 4495 & 李伟 \\\\ \\hline\n\\end{tabular}\n```",
+  "pred_html": "<table><tr><td>\\begin{tabular}{|l|l|l|l|}\n\\hline\n\\multicolumn{4}{|c|}{设备登记表（样例583）}</td></tr><tr><td>\\hline\n设备名称</td><td>规格型号</td><td>数量</td><td>保管人（样例681）</td></tr><tr><td>\\hline\n扫描仪</td><td>SK-993</td><td>7459</td><td>周敏</td></tr><tr><td>\\hline\n打印机</td><td>PR-873</td><td>4495</td><td>李伟</td></tr><tr><td>\\hline\n\\end{tabular}\n```</td></tr></table>"
+}

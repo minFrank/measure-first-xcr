@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC5769428_004_00",
+  "engine": "rapid_table",
+  "teds": 0.8333,
+  "cer": 0.4703,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 0.854,
+  "pred_text": "Item descriptions n (n%) Have you been verbally abused in your work place in the past 12 months? Yes 312 (52.7) No 280 (47.3) Have you been sexually harassed in your workplace in the past 12 months? sax 72 (12.2) No 580280 (81 Have you been physically abused in your workplace in the past 12 months? Yes (06) E5 No 539 (91.0) How concermed are you about violence (min = 1, max = 5, mean = 3.05, SD = 1.51) Number of years in nursing (min = 1, max = 40, mean = 7.38, (E56-05",
+  "pred_html": "<html><body><table><tr><td>Item descriptions</td><td>n (n%)</td></tr><tr><td colspan=\"2\">Have you been verbally abused in your work place in the past 12</td></tr><tr><td>months? Yes</td><td>312 (52.7)</td></tr><tr><td>No</td><td>280 (47.3)</td></tr><tr><td colspan=\"2\">Have you been sexually harassed in your workplace in the past 12 months?</td></tr><tr><td>sax</td><td>72 (12.2)</td></tr><tr><td>No</td><td>580280 (81</td></tr><tr><td colspan=\"2\">Have you been physically abused in your workplace in the past 12 months?</td></tr><tr><td>Yes</td><td>(06) E5</td></tr><tr><td>No</td><td>539 (91.0)</td></tr><tr><td colspan=\"2\">How concermed are you about violence (min = 1, max = 5, mean = 3.05, SD = 1.51)</td></tr><tr><td>Number of years in nursing (min = 1, max = 40, mean = 7.38, (E56-05</td><td></td></tr></table></body></html>"
+}

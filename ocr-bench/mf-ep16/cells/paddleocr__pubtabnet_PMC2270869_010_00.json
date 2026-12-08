@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC2270869_010_00",
+  "engine": "paddleocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 5.805,
+  "pred_text": "Patient\nAge/Sex\nMonths since\nTreatment*\nViral Load\nCD4 T-cells\n(cells/μl)\nNumber of\nclones\nemergence of\nTime to\ndiagnosis\n(log1n)\nclones (days)\n1\n35/M\n17\nnone\n5.52\n276\n9\n18-26\n2\n38/M\n26\nnone\n6.67\n7\n3TC ddl LPV x\n9\n11-20\n34\n6.32\n18\n16\n11-20\n3\n41/M\n210\nnone\n6.22\n151\n38/M\n114\n3TC SQV/RTV\n5.43\n11\n12\n16\n20-36\n4\n14-27\n5\n40/M\n139\n3TC ddl TDF\n5.33\nTPV/RTV APV\n8\n8\n10-21",
+  "pred_html": "<table><tr><td>Patient</td><td>Age/Sex</td><td>Months since</td><td>Treatment*</td><td>Viral Load</td><td>CD4 T-cells</td><td>(cells/μl)</td><td>Number of</td><td>clones</td><td>emergence of</td><td>Time to</td><td>diagnosis</td></tr></table>"
+}

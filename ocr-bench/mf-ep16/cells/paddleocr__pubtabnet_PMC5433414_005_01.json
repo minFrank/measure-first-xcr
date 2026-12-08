@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC5433414_005_01",
+  "engine": "paddleocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 6.428,
+  "pred_text": "Frequency\nPercent\nCumulative percent\nPlants\nPrunus africana\n5\n9.8\n9.8\nLippia kituiensis\n7\n13.7\n23.5\nSolanum aculeastrum\n10\n19.6\n43.1\nSyzygium cordatum\n9\n17.6\n60.8\nSpinacia oleracea\n11\n21.6\n82.4\nOcimum lamiifolium\n9\n17.6\n100\nTotal\n51\n100\nBioactive compounds\nSaponins\n8\n15.7\n15.7\nFlavonoids\nTannins\n9\n17.6\n33.3\n11\n21.6\n54.9\nAlkaloids\n10\n1.96\n74.5\nGlycosides\n8\n15.7\n90.2\nTerpenoids and steroids\n5\n9.8\n100\nTotal\n51\n100\nFormulation\nOrganic\n31\n60.8\n60.8\nAqueous\n20\n39.2\n100\nTotal\n51\n100",
+  "pred_html": "<table><tr><td>Frequency</td><td>Percent</td><td>Cumulative percent</td><td>Plants</td><td>Prunus africana</td><td>5</td><td>9.8</td><td>9.8</td><td>Lippia kituiensis</td><td>7</td><td>13.7</td><td>23.5</td></tr></table>"
+}

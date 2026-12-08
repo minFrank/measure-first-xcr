@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC4312593_002_00",
+  "engine": "paddleocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 8.188,
+  "pred_text": "Characteristics\nNumber and % of contraceptive\nNumber and % of contraceptive\nintenders (n = 496)\nUnadjusted odds\nratio (95% CI)\np-value\nnon-intenders (n = 248)\nAge\n16-20\n54 (22%)\n71 (14%)\nReference\n21-25\n112 (45%)\n217 (44%)\n0.68 (0.45-1.03)\n0.071\n26-30\n59 (24%)\n159 (32%)\n0.49 (0.31-0.78)\n0.002\n31-40\n23 (9%)\n49 (10%)\n0.62 (0.34-1.13)\n0.12\nNo of previous births\n0\n100 (40%)\n157 (32%)\nReference\n1\n68 (27%)\n111 (22%)\n0.96 (0.65-1.42)\n0.846\n2\n42 (17%)\n101 (20%)\n0.65 (0.42-1.01)\n0.057\n>=3\n38 (15%)\n127 (26%)\n0.47 (0.30-0.73)\n0.001\nKnowledge of contraception\nOne or more methods\n136 (55%)\n378 (76%)\nReference\nNo knowledge\n112 (45%)\n118 (24%)\n2.63 (1.91-3.65)\n<0.001\nOpposition by family member\nYoursef (No)\n221 (89%)\n495 (99%)\nReference\nYourself (Yes)\n27 (11%)\n1 (0.2%)\n60.47 (8.17-447.84)\n<0.001\nHusband (No)\n115 (46%)\n467 (94%)\nReference\nHusband (Yes)\n133 (54%)\n29 (6%)\n18.62 (11.87-29.22)\n<0.001\nMother-in-law (No)\n222 (90%)\n481 (97%)\nReference\nMother-in-law (Yes)\n26 (10%)\n15 (3%)\n3.75 (1.95-7.23)\n<0.001\nMother (No)\n244 (98%)\n490 (99%)\nReference\nMother (Yes)\n4 (2%)\n6 (1%)\n1.34 (0.37-4.79)\n0.654",
+  "pred_html": "<table><tr><td>Characteristics</td><td>Number and % of contraceptive</td><td>Number and % of contraceptive</td><td>intenders (n = 496)</td><td>Unadjusted odds</td><td>ratio (95% CI)</td><td>p-value</td><td>non-intenders (n = 248)</td><td>Age</td><td>16-20</td><td>54 (22%)</td><td>71 (14%)</td></tr></table>"
+}

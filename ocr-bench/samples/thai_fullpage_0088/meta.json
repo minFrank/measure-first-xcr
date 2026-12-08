@@ -16,7 +16,9 @@
  "license": "ThaiOCRBench（scb10x · CC BY-SA 4.0）",
  "license_evidence": "HF cardData.license: cc-by-sa-4.0（2026-11-28 api/datasets 核）",
  "publishable": true,
- "episode_refs": [],
+ "episode_refs": [
+  "ep15"
+ ],
  "tag_basis": {
   "pipeline": "import"
  },

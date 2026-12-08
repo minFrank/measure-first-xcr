@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC5679144_002_01",
+  "engine": "rapid_table",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1.144,
+  "pred_text": "Clinical presentation and physical signs Rate Abnorrnal vaginal bleeding 90.1% Abdominal pain 19.4% Nausea/vomiting 15.2% Amenorrhea without symptoms 8.6% Abdominal distension 2.0% Fatigue 2.0% Dizzy 2.0% Syncope 1.0% Preeclampsia 0.9% Toxemia/hyperthyroidism/coagulopathy 0%",
+  "pred_html": "<html><body><table><tr><td>Clinical presentation and physical signs</td><td>Rate</td></tr><tr><td>Abnorrnal vaginal bleeding</td><td>90.1%</td></tr><tr><td>Abdominal pain</td><td>19.4%</td></tr><tr><td>Nausea/vomiting</td><td>15.2%</td></tr><tr><td>Amenorrhea without symptoms</td><td>8.6%</td></tr><tr><td>Abdominal distension</td><td>2.0%</td></tr><tr><td>Fatigue</td><td>2.0%</td></tr><tr><td>Dizzy</td><td>2.0%</td></tr><tr><td>Syncope</td><td>1.0%</td></tr><tr><td>Preeclampsia</td><td>0.9%</td></tr><tr><td>Toxemia/hyperthyroidism/coagulopathy</td><td>0%</td></tr></table></body></html>"
+}

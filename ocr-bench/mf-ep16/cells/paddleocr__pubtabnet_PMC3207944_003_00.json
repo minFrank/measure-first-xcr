@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3207944_003_00",
+  "engine": "paddleocr",
+  "teds": 0.0761,
+  "cer": 0.9396,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 12.983,
+  "pred_text": "Characteristics\nMen\n(N = 252)\n(N = 55)\nWomen\n(N = 307)\nTotal\nNo.\n%\nNo. %\nNo.\n%\nAlive: completed 5-year follow up\n180\n71.4\n42\n13.7\n222\n72.3\nRefusal\n9\n36\n0\n0\n9\n2.9\nOut migrated\n9\n3.6\n2\n0.65\n11\n3.6\nVagrant\n6\n24\n1\n0.32\n2.3\nUntraceable\n0.4\n0\n0\n03\nDeceased\n34\n13.5\n4\n7.3\n38\n12.4\nInfection: malaria, TB.\n15\n44.1\n3\n75\n18\n474\nSevere malnutrition\n5\n14.7\n0\n0\n5\n13.2\nSuicide\n4\n11.8\n0\n0\n4\n10.5\nHit by Car\n29\n1\n25\n2\n5.3\nOther natural causes\n6\n15.8 0\n6\n159\nUnkriown\n3\n7.9\n3\n7.9\nRelation with mental illness\nCaused\n9\n26.5\n0\n0\n9\n237\nRelated\n11\n324\n25\n12\n31.6\nIndependent\n9\n26.5\n2\n50\n11\n28.9\nUndetermined\n14.7\n25\n6\n15.8\nPlace of death\nHome\n27 79.4 3\n30\n78.9\nHealth facility\n2 5.9 1\nOther places\n3\n79\n5 14.7 0\n5\n13.2\nGAF score around death\n< 60\n27 79.4\n50\n29\n76.3\n≥ 60\n2\n5.9\n1\n25\n3\n7.9\nunknown\n14.7\n25\n6\n15.8\nMSE around death\nRemission\n2\n5.9\n0\n0\n2\n5.3\nPartial remission\n7\n20.6\n25\n8\n21.0\nIn episode\n23\n67.6\n75\n26\n68.4\nUndetermined\n2\n590\n0\n2\n5.3",
+  "pred_html": "<table><tr><td>Characteristics</td><td>Men</td><td>(N = 252)</td><td>(N = 55)</td><td>Women</td><td>(N = 307)</td><td>Total</td><td>No.</td><td>%</td><td>No. %</td><td>No.</td><td>%</td></tr></table>"
+}

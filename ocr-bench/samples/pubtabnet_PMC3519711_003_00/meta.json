@@ -12,7 +12,9 @@
  "source_detail": "https://huggingface.co/datasets/docling-project/PubTabNet_OTSL rows API（split=train, offset=7）",
  "license": "CDLA-Sharing-1.0",
  "license_evidence": "ocr-bench/sources/evidence/cdla-sharing-1-0.html + pubtabnet_hf_card.md（2026-11-28 存证）",
- "episode_refs": [],
+ "episode_refs": [
+  "ep15"
+ ],
  "tag_basis": {
   "pipeline": "import"
  },

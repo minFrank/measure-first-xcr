@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3897948_007_00",
+  "engine": "glmocr",
+  "text": "<table><thead><tr><th>A</th><th></th><th></th><th></th></tr></thead><tbody><tr><td>Learning data set</td><td>CRS &gt; 6.8 (n)</td><td>CRS &le; 6.8 (n)</td><td>% correct classified</td></tr><tr><td>CRD (n = 16)</td><td>14</td><td>2</td><td>87.50</td></tr><tr><td>no CRD (n = 87)</td><td>22</td><td>65</td><td>74.71</td></tr><tr><td>overall</td><td></td><td></td><td>76.70</td></tr><tr><th>B</th><td></td><td></td><td></td></tr><tr><td>Test data set</td><td>CRS &gt; 6.8 (n)</td><td>CRS &le; 6.8 (n)</td><td>% correct classified</td></tr><tr><td>CRD (n = 15)</td><td>13</td><td>2</td><td>86.67</td></tr><tr><td>no CRD (n = 20)</td><td>3</td><td>17</td><td>85.00</td></tr><tr><td>overall</td><td></td><td></td><td>85.71</td></tr></tbody></table>",
+  "confidence": 1.0,
+  "table_html": "<table><thead><tr><th>A</th><th></th><th></th><th></th></tr></thead><tbody><tr><td>Learning data set</td><td>CRS &gt; 6.8 (n)</td><td>CRS &le; 6.8 (n)</td><td>% correct classified</td></tr><tr><td>CRD (n = 16)</td><td>14</td><td>2</td><td>87.50</td></tr><tr><td>no CRD (n = 87)</td><td>22</td><td>65</td><td>74.71</td></tr><tr><td>overall</td><td></td><td></td><td>76.70</td></tr><tr><th>B</th><td></td><td></td><td></td></tr><tr><td>Test data set</td><td>CRS &gt; 6.8 (n)</td><td>CRS &le; 6.8 (n)</td><td>% correct classified</td></tr><tr><td>CRD (n = 15)</td><td>13</td><td>2</td><td>86.67</td></tr><tr><td>no CRD (n = 20)</td><td>3</td><td>17</td><td>85.00</td></tr><tr><td>overall</td><td></td><td></td><td>85.71</td></tr></tbody></table>",
+  "error_type": "",
+  "teds": 0.8571,
+  "cer": 0.081,
+  "excluded": false
+}

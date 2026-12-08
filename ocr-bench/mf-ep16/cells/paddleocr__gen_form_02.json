@@ -1,0 +1,11 @@
+{
+  "sample_id": "gen_form_02",
+  "engine": "paddleocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 3.885,
+  "pred_text": "设备登记表（样例 583）\n设备名称\n规格型号\n数量\n保管人（样例 681）\n扫描仪\nSK-993\n7459\n周敏\n打印机\nPR-873\n4495\n李伟",
+  "pred_html": "<table><tr><td>设备登记表（样例 583）</td><td>设备名称</td><td>规格型号</td><td>数量</td><td>保管人（样例 681）</td><td>扫描仪</td><td>SK-993</td><td>7459</td><td>周敏</td><td>打印机</td><td>PR-873</td><td>4495</td></tr></table>"
+}

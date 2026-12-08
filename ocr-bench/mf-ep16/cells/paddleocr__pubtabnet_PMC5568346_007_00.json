@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC5568346_007_00",
+  "engine": "paddleocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 3.203,
+  "pred_text": "Center- West\nNortheast\nNorth\nSoutheast\nSouth\nBrazil\nMunicipalities classified as ECS Hotspots (% of Brazil)\n143 (2.57)\n26 (0.47)\n33 (0.59)\n321(5.77)\n66(1.19)\n589(10.58)\nPopulation potentially benefited in hotspot areas\n2,047,828\n575,112\n226,881\n4,681,838\n1,048,436\n8,580,095",
+  "pred_html": "<table><tr><td>Center- West</td><td>Northeast</td><td>North</td><td>Southeast</td><td>South</td><td>Brazil</td><td>Municipalities classified as ECS Hotspots (% of Brazil)</td><td>143 (2.57)</td><td>26 (0.47)</td><td>33 (0.59)</td><td>321(5.77)</td><td>66(1.19)</td></tr></table>"
+}

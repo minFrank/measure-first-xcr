@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC2311275_003_00",
+  "engine": "rapid_table",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1.902,
+  "pred_text": "Genetic regulators TFs Sigma factors Others Total Metabolic effector 40 0 19 65 Effector related to metabolism (ion, PTS component) 8 0 0 8 No effector 2 9 2 13 Putative metabolic effector 8 0 0 8 Unknown effector 7 0 0 7 Total 65 9 21 95",
+  "pred_html": "<html><body><table><tr><td>Genetic regulators</td><td>TFs</td><td>Sigma factors</td><td>Others</td><td>Total</td></tr><tr><td>Metabolic effector</td><td>40</td><td>0</td><td>19</td><td>65</td></tr><tr><td>Effector related to metabolism (ion, PTS component)</td><td>8</td><td>0</td><td>0</td><td>8</td></tr><tr><td>No effector</td><td>2</td><td>9</td><td>2</td><td>13</td></tr><tr><td>Putative metabolic effector</td><td>8</td><td>0</td><td>0</td><td>8</td></tr><tr><td>Unknown effector</td><td>7</td><td>0</td><td>0</td><td>7</td></tr><tr><td>Total</td><td>65</td><td>9</td><td>21</td><td>95</td></tr></table></body></html>"
+}

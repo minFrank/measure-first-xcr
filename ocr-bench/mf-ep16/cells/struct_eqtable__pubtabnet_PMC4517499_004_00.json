@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC4517499_004_00",
+  "engine": "struct_eqtable",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 559.384,
+  "pred_text": "\\begin{tabular}{lllllll}\n\\hline\nType of delay & Mean & SD & Median & iQR & Min & Max \\\\ \\hline\nPatient delay & 553 & 400 & 59 & 5-123 & 5 & 198 \\\\ \\hline\nHealthcare services delay & 765 & 912 & 45 & 38-128 & 0 & 371 \\\\ \\hline\nTotal diagnostic delay & 1314 & 943 & 104 & 17-187 & 14 & 401 \\\\ \\hline\n\\end{tabular}",
+  "pred_html": "<table><tr><td>\\begin{tabular}{lllllll}\n\\hline\nType of delay</td><td>Mean</td><td>SD</td><td>Median</td><td>iQR</td><td>Min</td><td>Max</td></tr><tr><td>\\hline\nPatient delay</td><td>553</td><td>400</td><td>59</td><td>5-123</td><td>5</td><td>198</td></tr><tr><td>\\hline\nHealthcare services delay</td><td>765</td><td>912</td><td>45</td><td>38-128</td><td>0</td><td>371</td></tr><tr><td>\\hline\nTotal diagnostic delay</td><td>1314</td><td>943</td><td>104</td><td>17-187</td><td>14</td><td>401</td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}

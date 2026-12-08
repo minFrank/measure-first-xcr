@@ -1,0 +1,73 @@
+Outcome expectancy 1ststage
+Independent variable
+Nulliparous n = 609
+Multiparous n = 801
+n (%)
+r
+p-value
+n (%)
+r
+p-value
+Age
+602 (99)
+.05
+.25
+773 (97)
+.03
+.37
+Education
+599 (98)
+.06
+.14
+773 (97)
+.02
+.66
+Childbirth knowledge
+595 (98)
+.09*
+.03
+773 (97)
+.09*
+.01
+History miscarriage
+602 (99)
+.07
+.09
+774 (97)
+.02
+.66
+Supportive partner
+594 (98)
+.07
+.11
+765 (96)
+.10**
+.01
+Preferred birth
+594 (98)
+.10*
+.01
+760 (95)
+.10**
+.01
+Pain 2nd trimester
+601 (99)
+.10*
+.01
+772 (96)
+.05
+.14
+WDEQ
+597 (98)
+.37**
+<.001
+764 (95)
+.36**
+<.001
+EPDS
+602 (99)
+.14**
+.001
+774 (97)
+.15**
+<.001

@@ -1,0 +1,10 @@
+{
+  "sample_id": "pubtabnet_PMC4573298_004_00",
+  "scene": "table",
+  "source": "PubTabNet_OTSL",
+  "has_merge": true,
+  "cells": 128,
+  "cols": 5,
+  "license": "CDLA-Sharing-1.0",
+  "note": "2026-12-06 重抓：GT 用 html_restored 重建为真 HTML（修判分失效）"
+}

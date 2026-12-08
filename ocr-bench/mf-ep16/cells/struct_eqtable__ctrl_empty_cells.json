@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_empty_cells",
+  "engine": "struct_eqtable",
+  "teds": 0.7755,
+  "cer": 2.6538,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 310.386,
+  "pred_text": "\\begin{tabular}{|l|l|l|l|l|}\n\\hline\n季度 & 收入 & 支出 \\\\\n\\hline\nQ1 & 120 &  &  & \\\\\nQ2 &  & 88 &  & \\\\\n\\hline\n\\end{tabular}",
+  "pred_html": "<table><tr><td>\\begin{tabular}{|l|l|l|l|l|}\n\\hline\n季度</td><td>收入</td><td>支出</td></tr><tr><td>\\hline\nQ1</td><td>120</td><td></td><td></td><td></td></tr><tr><td>Q2</td><td></td><td>88</td><td></td><td></td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}

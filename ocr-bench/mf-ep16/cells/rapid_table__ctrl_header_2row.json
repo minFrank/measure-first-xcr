@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_header_2row",
+  "engine": "rapid_table",
+  "teds": 0.3551,
+  "cer": 1.4865,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1.044,
+  "pred_text": "一季度 二季度 计划 实际 计划 实际 100 98 120 125",
+  "pred_html": "<html><body><table><tr><td colspan=\"2\">一季度</td><td colspan=\"2\">二季度</td><td></td><td colspan=\"2\"></td></tr><tr><td>计划</td><td>实际</td><td></td><td>计划</td><td>实际</td><td></td></tr><tr><td>100</td><td>98</td><td></td><td>120</td><td>125</td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td></tr></table></body></html>"
+}

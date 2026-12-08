@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_nested_header",
+  "engine": "glmocr",
+  "text": "<table class=\"table table-bordered\"><thead><tr><th rowspan=\"2\">地区</th><th colspan=\"2\">上半年</th><th colspan=\"2\">下半年</th></tr><tr><th>营收</th><th>利润</th><th>营收</th><th>利润</th></tr></thead><tbody><tr><td>华东</td><td>820</td><td>210</td><td>900</td><td>240</td></tr></tbody></table>",
+  "confidence": 1.0,
+  "table_html": "<table class=\"table table-bordered\"><thead><tr><th rowspan=\"2\">地区</th><th colspan=\"2\">上半年</th><th colspan=\"2\">下半年</th></tr><tr><th>营收</th><th>利润</th><th>营收</th><th>利润</th></tr></thead><tbody><tr><td>华东</td><td>820</td><td>210</td><td>900</td><td>240</td></tr></tbody></table>",
+  "error_type": "",
+  "teds": 0.9667,
+  "cer": 0.0,
+  "excluded": false
+}

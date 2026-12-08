@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3216462_005_00",
+  "engine": "paddleocr",
+  "teds": 0.1706,
+  "cer": 0.8497,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 5.753,
+  "pred_text": "Presence of Anopheles larvae\nAnopheles larval density\nOR\n95% CI\np-value\nIRR\n95% CI\np-value\n2 273 observations\n< 0.0001\n852 observations\n< 0.0001\nWater temperature\n< 30℃\n> = 30℃\n1.15\n102 - 1.30 0.026\npH\n< 8\n1\n1\n> = 8\n1.79\n1.35 - 2.37 < 0.0001\n1.31\n1.15 - 1.49 < 0.0001\nPresence of larvivorous fisher\nNo\nYes\n0.52\n0.34 - 0.83 0.006\n0.70\n0.55 - 0.89 0.003\nSeason\nDry (Nov to Jun)\n1\n1\nWet (Jul to Oct)\n2.94\n2.20 - 3.92 < 0.0001\n1.35\n1.15 - 1.59 < 0.0001\nSurface vegetation\n(%)\n< 20%\n1\n> = 20%\n2.34\n167 - 3.29 < 0.0001\nPersistence of water collection\nPermanent\nTemporary\n721\n3.83-13.58\n< 0.0001\nWater collection located in highly urbanized area\nNo\n1\n0.05\n0.02 - 0.19\n< 0.0001",
+  "pred_html": "<table><tr><td>Presence of Anopheles larvae</td><td>Anopheles larval density</td><td>OR</td><td>95% CI</td><td>p-value</td><td>IRR</td><td>95% CI</td><td>p-value</td><td>2 273 observations</td><td>< 0.0001</td><td>852 observations</td><td>< 0.0001</td></tr></table>"
+}

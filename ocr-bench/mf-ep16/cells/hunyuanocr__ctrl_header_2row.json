@@ -1,0 +1,13 @@
+{
+  "sample_id": "ctrl_header_2row",
+  "engine": "hunyuanocr",
+  "text": "<table><tr><td colspan=\"2\">一季度</td><td colspan=\"2\">二季度</td></tr><tr><td>计划</td><td>实际</td><td>计划</td><td>实际</td></tr><tr><td>100</td><td>98</td><td>120</td><td>125</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<table><tr><td colspan=\"2\">一季度</td><td colspan=\"2\">二季度</td></tr><tr><td>计划</td><td>实际</td><td>计划</td><td>实际</td></tr><tr><td>100</td><td>98</td><td>120</td><td>125</td></tr></table>",
+  "error_type": "",
+  "teds": 0.76,
+  "cer": 0.0,
+  "excluded": false,
+  "pred_html": "<table><tr><td colspan=\"2\">一季度</td><td colspan=\"2\">二季度</td></tr><tr><td>计划</td><td>实际</td><td>计划</td><td>实际</td></tr><tr><td>100</td><td>98</td><td>120</td><td>125</td></tr></table>",
+  "pred_text": "<table><tr><td colspan=\"2\">一季度</td><td colspan=\"2\">二季度</td></tr><tr><td>计划</td><td>实际</td><td>计划</td><td>实际</td></tr><tr><td>100</td><td>98</td><td>120</td><td>125</td></tr></table>"
+}

@@ -1,0 +1,13 @@
+{
+  "sample_id": "ctrl_nested_header",
+  "engine": "hunyuanocr",
+  "text": "<table><tr><td rowspan=\"2\">地区</td><td colspan=\"2\">上半年</td><td colspan=\"2\">下半年</td></tr><tr><td>营收</td><td>利润</td><td>营收</td><td>利润</td></tr><tr><td>华东</td><td>820</td><td>210</td><td>900</td><td>240</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<table><tr><td rowspan=\"2\">地区</td><td colspan=\"2\">上半年</td><td colspan=\"2\">下半年</td></tr><tr><td>营收</td><td>利润</td><td>营收</td><td>利润</td></tr><tr><td>华东</td><td>820</td><td>210</td><td>900</td><td>240</td></tr></table>",
+  "error_type": "",
+  "teds": 0.7586,
+  "cer": 0.0,
+  "excluded": false,
+  "pred_html": "<table><tr><td rowspan=\"2\">地区</td><td colspan=\"2\">上半年</td><td colspan=\"2\">下半年</td></tr><tr><td>营收</td><td>利润</td><td>营收</td><td>利润</td></tr><tr><td>华东</td><td>820</td><td>210</td><td>900</td><td>240</td></tr></table>",
+  "pred_text": "<table><tr><td rowspan=\"2\">地区</td><td colspan=\"2\">上半年</td><td colspan=\"2\">下半年</td></tr><tr><td>营收</td><td>利润</td><td>营收</td><td>利润</td></tr><tr><td>华东</td><td>820</td><td>210</td><td>900</td><td>240</td></tr></table>"
+}

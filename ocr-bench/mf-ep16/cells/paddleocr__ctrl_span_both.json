@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_span_both",
+  "engine": "paddleocr",
+  "teds": 0.3871,
+  "cer": 0.6754,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 4.124,
+  "pred_text": "计划\n实际\n项目\n数量\n金额\n数量\n金额\nQ1\n120\n36.0\n118\n35.4\nA类\nQ2\n135\n40.5\n140\n42.0\nQ1\n80\n24.0\n76\n22.8\nB类\nQ2\n90\n27.0\n93\n27.9",
+  "pred_html": "<table><tr><td>计划</td><td>实际</td><td>项目</td><td>数量</td><td>金额</td><td>数量</td><td>金额</td><td>Q1</td><td>120</td><td>36.0</td><td>118</td><td>35.4</td></tr></table>"
+}

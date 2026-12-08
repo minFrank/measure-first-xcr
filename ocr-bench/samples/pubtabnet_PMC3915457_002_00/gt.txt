@@ -1,0 +1,22 @@
+Grade
+Adverse event
+0
+1
+2
+3
+4
+5
+Neuropathy-sensory
+Normal
+Asymptomatic;loss of deeptendon reflexes orparesthesia(includingtingling) but notinterfering withfunction
+Sensoryalteration orparesthesia(includingtingling),interferingwith functionbut notinterferingwith ADL
+Sensoryalteration orparesthesiainterferingwith ADL
+Disabling
+Death
+In this study
+33(64%)
+9(17.6%)
+7(13.7%)
+2(3.9%)
+0
+0

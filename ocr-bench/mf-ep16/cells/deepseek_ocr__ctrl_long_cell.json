@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_long_cell",
+  "engine": "deepseek_ocr",
+  "text": "<|ref|>table<|/ref|><|det|>[[8, 20, 856, 225]]<|/det|>\n<table><tr><td>项目</td><td>说明</td></tr><tr><td>数据迁移</td><td>将历史文档批量转换为结构化表格数据并入库，支持断点续传与异常重试机制。</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<|ref|>table<|/ref|><|det|>[[8, 20, 856, 225]]<|/det|>\n<table><tr><td>项目</td><td>说明</td></tr><tr><td>数据迁移</td><td>将历史文档批量转换为结构化表格数据并入库，支持断点续传与异常重试机制。</td></tr></table>",
+  "error_type": "",
+  "teds": 0.75,
+  "cer": 0.5208,
+  "excluded": false
+}

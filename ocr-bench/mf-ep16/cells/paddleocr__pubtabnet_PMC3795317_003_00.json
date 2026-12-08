@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3795317_003_00",
+  "engine": "paddleocr",
+  "teds": 0.5253,
+  "cer": 0.6264,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 2.573,
+  "pred_text": "Index\nControl\nP-407, 24 h\nP-407, 5 days\nLIVER\nCathepsin 8\n0.66±0.052\n0.93±0.127**\n0.88±0.134**\nCathepsin L\n0.41±0.011\n0.66±0.059**\n0.57±0.004**\nCathepsin D\n0.04±0.002\n0.05±0.004*\n0.05±0.007\nHEART\nCathepsin B\n0.06±0.009\n0.11±0.011\n0.20±0.024**\n0.16±0.018\nCathepsin L\n0.08±0.007**\n0.06±0.003\nCathepsin D\n0.02±0.010\n0.08±0.020**\n0.19±0.030***",
+  "pred_html": "<table><tr><td>Index</td><td>Control</td><td>P-407, 24 h</td><td>P-407, 5 days</td><td>LIVER</td><td>Cathepsin 8</td><td>0.66±0.052</td><td>0.93±0.127**</td><td>0.88±0.134**</td><td>Cathepsin L</td><td>0.41±0.011</td><td>0.66±0.059**</td></tr></table>"
+}

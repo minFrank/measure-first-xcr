@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_numbers_mixed",
+  "engine": "rapid_table",
+  "teds": 0.7706,
+  "cer": 0.0629,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 0.875,
+  "pred_text": "指标 本期 上期 变化 营业收入（元） 1,286,450.00 1,104,320.00 +16.5% 毛利率 38.72% 41.05% -2.33pp 净利率 12.48% 10.91% +1.57pp 资产负债率 56.3% 61.8% -5.5pp 每股收益 0.847 0.692 +22.4%",
+  "pred_html": "<html><body><table><tr><td rowspan=\"7\"></td><td colspan=\"4\">指标 本期 上期 变化</td></tr><tr><td>营业收入（元） 1,286,450.00</td><td>1,104,320.00</td><td>+16.5%</td><td></td></tr><tr><td>毛利率</td><td>38.72%</td><td>41.05%</td><td>-2.33pp</td></tr><tr><td>净利率 12.48%</td><td>10.91%</td><td>+1.57pp</td><td></td></tr><tr><td>资产负债率</td><td>56.3%</td><td>61.8%</td><td>-5.5pp</td></tr><tr><td>每股收益</td><td>0.847</td><td>0.692</td><td>+22.4%</td></tr><tr><td colspan=\"4\"></td></tr></table></body></html>"
+}

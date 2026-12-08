@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_skewed_photo",
+  "engine": "deepseek_ocr",
+  "text": "<|ref|>table<|/ref|><|det|>[[320, 37, 680, 323]]<|/det|>\n<table><tr><td>日期</td><td>客户</td><td>金额</td><td>状态</td></tr><tr><td>2026-03-02</td><td>恒达建材</td><td>8,650.00</td><td>已结算</td></tr><tr><td>2026-03-05</td><td>明远物流</td><td>12,300.00</td><td>待结算</td></tr><tr><td>2026-03-09</td><td>华信电子</td><td>5,880.50</td><td>已结算</td></tr><tr><td>2026-03-14</td><td>中泰机械</td><td>9,420.00</td><td>已结算</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<|ref|>table<|/ref|><|det|>[[320, 37, 680, 323]]<|/det|>\n<table><tr><td>日期</td><td>客户</td><td>金额</td><td>状态</td></tr><tr><td>2026-03-02</td><td>恒达建材</td><td>8,650.00</td><td>已结算</td></tr><tr><td>2026-03-05</td><td>明远物流</td><td>12,300.00</td><td>待结算</td></tr><tr><td>2026-03-09</td><td>华信电子</td><td>5,880.50</td><td>已结算</td></tr><tr><td>2026-03-14</td><td>中泰机械</td><td>9,420.00</td><td>已结算</td></tr></table>",
+  "error_type": "",
+  "teds": 0.8431,
+  "cer": 0.203,
+  "excluded": false
+}

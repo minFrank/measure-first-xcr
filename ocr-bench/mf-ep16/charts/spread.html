@@ -1,0 +1,71 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:900px;background:#fff;font-family:"PingFang SC","Microsoft YaHei",sans-serif;position:relative}
+h2{font-size:19px;color:#0f172a;font-weight:700}
+.note{font-size:11.5px;color:#94a3b8;margin-top:3px}
+.wm{position:absolute;right:14px;bottom:8px;font-size:10px;color:#b6bdc9}
+
+body{padding:26px 30px 34px}
+</style></head><body>
+<h2>分数稳不稳，看这条区间</h2>
+<div class="note">浅色 = 最低到最高 · 蓝色块 = 中间 50% 的样本 · 黑线 = 中位</div>
+<div style="margin-top:22px"><div style="display:flex;align-items:center;margin-bottom:16px">
+  <div style="width:130px;font-size:13px;font-weight:600;color:#0f172a">PaddleOCR-VL</div>
+  <div style="flex:1;position:relative;height:26px;background:#f1f5f9;border-radius:5px">
+    <div style="position:absolute;left:17.4%;width:82.6%;top:9px;height:8px;background:#dbeafe;border-radius:4px"></div>
+    <div style="position:absolute;left:86.3%;width:13.1%;top:5px;height:16px;background:#3b82f6;opacity:.55;border-radius:4px"></div>
+    <div style="position:absolute;left:93.0%;top:2px;width:3px;height:22px;background:#0f172a;border-radius:2px"></div>
+  </div>
+  <div style="width:74px;text-align:right;font-size:12px;color:#475569"><b>0.930</b><br><span style="font-size:10px;color:#94a3b8">P25 0.86</span></div>
+</div><div style="display:flex;align-items:center;margin-bottom:16px">
+  <div style="width:130px;font-size:13px;font-weight:600;color:#0f172a">HunyuanOCR</div>
+  <div style="flex:1;position:relative;height:26px;background:#f1f5f9;border-radius:5px">
+    <div style="position:absolute;left:23.3%;width:76.7%;top:9px;height:8px;background:#dbeafe;border-radius:4px"></div>
+    <div style="position:absolute;left:84.3%;width:15.3%;top:5px;height:16px;background:#3b82f6;opacity:.55;border-radius:4px"></div>
+    <div style="position:absolute;left:91.9%;top:2px;width:3px;height:22px;background:#0f172a;border-radius:2px"></div>
+  </div>
+  <div style="width:74px;text-align:right;font-size:12px;color:#475569"><b>0.919</b><br><span style="font-size:10px;color:#94a3b8">P25 0.84</span></div>
+</div><div style="display:flex;align-items:center;margin-bottom:16px">
+  <div style="width:130px;font-size:13px;font-weight:600;color:#0f172a">DeepSeek-OCR</div>
+  <div style="flex:1;position:relative;height:26px;background:#f1f5f9;border-radius:5px">
+    <div style="position:absolute;left:7.3%;width:92.7%;top:9px;height:8px;background:#dbeafe;border-radius:4px"></div>
+    <div style="position:absolute;left:79.8%;width:13.4%;top:5px;height:16px;background:#3b82f6;opacity:.55;border-radius:4px"></div>
+    <div style="position:absolute;left:86.7%;top:2px;width:3px;height:22px;background:#0f172a;border-radius:2px"></div>
+  </div>
+  <div style="width:74px;text-align:right;font-size:12px;color:#475569"><b>0.867</b><br><span style="font-size:10px;color:#94a3b8">P25 0.80</span></div>
+</div><div style="display:flex;align-items:center;margin-bottom:16px">
+  <div style="width:130px;font-size:13px;font-weight:600;color:#0f172a">GLM-OCR</div>
+  <div style="flex:1;position:relative;height:26px;background:#f1f5f9;border-radius:5px">
+    <div style="position:absolute;left:22.8%;width:77.2%;top:9px;height:8px;background:#dbeafe;border-radius:4px"></div>
+    <div style="position:absolute;left:76.1%;width:20.6%;top:5px;height:16px;background:#3b82f6;opacity:.55;border-radius:4px"></div>
+    <div style="position:absolute;left:84.0%;top:2px;width:3px;height:22px;background:#0f172a;border-radius:2px"></div>
+  </div>
+  <div style="width:74px;text-align:right;font-size:12px;color:#475569"><b>0.840</b><br><span style="font-size:10px;color:#94a3b8">P25 0.76</span></div>
+</div><div style="display:flex;align-items:center;margin-bottom:16px">
+  <div style="width:130px;font-size:13px;font-weight:600;color:#0f172a">RapidTable</div>
+  <div style="flex:1;position:relative;height:26px;background:#f1f5f9;border-radius:5px">
+    <div style="position:absolute;left:21.8%;width:78.2%;top:9px;height:8px;background:#dbeafe;border-radius:4px"></div>
+    <div style="position:absolute;left:56.5%;width:35.8%;top:5px;height:16px;background:#3b82f6;opacity:.55;border-radius:4px"></div>
+    <div style="position:absolute;left:81.8%;top:2px;width:3px;height:22px;background:#0f172a;border-radius:2px"></div>
+  </div>
+  <div style="width:74px;text-align:right;font-size:12px;color:#475569"><b>0.818</b><br><span style="font-size:10px;color:#94a3b8">P25 0.56</span></div>
+</div><div style="display:flex;align-items:center;margin-bottom:16px">
+  <div style="width:130px;font-size:13px;font-weight:600;color:#0f172a">StructEqTable</div>
+  <div style="flex:1;position:relative;height:26px;background:#f1f5f9;border-radius:5px">
+    <div style="position:absolute;left:0.6%;width:99.4%;top:9px;height:8px;background:#dbeafe;border-radius:4px"></div>
+    <div style="position:absolute;left:32.2%;width:51.9%;top:5px;height:16px;background:#3b82f6;opacity:.55;border-radius:4px"></div>
+    <div style="position:absolute;left:73.5%;top:2px;width:3px;height:22px;background:#0f172a;border-radius:2px"></div>
+  </div>
+  <div style="width:74px;text-align:right;font-size:12px;color:#475569"><b>0.735</b><br><span style="font-size:10px;color:#94a3b8">P25 0.32</span></div>
+</div><div style="display:flex;align-items:center;margin-bottom:16px">
+  <div style="width:130px;font-size:13px;font-weight:600;color:#0f172a">PaddleOCR 3.x</div>
+  <div style="flex:1;position:relative;height:26px;background:#f1f5f9;border-radius:5px">
+    <div style="position:absolute;left:7.6%;width:92.4%;top:9px;height:8px;background:#dbeafe;border-radius:4px"></div>
+    <div style="position:absolute;left:25.1%;width:46.9%;top:5px;height:16px;background:#3b82f6;opacity:.55;border-radius:4px"></div>
+    <div style="position:absolute;left:43.0%;top:2px;width:3px;height:22px;background:#0f172a;border-radius:2px"></div>
+  </div>
+  <div style="width:74px;text-align:right;font-size:12px;color:#475569"><b>0.430</b><br><span style="font-size:10px;color:#94a3b8">P25 0.25</span></div>
+</div></div>
+<div class="note" style="margin-top:6px">宽区间 = 同一引擎在不同表上表现差异大；PaddleOCR-VL / Hunyuan / DeepSeek 的中间 50% 都落在 0.79 以上，RapidTable 只有 0.57 起</div>
+<div class="wm">公众号 · AI 积木师</div>
+</body></html>

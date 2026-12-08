@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC5897438_004_00",
+  "engine": "struct_eqtable",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 332.782,
+  "pred_text": "\\begin{tabular}{llll}\n\\hline\n\\textbf{Primer name} & \\textbf{Primer sequence} ($5'3$) \\\\\n\\hline\nTnfrf12a\\_sense & CCGCAGTACGAGGAAACAA \\\\\nTnfrf12a\\_antisense & CTCCTCTCTCTCTCAAATTAA \\\\\nIL5\\_sense & GGCACAAAGAGAGGATGCA \\\\\nIL6\\_antisense & ACGCAGCATGAGGATGAGG \\\\\nCo3at\\_sense & ACGCAGGCTGAGTTATGAGG \\\\\nCo3at\\_antisense & CAGGTTGAGAGGATGCGG \\\\\nPla2g2f\\_sense & TACGCGGTTGCTGCGG \\\\\nPla2g2f\\_antisense & GTGAGCAGGCGGCGGATG \\\\\nGAPDH\\_sense & TGTGTAAGGCGGATGATG \\\\\nGAPDH\\_antisense & TGTGTTGAGGATGCGGATG \\\\\n\\hline\n\\end{tabular}\n",
+  "pred_html": "<table><tr><td>\\begin{tabular}{llll}\n\\hline\nPrimer name</td><td>Primer sequence ($5'3$)</td></tr><tr><td>\\hline\nTnfrf12a\\_sense</td><td>CCGCAGTACGAGGAAACAA</td></tr><tr><td>Tnfrf12a\\_antisense</td><td>CTCCTCTCTCTCTCAAATTAA</td></tr><tr><td>IL5\\_sense</td><td>GGCACAAAGAGAGGATGCA</td></tr><tr><td>IL6\\_antisense</td><td>ACGCAGCATGAGGATGAGG</td></tr><tr><td>Co3at\\_sense</td><td>ACGCAGGCTGAGTTATGAGG</td></tr><tr><td>Co3at\\_antisense</td><td>CAGGTTGAGAGGATGCGG</td></tr><tr><td>Pla2g2f\\_sense</td><td>TACGCGGTTGCTGCGG</td></tr><tr><td>Pla2g2f\\_antisense</td><td>GTGAGCAGGCGGCGGATG</td></tr><tr><td>GAPDH\\_sense</td><td>TGTGTAAGGCGGATGATG</td></tr><tr><td>GAPDH\\_antisense</td><td>TGTGTTGAGGATGCGGATG</td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_colspan",
+  "engine": "deepseek_ocr",
+  "text": "<|ref|>table<|/ref|><|det|>[[12, 20, 310, 320]]<|/det|>\n<table><tr><td colspan=\"3\">设备清单</td></tr><tr><td>名称</td><td>数量</td><td>单价</td></tr><tr><td>扫描仪</td><td>2</td><td>1,800</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<|ref|>table<|/ref|><|det|>[[12, 20, 310, 320]]<|/det|>\n<table><tr><td colspan=\"3\">设备清单</td></tr><tr><td>名称</td><td>数量</td><td>单价</td></tr><tr><td>扫描仪</td><td>2</td><td>1,800</td></tr></table>",
+  "error_type": "",
+  "teds": 0.8261,
+  "cer": 0.9286,
+  "excluded": false
+}

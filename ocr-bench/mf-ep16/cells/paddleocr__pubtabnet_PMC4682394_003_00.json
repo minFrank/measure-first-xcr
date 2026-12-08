@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC4682394_003_00",
+  "engine": "paddleocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 8.8,
+  "pred_text": "Presenting complaints\n(% of total sample n = 259288)\nN\n*Pulse\n*BP\n· T℃\n*GCS\n*RR\n*SpO2}\nN (% of each presenting complaints)\nFever\n31554 (12.2)\n9964 (31.6)\n9645 (30.6)\n12528 (39.7)\n1170 (3.7)\n3797 (12.0)\n1288 (4.1)\nInjury (non-head/face/neck)\n29695 (11.4)\n2767 (9.3)\n3200 (10.8)\n2583 (8.7)\n441 (1.5)\n2267 (7.6)\n1437 (4.8)\nAbdominal pain\n23170 (8.9)\n5886 (25.4)\n5986 (25.8)\n4516 (19.5))\n311 (1.3)\n1520 (6.6)\n732 (3.2)\nChest pain\n20130 (7.8)\n8630 (42.9)\n9076 (45.1)\n7008 (34.8)\n1371 (6.8)\n5157 (25.6)\n1409 (7.0)\nInjury (Head/face/neck)\n13309 (5.0)\n1769 (13.3)\n2064 (15.5)\n1669 (12.5)\n394 (3.0)\n1418 (10.7)\n852 (6.4)\nVomiting\n10629 (4.1)\n3135 (29.5)\n3372 (31.7)\n2508 (23.6)\n211.(2.0)\n1098 (10.3)\n606 (5.7)\nHeadache\n9516 (3.7)\n3267 (34.3)\n3706 (38.9)\n2779 (29.2)\n286 (3.0)\n887 (9.3)\n1436 (16.8)\n271 (2.8)\nShortness of breath\n8548 (3.3)\n2711 (31.7)\n3087 (36.1)\n1936 (22.6)\n219 (2.6)\n611 (7.2)\nBack pain\n8239 (3.2)\n1557 (18.9)\n1597 (19.4)\n1392 (16.9)\n39 (0.5)\n368 (45)\n169 (2.1)\nDiarrhea\n5954 (2.3)\n1835 (30.8)\n1916 (32.2)\n1588 (26.7)\n108 (1.8)\n608 (10.2)\n244 (4.1)\nTotal\n160744\n41521 (25.8)\n43649 (27.8)\n38507\n(24.0)\n4550\n(28)\n18556\n7619\n(62.0)\n(11.5)\n(4.7)",
+  "pred_html": "<table><tr><td>Presenting complaints</td><td>(% of total sample n = 259288)</td><td>N</td><td>*Pulse</td><td>*BP</td><td>· T℃</td><td>*GCS</td><td>*RR</td><td>*SpO2}</td><td>N (% of each presenting complaints)</td><td>Fever</td><td>31554 (12.2)</td></tr></table>"
+}

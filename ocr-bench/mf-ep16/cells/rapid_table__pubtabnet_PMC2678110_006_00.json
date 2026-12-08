@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC2678110_006_00",
+  "engine": "rapid_table",
+  "teds": 0.9317,
+  "cer": 0.0767,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1.186,
+  "pred_text": "a) Cyclophilin b) 18S rRNA c) total RNA PPARy CYP19 PPARy CYP19 PPARy CYP19 By sample number (n = 12/placenta) Between 1% 8% 36% 46% 26% 37% Within 99% 92% 64% 54% 74% 63% By quadrant (n = 4/placenta) Between 9% 14% 53% 67% 50% 66% Within 91% 86% 47% 33% 50% 34% By region (n = 2/placenta) Between 0% 43% 81% 84% 49% 77% Within 100% 57% %61 16% 51% 23%",
+  "pred_html": "<html><body><table><tr><td></td><td>a) Cyclophilin</td><td>b) 18S rRNA</td><td></td><td>c) total RNA</td><td></td></tr><tr><td></td><td>PPARy CYP19</td><td>PPARy</td><td>CYP19</td><td>PPARy</td><td>CYP19</td></tr><tr><td colspan=\"6\">By sample number (n = 12/placenta)</td></tr><tr><td>Between</td><td>1%</td><td>8%</td><td>36%</td><td>46%</td><td>26%</td><td>37%</td></tr><tr><td>Within</td><td>99%</td><td>92%</td><td>64%</td><td>54%</td><td>74%</td><td>63%</td></tr><tr><td colspan=\"7\">By quadrant (n = 4/placenta)</td></tr><tr><td>Between</td><td>9%</td><td>14%</td><td>53%</td><td>67%</td><td>50%</td><td>66%</td></tr><tr><td>Within</td><td>91%</td><td>86%</td><td>47%</td><td>33%</td><td>50%</td><td>34%</td></tr><tr><td colspan=\"7\">By region (n = 2/placenta)</td></tr><tr><td>Between</td><td>0%</td><td>43%</td><td>81%</td><td>84%</td><td>49%</td><td>77%</td></tr><tr><td>Within</td><td>100%</td><td>57%</td><td>%61</td><td>16%</td><td>51%</td><td>23%</td></tr></table></body></html>"
+}

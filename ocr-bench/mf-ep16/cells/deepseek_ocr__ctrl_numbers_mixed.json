@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_numbers_mixed",
+  "engine": "deepseek_ocr",
+  "text": "<|ref|>table<|/ref|><|det|>[[250, 40, 747, 437]]<|/det|>\n<table><tr><td>指标</td><td>本期</td><td>上期</td><td>变化</td></tr><tr><td>营业收入(元)</td><td>1,286,450.00</td><td>1,104,320.00</td><td>+16.5%</td></tr><tr><td>毛利率</td><td>38.72%</td><td>41.05%</td><td>-2.33pp</td></tr><tr><td>净利率</td><td>12.48%</td><td>10.91%</td><td>+1.57pp</td></tr><tr><td>资产负债率</td><td>56.3%</td><td>61.8%</td><td>-5.5pp</td></tr><tr><td>每股收益</td><td>0.847</td><td>0.692</td><td>+22.4%</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<|ref|>table<|/ref|><|det|>[[250, 40, 747, 437]]<|/det|>\n<table><tr><td>指标</td><td>本期</td><td>上期</td><td>变化</td></tr><tr><td>营业收入(元)</td><td>1,286,450.00</td><td>1,104,320.00</td><td>+16.5%</td></tr><tr><td>毛利率</td><td>38.72%</td><td>41.05%</td><td>-2.33pp</td></tr><tr><td>净利率</td><td>12.48%</td><td>10.91%</td><td>+1.57pp</td></tr><tr><td>资产负债率</td><td>56.3%</td><td>61.8%</td><td>-5.5pp</td></tr><tr><td>每股收益</td><td>0.847</td><td>0.692</td><td>+22.4%</td></tr></table>",
+  "error_type": "",
+  "teds": 0.85,
+  "cer": 0.1824,
+  "excluded": false
+}

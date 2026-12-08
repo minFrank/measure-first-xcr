@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_empty_header",
+  "engine": "glmocr",
+  "text": "<table class=\"table table-bordered\"><thead><tr><th></th><th></th><th>产量</th><th>合格率</th></tr></thead><tbody><tr><td>一号线</td><td>白班</td><td>1,240</td><td>98.6%</td></tr><tr><td></td><td>夜班</td><td>1,105</td><td>97.2%</td></tr><tr><td>二号线</td><td>白班</td><td>980</td><td>99.1%</td></tr><tr><td></td><td>夜班</td><td>912</td><td>98.4%</td></tr></tbody></table>",
+  "confidence": 1.0,
+  "table_html": "<table class=\"table table-bordered\"><thead><tr><th></th><th></th><th>产量</th><th>合格率</th></tr></thead><tbody><tr><td>一号线</td><td>白班</td><td>1,240</td><td>98.6%</td></tr><tr><td></td><td>夜班</td><td>1,105</td><td>97.2%</td></tr><tr><td>二号线</td><td>白班</td><td>980</td><td>99.1%</td></tr><tr><td></td><td>夜班</td><td>912</td><td>98.4%</td></tr></tbody></table>",
+  "error_type": "",
+  "teds": 0.8409,
+  "cer": 0.0,
+  "excluded": false
+}

@@ -1,0 +1,41 @@
+ICD-9-CM procedural and diagnosis codes
+Procedural codes
+81.04
+Dorsal and dorsolumbar fusion, anterior technique
+81.05
+Dorsal or dorsolumbar fusion, posterior technique
+81.06
+Lumbar and lumbosacral fusion, anterior technique
+81.07
+Lumbar and lumbosacral fusion, lateral transverse process technique
+81.08
+Lumbar and lumbosacral fusion, posterior technique
+81.34
+Refusion of dorsal and dorsolumbar spine, anterior technique
+81.35
+Refusion of dorsal and dorsolumbar spine, posterior technique
+81.36
+Refusion of lumbar and lumbosacral spine, anterior technique
+81.37
+Refusion of lumbar and lumbosacral spine, lateral transverse process technique
+81.38
+Refusion of lumbar and lumbosacral spine, posterior technique
+03.09
+Posterior lumbar decompression without fusion
+Diagnosis codes
+721.3
+Lumbosacral spondylosis without myelopathy
+721.42
+Lumbar region, spondylogenic compression of lumbar spinal cord
+722.1
+Lumbar intervertebral disc without myelopathy
+722.52
+Lumbar or lumbosacral intervertebral disc
+722.73
+Lumbar region, intervertebral disc disorder with myelopathy
+722.83
+Lumbar region, postlaminectomy syndrome
+722.93
+Lumbar region, other and unspecified disc disorder
+724.02
+Lumbar region, spinal stenosis

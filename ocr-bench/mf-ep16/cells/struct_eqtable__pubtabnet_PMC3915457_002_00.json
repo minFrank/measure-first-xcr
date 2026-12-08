@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3915457_002_00",
+  "engine": "struct_eqtable",
+  "teds": 0.1429,
+  "cer": 0.9974,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 2982.005,
+  "pred_text": "\\",
+  "pred_html": "<table><tr><td>\\</td></tr></table>"
+}

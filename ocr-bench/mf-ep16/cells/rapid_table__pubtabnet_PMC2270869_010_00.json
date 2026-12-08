@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC2270869_010_00",
+  "engine": "rapid_table",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 2.048,
+  "pred_text": "Patleent Age/Sex Months since diagnosis Treatment\" Viral Load (logis) CD4 T-cells (cells/μl) Number of clones emergence of clones (days) Time to 1 35/M 17 none 5.52 276 9 18-26 2 38/M 26 none 6.67 7 9 11-20 34 3TC ddI LPV # 6.32 18 16 11-20 3 41/M 210 none 6.22 151 16 20-36 4 38/M 114 3TC SQV/RTV 5.43 11 12 14-27 40/M 6E1 3TC ddI TDF TPV/RTV APV 55 8 8 10-21",
+  "pred_html": "<html><body><table><tr><td>Patleent</td><td>Age/Sex</td><td>Months since diagnosis</td><td>Treatment\"</td><td>Viral Load (logis)</td><td>CD4 T-cells (cells/μl)</td><td>Number of clones</td><td>emergence of clones (days) Time to</td></tr><tr><td>1</td><td>35/M</td><td>17</td><td>none</td><td>5.52</td><td>276</td><td>9</td><td>18-26</td></tr><tr><td>2</td><td>38/M</td><td>26</td><td>none</td><td>6.67</td><td>7</td><td>9</td><td>11-20</td></tr><tr><td></td><td></td><td>34</td><td>3TC ddI LPV #</td><td>6.32</td><td>18</td><td>16</td><td>11-20</td></tr><tr><td>3</td><td>41/M</td><td>210</td><td>none</td><td>6.22</td><td>151</td><td>16</td><td>20-36</td></tr><tr><td>4</td><td>38/M</td><td>114</td><td>3TC SQV/RTV</td><td>5.43</td><td>11</td><td>12</td><td>14-27</td></tr><tr><td></td><td>40/M</td><td>6E1</td><td>3TC ddI TDF TPV/RTV APV</td><td>55</td><td>8</td><td>8</td><td>10-21</td></tr></table></body></html>"
+}

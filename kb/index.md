@@ -19,6 +19,7 @@
 | K3 动向卡 | `kb/trends/` | 0 | 待建 |
 | K4 榜单 | `kb/leaderboard.json` | 3 期分榜 | 按期分榜，不做跨期总排名 |
 | K5 样本母本 | `kb/samples/` | 0 | 先引用各期自带 samples，母本库待建 |
+| **K6 品牌封面模板** | `kb/brand/` | **6 套** | 按专题固定（OCR/ASR/克隆/趋势/财经/精选）；`render.py` 传参出图，期内只留 cover.png |
 
 ## 工具
 

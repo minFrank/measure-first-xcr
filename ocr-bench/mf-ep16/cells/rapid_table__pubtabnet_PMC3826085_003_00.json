@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3826085_003_00",
+  "engine": "rapid_table",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1.944,
+  "pred_text": "Infancy Early Late Total Cantonese 8 21 38 Mandarin 1 3 3 13 Arabic 0 1 0 1 Danish 0 0 1 1 Farsi 1 0 0 1 Filipino 2 0 0 2 German 1 0 2 3 Hebrew 0 0 1 1 Indonesian 0 0 † 1 Japanese 1 0 0 1 Korean 0 1 2 3 Polish 0 0 1 1 Punjabi 3 2 1 6 Russian 1 2 3 6 Spanish 1 0 0 1 Tal 1 0 0 1 Total 20 30 30 80",
+  "pred_html": "<html><body><table><tr><td></td><td>Infancy</td><td>Early</td><td>Late</td><td>Total</td></tr><tr><td>Cantonese</td><td>8</td><td>21</td><td></td><td>38</td></tr><tr><td>Mandarin</td><td>1</td><td>3</td><td>3</td><td>13</td></tr><tr><td>Arabic</td><td>0</td><td>1</td><td>0</td><td>1</td></tr><tr><td>Danish</td><td>0</td><td>0</td><td>1</td><td>1</td></tr><tr><td>Farsi</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>Filipino</td><td>2</td><td>0</td><td>0</td><td>2</td></tr><tr><td>German</td><td>1</td><td>0</td><td>2</td><td>3</td></tr><tr><td>Hebrew</td><td>0</td><td>0</td><td>1</td><td>1</td></tr><tr><td>Indonesian</td><td>0</td><td>0</td><td>†</td><td>1</td></tr><tr><td>Japanese</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>Korean</td><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><td>Polish</td><td>0</td><td>0</td><td>1</td><td>1</td></tr><tr><td>Punjabi</td><td>3</td><td>2</td><td>1</td><td>6</td></tr><tr><td>Russian</td><td>1</td><td>2</td><td>3</td><td>6</td></tr><tr><td>Spanish</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>Tal</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>Total</td><td>20</td><td>30</td><td>30</td><td>80</td></tr></table></body></html>"
+}

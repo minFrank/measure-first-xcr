@@ -1,6 +1,7 @@
 __pycache__/
 *.pyc
 .venv/
+.venv-*/
 *.bak*
 _out/
 .idea/
@@ -8,3 +9,6 @@ kb/index.json
 
 # platform.db 过程态库（E5：gitignore 不进仓库）
 data/
+
+# 临时调试脚本（下划线前缀）
+scripts/_*.py

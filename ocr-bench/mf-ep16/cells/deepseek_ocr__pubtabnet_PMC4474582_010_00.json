@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC4474582_010_00",
+  "engine": "deepseek_ocr",
+  "text": "<|ref|>table<|/ref|><|det|>[[0, 0, 997, 996]]<|/det|>\n<table><tr><td></td><td colspan=\"2\">English</td><td colspan=\"2\">Spanish</td><td colspan=\"2\">Total</td></tr><tr><td></td><td>#Syn</td><td>#Concepts</td><td>#Syn</td><td>#Concepts</td><td>#Syn</td><td>#Concepts</td></tr><tr><td>Disorder</td><td>3,975</td><td>3,063</td><td>2,231</td><td>1,602</td><td>4,362</td><td>3,275</td></tr><tr><td>Finding</td><td>1,690</td><td>857</td><td>1,866</td><td>759</td><td>2,855</td><td>1,018</td></tr><tr><td>Body Structure</td><td>5,554</td><td>2,747</td><td>5,076</td><td>2,616</td><td>7,077</td><td>3,295</td></tr><tr><td>Procedure</td><td>557</td><td>405</td><td>536</td><td>377</td><td>775</td><td>501</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<|ref|>table<|/ref|><|det|>[[0, 0, 997, 996]]<|/det|>\n<table><tr><td></td><td colspan=\"2\">English</td><td colspan=\"2\">Spanish</td><td colspan=\"2\">Total</td></tr><tr><td></td><td>#Syn</td><td>#Concepts</td><td>#Syn</td><td>#Concepts</td><td>#Syn</td><td>#Concepts</td></tr><tr><td>Disorder</td><td>3,975</td><td>3,063</td><td>2,231</td><td>1,602</td><td>4,362</td><td>3,275</td></tr><tr><td>Finding</td><td>1,690</td><td>857</td><td>1,866</td><td>759</td><td>2,855</td><td>1,018</td></tr><tr><td>Body Structure</td><td>5,554</td><td>2,747</td><td>5,076</td><td>2,616</td><td>7,077</td><td>3,295</td></tr><tr><td>Procedure</td><td>557</td><td>405</td><td>536</td><td>377</td><td>775</td><td>501</td></tr></table>",
+  "error_type": "",
+  "teds": 0.9153,
+  "cer": 0.1093,
+  "excluded": false
+}

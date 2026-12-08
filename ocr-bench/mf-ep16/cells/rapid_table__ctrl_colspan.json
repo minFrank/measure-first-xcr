@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_colspan",
+  "engine": "rapid_table",
+  "teds": 0.7917,
+  "cer": 0.2857,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 0.992,
+  "pred_text": "设备清单 名称 数量 单价 扫描仪 2 1,800",
+  "pred_html": "<html><body><table><tr><td colspan=\"2\">设备清单</td><td></td><td rowspan=\"2\"></td></tr><tr><td>名称</td><td>数量</td><td>单价</td></tr><tr><td>扫描仪</td><td>2</td><td>1,800</td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr></table></body></html>"
+}

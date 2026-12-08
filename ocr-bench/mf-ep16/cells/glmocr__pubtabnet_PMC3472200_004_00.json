@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3472200_004_00",
+  "engine": "glmocr",
+  "text": "<table><thead><tr><th rowspan=\"2\">Type of reconstruction</th><th colspan=\"4\">Mode of injury</th><th colspan=\"2\">Total</th></tr><tr><th>Blunt trauma</th><th>Gunshot injury</th><th>Landmine injury</th><th>Sharp object</th><th>N</th><th>%</th></tr></thead><tbody><tr><td>Primary amputation</td><td>-</td><td>1</td><td>6</td><td>-</td><td>7</td><td>5.8</td></tr><tr><td>Death casualties</td><td>1</td><td>3</td><td>-</td><td>-</td><td>4</td><td>3.3</td></tr><tr><td>Vascular reconstruction</td><td>15</td><td>34</td><td>4</td><td>56</td><td>109</td><td>90.8</td></tr><tr><td><strong>Total</strong></td><td><strong>16</strong></td><td><strong>38</strong></td><td><strong>10</strong></td><td><strong>56</strong></td><td><strong>120</strong></td><td><strong>100.0</strong></td></tr></tbody></table>",
+  "confidence": 1.0,
+  "table_html": "<table><thead><tr><th rowspan=\"2\">Type of reconstruction</th><th colspan=\"4\">Mode of injury</th><th colspan=\"2\">Total</th></tr><tr><th>Blunt trauma</th><th>Gunshot injury</th><th>Landmine injury</th><th>Sharp object</th><th>N</th><th>%</th></tr></thead><tbody><tr><td>Primary amputation</td><td>-</td><td>1</td><td>6</td><td>-</td><td>7</td><td>5.8</td></tr><tr><td>Death casualties</td><td>1</td><td>3</td><td>-</td><td>-</td><td>4</td><td>3.3</td></tr><tr><td>Vascular reconstruction</td><td>15</td><td>34</td><td>4</td><td>56</td><td>109</td><td>90.8</td></tr><tr><td><strong>Total</strong></td><td><strong>16</strong></td><td><strong>38</strong></td><td><strong>10</strong></td><td><strong>56</strong></td><td><strong>120</strong></td><td><strong>100.0</strong></td></tr></tbody></table>",
+  "error_type": "",
+  "teds": 0.8343,
+  "cer": 0.0242,
+  "excluded": false
+}

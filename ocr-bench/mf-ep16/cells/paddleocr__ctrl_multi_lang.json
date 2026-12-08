@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_multi_lang",
+  "engine": "paddleocr",
+  "teds": 0.5231,
+  "cer": 0.3073,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 3.474,
+  "pred_text": "Model/模型\nParams/参数量\nWER/词错率\nStatus /状态\nWhisper-large-v3\n1550M\n9.8%\nReleased /已发布\nFunASR-Paraformer\n220M\n11.2%\nReleased /已发布\nSenseVoice-Small\n234M\n10.5%\nReleased /已发布",
+  "pred_html": "<table><tr><td>Model/模型</td><td>Params/参数量</td><td>WER/词错率</td><td>Status /状态</td><td>Whisper-large-v3</td><td>1550M</td><td>9.8%</td><td>Released /已发布</td><td>FunASR-Paraformer</td><td>220M</td><td>11.2%</td><td>Released /已发布</td></tr></table>"
+}

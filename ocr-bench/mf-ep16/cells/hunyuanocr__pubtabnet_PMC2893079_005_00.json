@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC2893079_005_00",
+  "engine": "hunyuanocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 80.176,
+  "pred_text": "<table><tr><td>Baseline</td><td>Mean</td><td>SD</td></tr><tr><td>n</td><td>18</td><td></td></tr><tr><td>Age (y)</td><td>27.8</td><td>8.0</td></tr><tr><td>Body weight (kg)</td><td>69.3</td><td>6.4</td></tr><tr><td>BMI(kg/m²)</td><td>22.0</td><td>1.9</td></tr><tr><td>Waist circumference (cm)</td><td>75.2</td><td>3.9</td></tr><tr><td>TC(mmol/L)</td><td>4.2</td><td>0.7</td></tr><tr><td>LDL-C(mmol/L)</td><td>2.2</td><td>0.5</td></tr><tr><td>HDL-C(mmol/L)</td><td>1.6</td><td>0.3</td></tr><tr><td>TAG(mmol/L)</td><td>0.9</td><td>0.4</td></tr><tr><td>TC:HDL-C ratio</td><td>2.7</td><td>0.5</td></tr><tr><td>Glucose(mmol/L)</td><td>4.5</td><td>0.3</td></tr><tr><td>SBP(mm Hg)</td><td>108</td><td>13</td></tr><tr><td>DBP(mm Hg)</td><td>64</td><td>8</td></tr></table>",
+  "pred_html": "<table><tr><td>Baseline</td><td>Mean</td><td>SD</td></tr><tr><td>n</td><td>18</td><td></td></tr><tr><td>Age (y)</td><td>27.8</td><td>8.0</td></tr><tr><td>Body weight (kg)</td><td>69.3</td><td>6.4</td></tr><tr><td>BMI(kg/m²)</td><td>22.0</td><td>1.9</td></tr><tr><td>Waist circumference (cm)</td><td>75.2</td><td>3.9</td></tr><tr><td>TC(mmol/L)</td><td>4.2</td><td>0.7</td></tr><tr><td>LDL-C(mmol/L)</td><td>2.2</td><td>0.5</td></tr><tr><td>HDL-C(mmol/L)</td><td>1.6</td><td>0.3</td></tr><tr><td>TAG(mmol/L)</td><td>0.9</td><td>0.4</td></tr><tr><td>TC:HDL-C ratio</td><td>2.7</td><td>0.5</td></tr><tr><td>Glucose(mmol/L)</td><td>4.5</td><td>0.3</td></tr><tr><td>SBP(mm Hg)</td><td>108</td><td>13</td></tr><tr><td>DBP(mm Hg)</td><td>64</td><td>8</td></tr></table>"
+}

@@ -1,0 +1,13 @@
+{
+  "sample_id": "ctrl_span_both",
+  "engine": "hunyuanocr",
+  "text": "<table><tr><td colspan=\"2\">项目</td><td colspan=\"2\">计划</td><td colspan=\"2\">实际</td></tr><tr><td colspan=\"2\"></td><td>数量</td><td>金额</td><td>数量</td><td>金额</td></tr><tr><td rowspan=\"2\">A类</td><td>Q1</td><td>120</td><td>36.0</td><td>118</td><td>35.4</td></tr><tr><td>Q2</td><td>135</td><td>40.5</td><td>140</td><td>42.0</td></tr><tr><td rowspan=\"2\">B类</td><td>Q1</td><td>80</td><td>24.0</td><td>76</td><td>22.8</td></tr><tr><td>Q2</td><td>90</td><td>27.0</td><td>93</td><td>27.9</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<table><tr><td colspan=\"2\">项目</td><td colspan=\"2\">计划</td><td colspan=\"2\">实际</td></tr><tr><td colspan=\"2\"></td><td>数量</td><td>金额</td><td>数量</td><td>金额</td></tr><tr><td rowspan=\"2\">A类</td><td>Q1</td><td>120</td><td>36.0</td><td>118</td><td>35.4</td></tr><tr><td>Q2</td><td>135</td><td>40.5</td><td>140</td><td>42.0</td></tr><tr><td rowspan=\"2\">B类</td><td>Q1</td><td>80</td><td>24.0</td><td>76</td><td>22.8</td></tr><tr><td>Q2</td><td>90</td><td>27.0</td><td>93</td><td>27.9</td></tr></table>",
+  "error_type": "",
+  "teds": 0.8571,
+  "cer": 0.0263,
+  "excluded": false,
+  "pred_html": "<table><tr><td colspan=\"2\">项目</td><td colspan=\"2\">计划</td><td colspan=\"2\">实际</td></tr><tr><td colspan=\"2\"></td><td>数量</td><td>金额</td><td>数量</td><td>金额</td></tr><tr><td rowspan=\"2\">A类</td><td>Q1</td><td>120</td><td>36.0</td><td>118</td><td>35.4</td></tr><tr><td>Q2</td><td>135</td><td>40.5</td><td>140</td><td>42.0</td></tr><tr><td rowspan=\"2\">B类</td><td>Q1</td><td>80</td><td>24.0</td><td>76</td><td>22.8</td></tr><tr><td>Q2</td><td>90</td><td>27.0</td><td>93</td><td>27.9</td></tr></table>",
+  "pred_text": "<table><tr><td colspan=\"2\">项目</td><td colspan=\"2\">计划</td><td colspan=\"2\">实际</td></tr><tr><td colspan=\"2\"></td><td>数量</td><td>金额</td><td>数量</td><td>金额</td></tr><tr><td rowspan=\"2\">A类</td><td>Q1</td><td>120</td><td>36.0</td><td>118</td><td>35.4</td></tr><tr><td>Q2</td><td>135</td><td>40.5</td><td>140</td><td>42.0</td></tr><tr><td rowspan=\"2\">B类</td><td>Q1</td><td>80</td><td>24.0</td><td>76</td><td>22.8</td></tr><tr><td>Q2</td><td>90</td><td>27.0</td><td>93</td><td>27.9</td></tr></table>"
+}

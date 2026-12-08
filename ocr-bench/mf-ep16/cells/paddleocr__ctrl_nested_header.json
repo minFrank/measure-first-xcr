@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_nested_header",
+  "engine": "paddleocr",
+  "teds": 0.6429,
+  "cer": 0.1591,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 2.495,
+  "pred_text": "上半年\n下半年\n地区\n营收\n利润\n营收\n利润\n华东\n820\n210\n900\n240",
+  "pred_html": "<table><tr><td>上半年</td><td>下半年</td><td>地区</td><td>营收</td><td>利润</td><td>营收</td><td>利润</td><td>华东</td><td>820</td><td>210</td><td>900</td><td>240</td></tr></table>"
+}

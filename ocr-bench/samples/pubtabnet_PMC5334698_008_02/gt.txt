@@ -1,0 +1,31 @@
+Tools/Resources
+(%) of Experts Aware of the Tools/Resources
+n
+(%)
+1. International Organization for Migration Publications (n = 30)
+26
+(86.7)
+2. Health (Equity) Impact Assessment (n = 29)
+22
+(79.3)
+3. WHO Essential Drug Program (n = 28)
+21
+(75.0)
+4. Evidence Based Migrant Health Guidelines (n = 29)
+19
+(69.0)
+5. Community Health Mediators (n = 29)
+18
+(62.1)
+6. Migrant Health Expert Opinion guidelines (n = 30)
+18
+(60.0)
+7. Machine translation for medical care (n = 29)
+15
+(51.7)
+8. Community Engagement Guidelines (n = 29)
+15
+(51.7)
+9. Migration Integration Policy Index (MIPEX) (n = 30)
+11
+(36.7)

@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC2270869_010_00",
+  "engine": "hunyuanocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 81.118,
+  "pred_text": "<table><tr><td>Patient</td><td>Age/Sex</td><td>Months since diagnosis</td><td>Treatment<sup>a</sup></td><td>Viral Load (log₁₀)</td><td>CD4 T-cells (cells/μl)</td><td>Number of clones</td><td>Time to emergence of clones (days)</td></tr><tr><td>1</td><td>35/M</td><td>17</td><td>none</td><td>5.52</td><td>276</td><td>9</td><td>18 - 26</td></tr><tr><td>2</td><td>38/M</td><td>26</td><td>none</td><td>6.67</td><td>7</td><td>9</td><td>11 - 20</td></tr><tr><td></td><td></td><td>34</td><td>3TC ddl LPV #</td><td>6.32</td><td>18</td><td>16</td><td>11 - 20</td></tr><tr><td>3</td><td>41/M</td><td>210</td><td>none</td><td>6.22</td><td>151</td><td>16</td><td>20 - 36</td></tr><tr><td>4</td><td>38/M</td><td>114</td><td>3TC SQV/RTV</td><td>5.43</td><td>11</td><td>12</td><td>14 - 27</td></tr><tr><td>5</td><td>40/M</td><td>139</td><td>3TC ddl TDF TPV/RTV APV</td><td>5.33</td><td>8</td><td>8</td><td>10 - 21</td></tr></table>",
+  "pred_html": "<table><tr><td>Patient</td><td>Age/Sex</td><td>Months since diagnosis</td><td>Treatment<sup>a</sup></td><td>Viral Load (log₁₀)</td><td>CD4 T-cells (cells/μl)</td><td>Number of clones</td><td>Time to emergence of clones (days)</td></tr><tr><td>1</td><td>35/M</td><td>17</td><td>none</td><td>5.52</td><td>276</td><td>9</td><td>18 - 26</td></tr><tr><td>2</td><td>38/M</td><td>26</td><td>none</td><td>6.67</td><td>7</td><td>9</td><td>11 - 20</td></tr><tr><td></td><td></td><td>34</td><td>3TC ddl LPV #</td><td>6.32</td><td>18</td><td>16</td><td>11 - 20</td></tr><tr><td>3</td><td>41/M</td><td>210</td><td>none</td><td>6.22</td><td>151</td><td>16</td><td>20 - 36</td></tr><tr><td>4</td><td>38/M</td><td>114</td><td>3TC SQV/RTV</td><td>5.43</td><td>11</td><td>12</td><td>14 - 27</td></tr><tr><td>5</td><td>40/M</td><td>139</td><td>3TC ddl TDF TPV/RTV APV</td><td>5.33</td><td>8</td><td>8</td><td>10 - 21</td></tr></table>"
+}

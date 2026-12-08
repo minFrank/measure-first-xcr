@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_invoice_like",
+  "engine": "struct_eqtable",
+  "teds": 0.8197,
+  "cer": 1.3889,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 311.987,
+  "pred_text": "\\begin{tabular}{|l|l|l|}\n\\hline\n商品 & 规格 & 金额 \\\\\n\\hline\n打印纸 & A4/5包 & 125.00 \\\\\n\\hline\n墨盒 & XL黑 & 268.00 \\\\\n\\hline\n合计 &  & 393.00 \\\\\n\\hline\n\\end{tabular}",
+  "pred_html": "<table><tr><td>\\begin{tabular}{|l|l|l|}\n\\hline\n商品</td><td>规格</td><td>金额</td></tr><tr><td>\\hline\n打印纸</td><td>A4/5包</td><td>125.00</td></tr><tr><td>\\hline\n墨盒</td><td>XL黑</td><td>268.00</td></tr><tr><td>\\hline\n合计</td><td></td><td>393.00</td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}

@@ -1,0 +1,13 @@
+{
+  "sample_id": "ctrl_schedule",
+  "engine": "hunyuanocr",
+  "text": "<table><tr><td>时间</td><td>周一</td><td>周二</td><td>周三</td></tr><tr><td>08:00</td><td>数学</td><td>语文</td><td>英语</td></tr><tr><td>10:00</td><td>物理</td><td>化学</td><td>生物</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<table><tr><td>时间</td><td>周一</td><td>周二</td><td>周三</td></tr><tr><td>08:00</td><td>数学</td><td>语文</td><td>英语</td></tr><tr><td>10:00</td><td>物理</td><td>化学</td><td>生物</td></tr></table>",
+  "error_type": "",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "pred_html": "<table><tr><td>时间</td><td>周一</td><td>周二</td><td>周三</td></tr><tr><td>08:00</td><td>数学</td><td>语文</td><td>英语</td></tr><tr><td>10:00</td><td>物理</td><td>化学</td><td>生物</td></tr></table>",
+  "pred_text": "<table><tr><td>时间</td><td>周一</td><td>周二</td><td>周三</td></tr><tr><td>08:00</td><td>数学</td><td>语文</td><td>英语</td></tr><tr><td>10:00</td><td>物理</td><td>化学</td><td>生物</td></tr></table>"
+}

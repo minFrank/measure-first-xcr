@@ -1,0 +1,73 @@
+LPS (number = 15)
+Sepsis (number = 121)
+SIRS (number = 29)
+Super pathway
+Total
+t6
+t0
+t24
+t0
+t24
+Amino acid
+55
+28
+3
+5
+3
+4
+Carbohydrate
+16
+4
+1
+2
+2
+2
+Cofactors and vitamins
+7
+3
+2
+1
+2
+1
+Lipid
+75
+36
+10
+16
+12
+16
+Energy
+4
+4
+0
+1
+1
+1
+Nucleotide
+8
+3
+0
+0
+1
+0
+Peptide
+3
+3
+0
+0
+0
+0
+Xenobiotics
+9
+2
+3
+1
+0
+1
+Total
+177
+83
+19
+26
+21
+25

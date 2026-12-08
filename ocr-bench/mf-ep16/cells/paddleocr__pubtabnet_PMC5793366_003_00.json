@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC5793366_003_00",
+  "engine": "paddleocr",
+  "teds": 0.1081,
+  "cer": 1.0251,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 13.544,
+  "pred_text": "Medical school\nProportion enrolled students\nTarget rural immersion\ninterest in rural practice\nActively screen for\nwith rural-backgrounda\nopportunities for rural-\nImmersion\nduration\npractice in small communities\nRotations into general\nbackground students\nStated a mission to train rural doctors\nDeakin\n25%\nNo\nPlacement preferences\n1 year\nYes\nonly\nFlinders\n25%\nYes\nYes\n1 year\nYes\nJames Cook\n40%\nYes\nYes\nWholly ruraf Yes\nWollongong\nUp to 70%\nYes\nYes\nAt least 1 and Yes\nup to 3 years\nDid not state a mission to train rural doctors\nAdelaide\nNS\nNS\nNS\n1 year\nYes\nANU\nNS\nNS\nPlacement preferences\nonly\n1 year\nNS\nBond\nNS\nNS\nNS\n1 year\nNS\nGriffith\n25%\nNo\nYes\nAt least 1 and Yes\nup to 3 years\nMelbourne\n25%\nNo\nYes\nAt least 1 and Yes\nup to 3 years\nMonash\n25%\nNo\nPlacement preferences\nonly\nAt least 1 and Yes\nup to 3 years\nNewcastle\nNS\nNS\nNS\nAt least 1 and Yes\nup to 3 years\nNotre Dame\nNS\nNS\nYes\n1 year\nNS\nQueensland\nNS\nNS\nPlacement preferences\nAt least 1 and No\nonly\nup to 3 years\nSydney\nNS\nNS\nPlacement preferences\n1 year\nNS\nonly\nWestern Sydney\nNS\nNS\nNS\n1 year\nYes\nUniversity of New\nNS\nNS\nNS\nEngland\nAt least 1 and Yes\nup to 3 years\nTasmania\n30%\nNo\nPlacement preferences\nWholly ruralad Yes\nonly\nUNSW\n25%\nNo\nPlacement preferences\nup to 3 years\nAt least 1 and NS\nonly\nWestern Australia\n25%\nNS\nYes\n1 year\nYes",
+  "pred_html": "<table><tr><td>Medical school</td><td>Proportion enrolled students</td><td>Target rural immersion</td><td>interest in rural practice</td><td>Actively screen for</td><td>with rural-backgrounda</td><td>opportunities for rural-</td><td>Immersion</td><td>duration</td><td>practice in small communities</td><td>Rotations into general</td><td>background students</td></tr></table>"
+}

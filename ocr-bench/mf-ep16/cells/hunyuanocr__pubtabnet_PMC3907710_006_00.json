@@ -1,0 +1,13 @@
+{
+  "sample_id": "pubtabnet_PMC3907710_006_00",
+  "engine": "hunyuanocr",
+  "text": "<table><tr><td>Number</td><td>CS</td><td>US</td><td>Magnitude</td><td>Interval (s)</td></tr><tr><td>1</td><td>[1,0,0]</td><td>[1,1,0,0]</td><td>0.8</td><td>2</td></tr><tr><td>2</td><td>[0,1,0]</td><td>[1,0,1,0]</td><td>0.5</td><td>3</td></tr><tr><td>3</td><td>[0,0,1]</td><td>[1,0,1,1]</td><td>1.0</td><td>4</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<table><tr><td>Number</td><td>CS</td><td>US</td><td>Magnitude</td><td>Interval (s)</td></tr><tr><td>1</td><td>[1,0,0]</td><td>[1,1,0,0]</td><td>0.8</td><td>2</td></tr><tr><td>2</td><td>[0,1,0]</td><td>[1,0,1,0]</td><td>0.5</td><td>3</td></tr><tr><td>3</td><td>[0,0,1]</td><td>[1,0,1,1]</td><td>1.0</td><td>4</td></tr></table>",
+  "error_type": "",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "pred_html": "<table><tr><td>Number</td><td>CS</td><td>US</td><td>Magnitude</td><td>Interval (s)</td></tr><tr><td>1</td><td>[1,0,0]</td><td>[1,1,0,0]</td><td>0.8</td><td>2</td></tr><tr><td>2</td><td>[0,1,0]</td><td>[1,0,1,0]</td><td>0.5</td><td>3</td></tr><tr><td>3</td><td>[0,0,1]</td><td>[1,0,1,1]</td><td>1.0</td><td>4</td></tr></table>",
+  "pred_text": "<table><tr><td>Number</td><td>CS</td><td>US</td><td>Magnitude</td><td>Interval (s)</td></tr><tr><td>1</td><td>[1,0,0]</td><td>[1,1,0,0]</td><td>0.8</td><td>2</td></tr><tr><td>2</td><td>[0,1,0]</td><td>[1,0,1,0]</td><td>0.5</td><td>3</td></tr><tr><td>3</td><td>[0,0,1]</td><td>[1,0,1,1]</td><td>1.0</td><td>4</td></tr></table>"
+}

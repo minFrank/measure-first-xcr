@@ -1,0 +1,13 @@
+{
+  "sample_id": "pubtabnet_PMC5568346_007_00",
+  "engine": "hunyuanocr",
+  "text": "<table><tr><td></td><td>Center- West</td><td>Northeast</td><td>North</td><td>Southeast</td><td>South</td><td>Brazil</td></tr><tr><td>Municipalities classified as ECS Hatspots (% of Brazil)</td><td>143 (2.57)</td><td>26 (0.47)</td><td>33 (0.59)</td><td>321(5.77)</td><td>66(1.19)</td><td>589(10.58)</td></tr><tr><td>Population potentially benefited in hotspot areas</td><td>2,047,828</td><td>575,112</td><td>226,881</td><td>4,681,938</td><td>1,048,436</td><td>8,590,095</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<table><tr><td></td><td>Center- West</td><td>Northeast</td><td>North</td><td>Southeast</td><td>South</td><td>Brazil</td></tr><tr><td>Municipalities classified as ECS Hatspots (% of Brazil)</td><td>143 (2.57)</td><td>26 (0.47)</td><td>33 (0.59)</td><td>321(5.77)</td><td>66(1.19)</td><td>589(10.58)</td></tr><tr><td>Population potentially benefited in hotspot areas</td><td>2,047,828</td><td>575,112</td><td>226,881</td><td>4,681,938</td><td>1,048,436</td><td>8,590,095</td></tr></table>",
+  "error_type": "",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "pred_html": "<table><tr><td></td><td>Center- West</td><td>Northeast</td><td>North</td><td>Southeast</td><td>South</td><td>Brazil</td></tr><tr><td>Municipalities classified as ECS Hatspots (% of Brazil)</td><td>143 (2.57)</td><td>26 (0.47)</td><td>33 (0.59)</td><td>321(5.77)</td><td>66(1.19)</td><td>589(10.58)</td></tr><tr><td>Population potentially benefited in hotspot areas</td><td>2,047,828</td><td>575,112</td><td>226,881</td><td>4,681,938</td><td>1,048,436</td><td>8,590,095</td></tr></table>",
+  "pred_text": "<table><tr><td></td><td>Center- West</td><td>Northeast</td><td>North</td><td>Southeast</td><td>South</td><td>Brazil</td></tr><tr><td>Municipalities classified as ECS Hatspots (% of Brazil)</td><td>143 (2.57)</td><td>26 (0.47)</td><td>33 (0.59)</td><td>321(5.77)</td><td>66(1.19)</td><td>589(10.58)</td></tr><tr><td>Population potentially benefited in hotspot areas</td><td>2,047,828</td><td>575,112</td><td>226,881</td><td>4,681,938</td><td>1,048,436</td><td>8,590,095</td></tr></table>"
+}

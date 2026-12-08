@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC2940914_003_00",
+  "engine": "paddleocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 6.349,
+  "pred_text": "Tehran High pollution area\nGhazvin Low pollution area\nTotal\nAge (years)*\n35 (29-42)\n39 (31-44)***\n37(31-44)\nBMI (kg/m²)**\n28 ± 5\n26 ± 3***\n27 ± 4.6\nDaily dietary Calcium intake (mg)**\n964 ± 402\n880 ± 343\n925 ± 379\nDaily dietary Phosphor intake (mg)**\n1255 ± 491\n1113 ± 430\n1184 ± 424\nDaily dietary vitamin D intake (ug)\n1.67 (0.8-2.8)\n1.60 (0.6-2.7)\n1.60(0.9-2.7)\nDaily dietary protein intake (gr)**\n67 ± 27\n62 ± 35\n64 ± 27\nHousing status% ***\nApartment\n73(73)\n47(47)\n120(60)\nVilla\n27(27)\n53(53)\n80(40)\nTime spent outdoor% ***\n>3 days in week\n69(69)\n85(85)\n154(77)\n<3 days in week\n31(31)\n15(15)\n46(23)\nSun screen %\nRoutine\n33(33)\n20(20)\n53(26.5)\nNever\n41(41)\n50(50)\n91(45.5)\nOccasion\n26(26)\n30(30)\n56(28)\nUVB (W/m 2)**\n0.16 ± 0.03\n0.31 ± 0.07 ***\n0.27 ± 0.09",
+  "pred_html": "<table><tr><td>Tehran High pollution area</td><td>Ghazvin Low pollution area</td><td>Total</td><td>Age (years)*</td><td>35 (29-42)</td><td>39 (31-44)***</td><td>37(31-44)</td><td>BMI (kg/m²)**</td><td>28 ± 5</td><td>26 ± 3***</td><td>27 ± 4.6</td><td>Daily dietary Calcium intake (mg)**</td></tr></table>"
+}

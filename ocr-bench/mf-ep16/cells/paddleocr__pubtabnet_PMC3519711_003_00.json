@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3519711_003_00",
+  "engine": "paddleocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 6.722,
+  "pred_text": "Pre-decontamination period\nPost-decontamination period\nTotal\nNumber of woter samples analysed\n679 (54.538% of total samples analyzed)\n566 (45.462% of total samples analyzed)\n1245\nNumber of samples positive for Legionella spp\n394 (58.027%)\n242 (42.756%)\n636\nNumber of samples positive for L preumophilo \n220 (55.838%)\n177 (73.140%)\n397\n75 (19.036%)\n39 (16.116%)\n114\nNumber of somples positive for L pneumophla 1 and 2 -14\n99 (25.127%)\n23 (9.504%)\n122\nNumber of somples postive for Legionella other species\n0 (0.000%)\n3 (1.240%)\n3\nNumber or somples with load values < 100 CFU/L\n69 (17.513%)\n14 (5.785%)\n83\nNumber of somples with load values 100-999 CFU/L\n155 (39.340%)\n121 (50.000%)\n276\nNumber of somples with load values 1,000-9,999 CFU/L\n138 (35.025%)\n85 (35.124%)\n223\nNumber of sgmoler wich load values ≥ 10.000 CFU/L\n32 (8.122%)\n22 (9.091%)\n54",
+  "pred_html": "<table><tr><td>Pre-decontamination period</td><td>Post-decontamination period</td><td>Total</td><td>Number of woter samples analysed</td><td>679 (54.538% of total samples analyzed)</td><td>566 (45.462% of total samples analyzed)</td><td>1245</td><td>Number of samples positive for Legionella spp</td><td>394 (58.027%)</td><td>242 (42.756%)</td><td>636</td><td>Number of samples positive for L preumophilo </td></tr></table>"
+}

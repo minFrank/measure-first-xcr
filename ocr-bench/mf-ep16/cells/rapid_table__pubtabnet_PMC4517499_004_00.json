@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC4517499_004_00",
+  "engine": "rapid_table",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1.582,
+  "pred_text": "Type of delay Mean SD Median IQR Min Max Patient delay 55.3 40.0 59 5-123 198 Healthcare services delzy 76.5 91.2 45 38-128 0 371 Total diagnostic delay 131.4 94.3 104 17-187 14 401",
+  "pred_html": "<html><body><table><tr><td>Type of delay</td><td>Mean</td><td>SD</td><td>Median</td><td>IQR</td><td>Min</td><td>Max</td></tr><tr><td>Patient delay</td><td>55.3 40.0 59</td><td></td><td></td><td>5-123</td><td></td><td>198</td></tr><tr><td>Healthcare services delzy</td><td>76.5 91.2 45</td><td></td><td></td><td>38-128 0</td><td></td><td>371</td></tr><tr><td>Total diagnostic delay</td><td></td><td>131.4 94.3 104</td><td></td><td>17-187 14</td><td></td><td>401</td></tr></table></body></html>"
+}

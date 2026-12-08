@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_skewed_photo",
+  "engine": "paddleocr_vl",
+  "teds": 0.9149,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 209.716,
+  "pred_text": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>日期</td><td style='text-align: center; word-wrap: break-word;'>客户</td><td style='text-align: center; word-wrap: break-word;'>金额</td><td style='text-align: center; word-wrap: break-word;'>状态</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>2026-03-02</td><td style='text-align: center; word-wrap: break-word;'>恒达建材</td><td style='text-align: center; word-wrap: break-word;'>8,650.00</td><td style='text-align: center; word-wrap: break-word;'>已结算</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>2026-03-05</td><td style='text-align: center; word-wrap: break-word;'>明远物流</td><td style='text-align: center; word-wrap: break-word;'>12,300.00</td><td style='text-align: center; word-wrap: break-word;'>待结算</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>2026-03-09</td><td style='text-align: center; word-wrap: break-word;'>华信电子</td><td style='text-align: center; word-wrap: break-word;'>5,880.50</td><td style='text-align: center; word-wrap: break-word;'>已结算</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>2026-03-14</td><td style='text-align: center; word-wrap: break-word;'>中泰机械</td><td style='text-align: center; word-wrap: break-word;'>9,420.00</td><td style='text-align: center; word-wrap: break-word;'>已结算</td></tr></table>",
+  "pred_html": "<table><tr><td>日期</td><td>客户</td><td>金额</td><td>状态</td></tr><tr><td>2026-03-02</td><td>恒达建材</td><td>8,650.00</td><td>已结算</td></tr><tr><td>2026-03-05</td><td>明远物流</td><td>12,300.00</td><td>待结算</td></tr><tr><td>2026-03-09</td><td>华信电子</td><td>5,880.50</td><td>已结算</td></tr><tr><td>2026-03-14</td><td>中泰机械</td><td>9,420.00</td><td>已结算</td></tr></table>"
+}

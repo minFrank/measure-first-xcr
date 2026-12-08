@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_header_2row",
+  "engine": "deepseek_ocr",
+  "text": "<|ref|>table<|/ref|><|det|>[[10, 23, 410, 328]]<|/det|>\n<table><tr><td colspan=\"2\">一季度</td><td colspan=\"2\">二季度</td></tr><tr><td>计划</td><td>实际</td><td>计划</td><td>实际</td></tr><tr><td>100</td><td>98</td><td>120</td><td>125</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<|ref|>table<|/ref|><|det|>[[10, 23, 410, 328]]<|/det|>\n<table><tr><td colspan=\"2\">一季度</td><td colspan=\"2\">二季度</td></tr><tr><td>计划</td><td>实际</td><td>计划</td><td>实际</td></tr><tr><td>100</td><td>98</td><td>120</td><td>125</td></tr></table>",
+  "error_type": "",
+  "teds": 0.6552,
+  "cer": 0.7027,
+  "excluded": false
+}

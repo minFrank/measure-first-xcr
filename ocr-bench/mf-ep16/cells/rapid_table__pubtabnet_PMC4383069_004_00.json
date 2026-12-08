@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC4383069_004_00",
+  "engine": "rapid_table",
+  "teds": 0.9503,
+  "cer": 0.1155,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1.691,
+  "pred_text": "LPS (number = 15) Sepsis s (number = 121) SIRS (number = 29) Super pathway Total t6 t0 t24 to t24 Amino acid 55 3 5 4 Carbohydrate 16 4 1 2 2 2 Cofactors and vitarins 7 3 2 1 2 1 Lipid 5L 36 10 16 12 16 4 4 0 1 1 1 Nucleotide 8 3 0 0 1 口 Peptide 3 3 0 0 0 0 Xenobiotics 9 2 3 1 0 1 Total 177 83 19 26 21 25",
+  "pred_html": "<html><body><table><tr><td></td><td></td><td>LPS (number = 15)</td><td colspan=\"2\">Sepsis s (number = 121)</td><td colspan=\"2\">SIRS (number = 29)</td></tr><tr><td>Super pathway</td><td>Total</td><td>t6</td><td>t0</td><td>t24</td><td>to</td><td>t24</td></tr><tr><td>Amino acid</td><td>55</td><td></td><td>3</td><td>5</td><td></td><td>4</td></tr><tr><td>Carbohydrate</td><td>16</td><td>4</td><td>1</td><td>2</td><td>2</td><td>2</td></tr><tr><td>Cofactors and vitarins</td><td>7</td><td>3</td><td>2</td><td>1</td><td>2</td><td>1</td></tr><tr><td>Lipid</td><td>5L</td><td>36</td><td>10</td><td>16</td><td>12</td><td>16</td></tr><tr><td></td><td>4</td><td>4</td><td>0</td><td>1</td><td>1</td><td>1</td></tr><tr><td>Nucleotide</td><td>8</td><td>3</td><td>0</td><td>0</td><td>1</td><td>口</td></tr><tr><td>Peptide</td><td>3</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Xenobiotics</td><td>9</td><td>2</td><td>3</td><td>1</td><td>0</td><td>1</td></tr><tr><td>Total</td><td>177</td><td>83</td><td>19</td><td>26</td><td>21</td><td>25</td></tr></table></body></html>"
+}

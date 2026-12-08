@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC5709264_003_00",
+  "engine": "paddleocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 10.509,
+  "pred_text": "Farm\nCounty\nProduction\nArea (ha)\nSoil texture\n(C)\nTemperature\nPrecipitation\n(mm)\nEgonsborg\nSkäne\nCrop production\n450\nSandy loam, sandy clay loam 8.5\n698\nLöderop\nSkáne\nCrop production, pig and beef\n165\nLoam, sandy loam\n8.0\n734\nNorregárd\nSkäne\nCrop production\n90\nLoam, sandy loam\n8.2\n783\nSödervidinge\nHalland\nCrop production, vegetables\n135\nLoam, sandy loam\n8.5\n741\nVastraby\nSkàne\nCrop production and dairy\n650\nSandy clay loam, clay loam\n8.4\n725\nBottorp\nKalmar\nCrop production and chickens\n411\nSandy clay loam, clay loam\n7.6\n565\nStenastorp\nHalland\nCrop production\n58\nSandy loam\n7.6\n1026\nFardala\nVästra Götaland Crop production and dairy\n160\nSandy loam, loam\n6.2\n785\nBadene\nVastra Götaland Crop production and pigs\n237\nSilty clay, clay\n6.9\n688\nBroby\nOstergötland\nCrop production and hens\n320\nSandy loam, clay loam\n6.8\n603\nBäcken\nVastra Gótaland Crop production and pigs\n670\nSilty clay loam, silty clay\n6.9\n777\nHidinge\nOrebro\nCrop production and pigs\n180\nSilty clay, silty clay loam\n6.0\n784\nWiggeby\nStockholm\nCrop production\n600\nClay, clay loam\n6.9\n586\nHacksta\nUppsala\nCrop production and grazing animals 350\nClay, silty clay\n6.5\n586\nTisby\nUppsala\nCrop production\n168\nSilty clay, clay\n6.4\n611\nHovgárden\nDalarna\nCrop production, pigs and beef\n330\nSilt loam, silt\n5.3\n670",
+  "pred_html": "<table><tr><td>Farm</td><td>County</td><td>Production</td><td>Area (ha)</td><td>Soil texture</td><td>(C)</td><td>Temperature</td><td>Precipitation</td><td>(mm)</td><td>Egonsborg</td><td>Skäne</td><td>Crop production</td></tr></table>"
+}

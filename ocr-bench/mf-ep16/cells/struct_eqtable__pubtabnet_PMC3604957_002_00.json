@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3604957_002_00",
+  "engine": "struct_eqtable",
+  "teds": 0.0338,
+  "cer": 1.0477,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 2321.082,
+  "pred_text": "\\begin{tabular}{cccccccc}\n\\hline\n\\multicolumn{8}{c}{\\textbf{Days post",
+  "pred_html": "<table><tr><td>\\begin{tabular}{cccccccc}\n\\hline\n\\multicolumn{8}{c}{\\textbf{Days post</td></tr></table>"
+}

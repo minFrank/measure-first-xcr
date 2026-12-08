@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_handwriting",
+  "engine": "paddleocr",
+  "teds": 0.7188,
+  "cer": 0.2805,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 3.965,
+  "pred_text": "姓名\n单位\n电话\n备注\n李建军\n三车间\n13805623177\n夜班\n王秀兰\n质检部\n13907218843\n张海涛\n二车间\n15802336610\n调岗",
+  "pred_html": "<table><tr><td>姓名</td><td>单位</td><td>电话</td><td>备注</td><td>李建军</td><td>三车间</td><td>13805623177</td><td>夜班</td><td>王秀兰</td><td>质检部</td><td>13907218843</td><td>张海涛</td></tr></table>"
+}

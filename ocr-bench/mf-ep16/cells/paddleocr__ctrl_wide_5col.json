@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_wide_5col",
+  "engine": "paddleocr",
+  "teds": 0.871,
+  "cer": 0.2034,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 2.759,
+  "pred_text": "编号\n名称\n型号\n数量\n备注\nA-01\n路由器\nAX3000\n15\n已入库\nA-02\n交换机\n24口\n6\n待质检",
+  "pred_html": "<table><tr><td>编号</td><td>名称</td><td>型号</td><td>数量</td><td>备注</td><td>A-01</td><td>路由器</td><td>AX3000</td><td>15</td><td>已入库</td><td>A-02</td><td>交换机</td></tr></table>"
+}

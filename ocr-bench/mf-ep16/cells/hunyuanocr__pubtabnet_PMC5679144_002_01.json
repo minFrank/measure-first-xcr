@@ -1,0 +1,13 @@
+{
+  "sample_id": "pubtabnet_PMC5679144_002_01",
+  "engine": "hunyuanocr",
+  "text": "<table><tr><td>Clinical presentation and physical signs</td><td>Rate</td></tr><tr><td>Abnormal vaginal bleeding</td><td>90.1%</td></tr><tr><td>Abdominal pain</td><td>19.4%</td></tr><tr><td>Nausea/vomiting</td><td>15.2%</td></tr><tr><td>Amenorrhea without symptoms</td><td>8.6%</td></tr><tr><td>Abdominal distension</td><td>2.0%</td></tr><tr><td>Fatigue</td><td>2.0%</td></tr><tr><td>Dizzy</td><td>2.0%</td></tr><tr><td>Syncope</td><td>1.0%</td></tr><tr><td>Preedamposa</td><td>0.9%</td></tr><tr><td>Taxemia/hyperthyroidism/coagulopathy</td><td>0%</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<table><tr><td>Clinical presentation and physical signs</td><td>Rate</td></tr><tr><td>Abnormal vaginal bleeding</td><td>90.1%</td></tr><tr><td>Abdominal pain</td><td>19.4%</td></tr><tr><td>Nausea/vomiting</td><td>15.2%</td></tr><tr><td>Amenorrhea without symptoms</td><td>8.6%</td></tr><tr><td>Abdominal distension</td><td>2.0%</td></tr><tr><td>Fatigue</td><td>2.0%</td></tr><tr><td>Dizzy</td><td>2.0%</td></tr><tr><td>Syncope</td><td>1.0%</td></tr><tr><td>Preedamposa</td><td>0.9%</td></tr><tr><td>Taxemia/hyperthyroidism/coagulopathy</td><td>0%</td></tr></table>",
+  "error_type": "",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "pred_html": "<table><tr><td>Clinical presentation and physical signs</td><td>Rate</td></tr><tr><td>Abnormal vaginal bleeding</td><td>90.1%</td></tr><tr><td>Abdominal pain</td><td>19.4%</td></tr><tr><td>Nausea/vomiting</td><td>15.2%</td></tr><tr><td>Amenorrhea without symptoms</td><td>8.6%</td></tr><tr><td>Abdominal distension</td><td>2.0%</td></tr><tr><td>Fatigue</td><td>2.0%</td></tr><tr><td>Dizzy</td><td>2.0%</td></tr><tr><td>Syncope</td><td>1.0%</td></tr><tr><td>Preedamposa</td><td>0.9%</td></tr><tr><td>Taxemia/hyperthyroidism/coagulopathy</td><td>0%</td></tr></table>",
+  "pred_text": "<table><tr><td>Clinical presentation and physical signs</td><td>Rate</td></tr><tr><td>Abnormal vaginal bleeding</td><td>90.1%</td></tr><tr><td>Abdominal pain</td><td>19.4%</td></tr><tr><td>Nausea/vomiting</td><td>15.2%</td></tr><tr><td>Amenorrhea without symptoms</td><td>8.6%</td></tr><tr><td>Abdominal distension</td><td>2.0%</td></tr><tr><td>Fatigue</td><td>2.0%</td></tr><tr><td>Dizzy</td><td>2.0%</td></tr><tr><td>Syncope</td><td>1.0%</td></tr><tr><td>Preedamposa</td><td>0.9%</td></tr><tr><td>Taxemia/hyperthyroidism/coagulopathy</td><td>0%</td></tr></table>"
+}

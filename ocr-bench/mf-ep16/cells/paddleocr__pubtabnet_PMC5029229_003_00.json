@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC5029229_003_00",
+  "engine": "paddleocr",
+  "teds": 0.1409,
+  "cer": 0.9194,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 11.227,
+  "pred_text": "Species\nTC\nNCl**\n% F***\nAscomycota (teleomorphic)\nChaetomium bostrychodes Zop!\n13\n323\n6\n0.6\nCh. Globosum Kunze\n112\n11.2\nCh. plulferum J. Daniels\n17\n5\n0.5\nThielavla temcola (J.C. Giliman & E.V. Abbott) C.W.\n30\nEmmons\n4\n0.4\nAscomyoota (anamorphic)\nAcremonium rutlium W. Gams\n130\n55\n288\n250\n5.5\nAdernaria altemate (Fr.) Keissl.\n25\nA. atrum (Prauss) Woudenberg & Crous\n12\n4\n0.4\nA. tenuissima (Kunze) Wiltshire\n27\n6\n0.6\nAapergilus candidus Link\n6\n3\n0.3\nA. Dlavus Link\n35\n14\n1.4\nA. niger Tiegh.\n42\n28\n2.8\nA. rerreus Thom\n17\n5\n0.5\nBotryotichum plulferum Sacc. & Marchal\n7\n7\n0.7\nCladosporium cladosporioides (Fresen.) de Vries\n13\n9\n0.9\nCurvularia lunata (Wakker) Boedijn\n7\n3\n0.3\nDrechsiera spic(fera (Bainier) Arx\n90\n45\n4.5\nFusarium solani (Mart.) Sacc.\n45\n15\n1.5\nAgrospora oryzae (Berk. & Broome) Petch\n250\n230\n23\nPeniolkum chrysogenum Thom\n19\n5\n0.5\nPenvollium rubrum Stoll\n3\n2\n0.2\nPhoma herbarum Westend\n14\n7\n0.7\nSarocadlum strictum . Gamsi Summerb\n55\n25\n2.5\nStachybotnys chartarum (Ehrenb.) S. Hughes\n5\n3\n0.3\nStemphylium botryosum Sacc.\n7\n3\n0.3\nThichothecium roseum (Pers.) Link\n5\n3\n0.3\nThchodlerma pseudokoningi Rifai\n12\n3\n0.3\nUilocladium botrytis Preuss\n8\n3\n0.3\nTotal\n1490\n*Colonies/Cut; ** Mumber of Cases of Isolation: *** Frequency.",
+  "pred_html": "<table><tr><td>Species</td><td>TC</td><td>NCl**</td><td>% F***</td><td>Ascomycota (teleomorphic)</td><td>Chaetomium bostrychodes Zop!</td><td>13</td><td>323</td><td>6</td><td>0.6</td><td>Ch. Globosum Kunze</td><td>112</td></tr></table>"
+}

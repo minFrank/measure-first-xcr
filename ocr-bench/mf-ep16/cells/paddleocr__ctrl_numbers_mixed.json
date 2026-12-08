@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_numbers_mixed",
+  "engine": "paddleocr",
+  "teds": 0.5542,
+  "cer": 0.5031,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 4.144,
+  "pred_text": "指标\n本期\n上期\n变化\n营业收入（元）\n1,286,450.00\n1,104,320.00\n+16.5%\n毛利率\n38.72%\n41.05%\n-2.33pp\n净利率\n12.48%\n10.91%\n+1.57pp\n资产负债率\n56.3%\n61.8%\n-5.5pp\n每股收益\n0.847\n0.692\n+22.4%",
+  "pred_html": "<table><tr><td>指标</td><td>本期</td><td>上期</td><td>变化</td><td>营业收入（元）</td><td>1,286,450.00</td><td>1,104,320.00</td><td>+16.5%</td><td>毛利率</td><td>38.72%</td><td>41.05%</td><td>-2.33pp</td></tr></table>"
+}

@@ -1,0 +1,1 @@
+Model / 模型 Params / 参数量 WER / 词错率 Status / 状态 Whisper-large-v3 1550M 9.8% Released / 已发布 FunASR-Paraformer 220M 11.2% Released / 已发布 SenseVoice-Small 234M 10.5% Released / 已发布

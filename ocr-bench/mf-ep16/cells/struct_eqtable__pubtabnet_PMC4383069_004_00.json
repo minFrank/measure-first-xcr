@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC4383069_004_00",
+  "engine": "struct_eqtable",
+  "teds": 0.9605,
+  "cer": 0.2128,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 470.126,
+  "pred_text": "\\begin{tabular}{lllllll}\n\\hline\n& & LPS (number = 15) & & Sepsis (number = 121) & & SIRS (number = 29) \\\\\nSuper pathway & Total & t6 & t0 & t24 & t0 & t24 \\\\\n\\hline\nAmino acid & 55 & 28 & 3 & 5 & 3 & 4 \\\\\nCarbohydrate & 16 & 4 & 1 & 2 & 2 & 2 \\\\\nCo factors and vitamins & 7 & 3 & 2 & 1 & 2 & 1 \\\\\nLipid & 75 & 36 & 10 & 16 & 12 & 16 \\\\\nEnergy & 4 & 4 & 0 & 1 & 1 & 1 \\\\\nNucleotide & 8 & 3 & 0 & 0 & 1 & 0 \\\\\nPeptide & 3 & 3 & 0 & 0 & 0 & 0 \\\\\nXenobiotics & 9 & 2 & 3 & 1 & 0 & 1 \\\\\n\\hline\nTotal & 177 & 83 & 19 & 26 & 21 & 25 \\\\\n\\hline\n\\end{tabular}",
+  "pred_html": "<table><tr><td>\\begin{tabular}{lllllll}\n\\hline</td><td></td><td>LPS (number = 15)</td><td></td><td>Sepsis (number = 121)</td><td></td><td>SIRS (number = 29)</td></tr><tr><td>Super pathway</td><td>Total</td><td>t6</td><td>t0</td><td>t24</td><td>t0</td><td>t24</td></tr><tr><td>\\hline\nAmino acid</td><td>55</td><td>28</td><td>3</td><td>5</td><td>3</td><td>4</td></tr><tr><td>Carbohydrate</td><td>16</td><td>4</td><td>1</td><td>2</td><td>2</td><td>2</td></tr><tr><td>Co factors and vitamins</td><td>7</td><td>3</td><td>2</td><td>1</td><td>2</td><td>1</td></tr><tr><td>Lipid</td><td>75</td><td>36</td><td>10</td><td>16</td><td>12</td><td>16</td></tr><tr><td>Energy</td><td>4</td><td>4</td><td>0</td><td>1</td><td>1</td><td>1</td></tr><tr><td>Nucleotide</td><td>8</td><td>3</td><td>0</td><td>0</td><td>1</td><td>0</td></tr><tr><td>Peptide</td><td>3</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Xenobiotics</td><td>9</td><td>2</td><td>3</td><td>1</td><td>0</td><td>1</td></tr><tr><td>\\hline\nTotal</td><td>177</td><td>83</td><td>19</td><td>26</td><td>21</td><td>25</td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_nested_3level",
+  "engine": "deepseek_ocr",
+  "text": "<|ref|>table<|/ref|><|det|>[[234, 40, 763, 312]]<|/det|>\n<table><tr><td rowspan=\"3\">产品线</td><td colspan=\"6\">年度销量（台）</td><td rowspan=\"3\">目标完成率</td></tr><tr><td colspan=\"2\">上半年</td><td colspan=\"2\">下半年</td><td colspan=\"2\">全年</td></tr><tr><td>国内</td><td>海外</td><td>国内</td><td>海外</td><td>国内</td><td>海外</td></tr><tr><td>A系列</td><td>4,820</td><td>1,960</td><td>5,340</td><td>2,180</td><td>10,160</td><td>4,140</td><td>104.4%</td></tr><tr><td>B系列</td><td>2,340</td><td>880</td><td>2,610</td><td>1,120</td><td>4,950</td><td>2,000</td><td>96.3%</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<|ref|>table<|/ref|><|det|>[[234, 40, 763, 312]]<|/det|>\n<table><tr><td rowspan=\"3\">产品线</td><td colspan=\"6\">年度销量（台）</td><td rowspan=\"3\">目标完成率</td></tr><tr><td colspan=\"2\">上半年</td><td colspan=\"2\">下半年</td><td colspan=\"2\">全年</td></tr><tr><td>国内</td><td>海外</td><td>国内</td><td>海外</td><td>国内</td><td>海外</td></tr><tr><td>A系列</td><td>4,820</td><td>1,960</td><td>5,340</td><td>2,180</td><td>10,160</td><td>4,140</td><td>104.4%</td></tr><tr><td>B系列</td><td>2,340</td><td>880</td><td>2,610</td><td>1,120</td><td>4,950</td><td>2,000</td><td>96.3%</td></tr></table>",
+  "error_type": "",
+  "teds": 0.7313,
+  "cer": 0.2,
+  "excluded": false
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC4333169_005_00",
+  "engine": "paddleocr",
+  "teds": 0.2632,
+  "cer": 0.7783,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 5.683,
+  "pred_text": "Outcome expectancy 1\" stage\nIndependent variable\nNulliparous n = 609\nMultiparous n = 801\nn (%)\nT\np-value\nn (%)\nr\np-value\nAge\n602 (99)\n05\n25\n773 (97)\n.03\n37\nEducation\n599 (98)\n.06\n.14\n773 (97)\n.02\n.66\nChildbirth knowledge\n595 (98)\n.09*\n.03\n773 (97)\n.09*\n.01\nHistory miscarriage\n602 (99)\n.07\n09\n774 (97)\n.02\n.66\nSupportive partner\n594 (98)\n07\n.11\n765 (96)\n10**\n.01\nPreferred birth\n594 (98)\n.10*\n.01\n760 (95)\n.10**\n.01\nPain 2o° trimester\n601 (99)\n10°\n.01\n772 (96)\n.05\n14\nWDEQ\n597 (98)\n37**\n<.001\n764 (95)\n36**\n<.001\nEPDS\n602 (99)\n14**\n.001\n774 (97)\n.15**\n<.001",
+  "pred_html": "<table><tr><td>Outcome expectancy 1\" stage</td><td>Independent variable</td><td>Nulliparous n = 609</td><td>Multiparous n = 801</td><td>n (%)</td><td>T</td><td>p-value</td><td>n (%)</td><td>r</td><td>p-value</td><td>Age</td><td>602 (99)</td></tr></table>"
+}

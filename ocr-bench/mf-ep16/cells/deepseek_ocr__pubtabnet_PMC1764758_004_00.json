@@ -1,0 +1,13 @@
+{
+  "sample_id": "pubtabnet_PMC1764758_004_00",
+  "engine": "deepseek_ocr",
+  "text": "<|ref|>table<|/ref|><|det|>[[15, 9, 987, 978]]<|/det|>\n<table><tr><td>Response</td><td colspan=\"2\">Symptom Improvement</td></tr><tr><td></td><td>No.</td><td>%</td></tr><tr><td>CR+PR</td><td>1+5</td><td>18.2</td></tr><tr><td>SD</td><td>12</td><td>36.3</td></tr><tr><td>PD</td><td>0</td><td>0</td></tr><tr><td>Total</td><td>18</td><td>54.5</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<|ref|>table<|/ref|><|det|>[[15, 9, 987, 978]]<|/det|>\n<table><tr><td>Response</td><td colspan=\"2\">Symptom Improvement</td></tr><tr><td></td><td>No.</td><td>%</td></tr><tr><td>CR+PR</td><td>1+5</td><td>18.2</td></tr><tr><td>SD</td><td>12</td><td>36.3</td></tr><tr><td>PD</td><td>0</td><td>0</td></tr><tr><td>Total</td><td>18</td><td>54.5</td></tr></table>",
+  "error_type": "",
+  "teds": 0.9011,
+  "cer": 0.2841,
+  "excluded": false,
+  "pred_html": "<|ref|>table<|/ref|><|det|>[[15, 9, 987, 978]]<|/det|>\n<table><tr><td>Response</td><td colspan=\"2\">Symptom Improvement</td></tr><tr><td></td><td>No.</td><td>%</td></tr><tr><td>CR+PR</td><td>1+5</td><td>18.2</td></tr><tr><td>SD</td><td>12</td><td>36.3</td></tr><tr><td>PD</td><td>0</td><td>0</td></tr><tr><td>Total</td><td>18</td><td>54.5</td></tr></table>",
+  "pred_text": "<|ref|>table<|/ref|><|det|>[[15, 9, 987, 978]]<|/det|>\n<table><tr><td>Response</td><td colspan=\"2\">Symptom Improvement</td></tr><tr><td></td><td>No.</td><td>%</td></tr><tr><td>CR+PR</td><td>1+5</td><td>18.2</td></tr><tr><td>SD</td><td>12</td><td>36.3</td></tr><tr><td>PD</td><td>0</td><td>0</td></tr><tr><td>Total</td><td>18</td><td>54.5</td></tr></table>"
+}

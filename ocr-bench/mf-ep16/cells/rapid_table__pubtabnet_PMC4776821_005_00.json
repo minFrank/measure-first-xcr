@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC4776821_005_00",
+  "engine": "rapid_table",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1.678,
+  "pred_text": "Prior Experience One Two Three or More Total High 5 6 2 13 Medium-High/Medium 4 8 5 17 Low/Very-Low 3 2 6 Total 12 15 6 36",
+  "pred_html": "<html><body><table><tr><td>Prior Experience</td><td>One</td><td>Two</td><td>Three or More</td><td>Total</td></tr><tr><td>High</td><td>5</td><td>6</td><td>2</td><td>13</td></tr><tr><td>Medium-High/Medium</td><td>4</td><td>8</td><td>5</td><td>17</td></tr><tr><td>Low/Very-Low</td><td>3</td><td></td><td>2</td><td>6</td></tr><tr><td>Total</td><td>12</td><td>15</td><td>6</td><td>36</td></tr></table></body></html>"
+}

@@ -1,0 +1,13 @@
+{
+  "sample_id": "ctrl_multi_level_header",
+  "engine": "hunyuanocr",
+  "text": "<table><tr><td rowspan=\"3\">部门</td><td colspan=\"4\">2026年上半年营收(万元)</td><td rowspan=\"3\">同比</td></tr><tr><td colspan=\"2\">一季度</td><td colspan=\"2\">二季度</td></tr><tr><td>线上</td><td>线下</td><td>线上</td><td>线下</td></tr><tr><td>华东</td><td>128.4</td><td>96.2</td><td>141.7</td><td>88.5</td><td>+12.3%</td></tr><tr><td>华南</td><td>98.1</td><td>74.6</td><td>105.3</td><td>70.2</td><td>+8.7%</td></tr><tr><td>华北</td><td>76.5</td><td>63.8</td><td>81.2</td><td>59.4</td><td>+5.1%</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<table><tr><td rowspan=\"3\">部门</td><td colspan=\"4\">2026年上半年营收(万元)</td><td rowspan=\"3\">同比</td></tr><tr><td colspan=\"2\">一季度</td><td colspan=\"2\">二季度</td></tr><tr><td>线上</td><td>线下</td><td>线上</td><td>线下</td></tr><tr><td>华东</td><td>128.4</td><td>96.2</td><td>141.7</td><td>88.5</td><td>+12.3%</td></tr><tr><td>华南</td><td>98.1</td><td>74.6</td><td>105.3</td><td>70.2</td><td>+8.7%</td></tr><tr><td>华北</td><td>76.5</td><td>63.8</td><td>81.2</td><td>59.4</td><td>+5.1%</td></tr></table>",
+  "error_type": "",
+  "teds": 0.8387,
+  "cer": 0.0217,
+  "excluded": false,
+  "pred_html": "<table><tr><td rowspan=\"3\">部门</td><td colspan=\"4\">2026年上半年营收(万元)</td><td rowspan=\"3\">同比</td></tr><tr><td colspan=\"2\">一季度</td><td colspan=\"2\">二季度</td></tr><tr><td>线上</td><td>线下</td><td>线上</td><td>线下</td></tr><tr><td>华东</td><td>128.4</td><td>96.2</td><td>141.7</td><td>88.5</td><td>+12.3%</td></tr><tr><td>华南</td><td>98.1</td><td>74.6</td><td>105.3</td><td>70.2</td><td>+8.7%</td></tr><tr><td>华北</td><td>76.5</td><td>63.8</td><td>81.2</td><td>59.4</td><td>+5.1%</td></tr></table>",
+  "pred_text": "<table><tr><td rowspan=\"3\">部门</td><td colspan=\"4\">2026年上半年营收(万元)</td><td rowspan=\"3\">同比</td></tr><tr><td colspan=\"2\">一季度</td><td colspan=\"2\">二季度</td></tr><tr><td>线上</td><td>线下</td><td>线上</td><td>线下</td></tr><tr><td>华东</td><td>128.4</td><td>96.2</td><td>141.7</td><td>88.5</td><td>+12.3%</td></tr><tr><td>华南</td><td>98.1</td><td>74.6</td><td>105.3</td><td>70.2</td><td>+8.7%</td></tr><tr><td>华北</td><td>76.5</td><td>63.8</td><td>81.2</td><td>59.4</td><td>+5.1%</td></tr></table>"
+}

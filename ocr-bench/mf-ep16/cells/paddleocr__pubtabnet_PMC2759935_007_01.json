@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC2759935_007_01",
+  "engine": "paddleocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 9.679,
+  "pred_text": "Subnetwork\nDimer formation\nMonomer binding\nDimer binding\nMultiple equilibria ruled out?\nIG-T\nIG-K\nSRG\nINJ\nCRNT\nabcd\nab\nno\nyes\nno\nno\nyes\nno\nyes\nyes\nyes\nyes\nabc\nno\nyes\nno\nno\nno\nyes\nno\nyes\nno\nno\nno\nno\nno\nyes\nabefg\nabe\nyes\nno\nno\nno\nno\nyes\nyes\nyes\nabef\nyes\nno\nyes\nno\nno\nno\nno\nno\nyes\nno\nyes\nno\nno\nno\nyes\nyes\nabcde\nyes\nyes\nabcdefg\nyes\nyes\nno\nno\nno\nno\nno\nyes\nyes\nno\nno\nno\nno\nno\nabcdef\nyes\nyes\nyes\nabce\nno\nno\nno\nno\nno\nyes\nabcef\nyes\nyes\nno\nno\nno\nyes\nyes\nabcefg\nyes\nyes\nyes\nno\nno\nno\nyes\nyes\nno\nno\nno\nno\nyes\nyes\nyes*\nno",
+  "pred_html": "<table><tr><td>Subnetwork</td><td>Dimer formation</td><td>Monomer binding</td><td>Dimer binding</td><td>Multiple equilibria ruled out?</td><td>IG-T</td><td>IG-K</td><td>SRG</td><td>INJ</td><td>CRNT</td><td>abcd</td><td>ab</td></tr></table>"
+}

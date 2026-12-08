@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC2987887_006_00",
+  "engine": "paddleocr",
+  "teds": 0.1966,
+  "cer": 0.9028,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 7.346,
+  "pred_text": "No Migraine\nNo Overweight\nYes Migraine\nNo Migraine\nYes Migraine\nNo Overweight\n(N = 819)\nYes Overweight\nYes Overweight\n(N = 175)\n(N=256)\n(N = 84)\nSleep Complaint\n%\nAOR (95% CI)\n%\nAOR (95% CI)\n%\nAOR (95% CI)\n%\nAOR (95% CI)\nSleep duration before pregnancy\nShort (≤ 6 hours)\n16.9\n1.00 (Reference)\n22.9\n1.38 (0.92-2.08)\n23.8\n1.58 (1.11-2.24)\n35.7\n2.96 (1.77-4.95)\nLong (≥ 9 hours)\n6.1\n1.00 (Reference)\n5.7\n1.01 (0.50-2.05)\n5.5\n1.03 (0.55-1.91)\n95\n2.37 (1.05-5.36)\nSleep duration during pregnancy\nShort (≤ 6 hours)\n16.0\n1.00 (Reference)\n21.1\n1.51 (0.98-2.33)\n21.1\n1.43 (0.98-2.08)\n32.1\n2.43 (1.40-4.21)\nLong (≥ 9 hours)\n24.5\n1.00 (Reference)\n28.6\n1.45 (0.98-2.13)\n25.8\n1.19 (0.85-1.67)\n21.4\n1.19 (0.66-2.16)\nExcessive daytime sleepiness during pregnancy\n76\n1.00 (Reference)\n10.3\n1.40 (0.80-2.43)\n10.5\n1.41 (0.87-2.28)\n16.7\n2.31 (1.21-4.42)\nVital exhaustion during pregnancy\n19.3\n1.00 (Reference)\n33.7\n2.08 (1.45-2.98)\n25.4\n1.44 (1.03-2.02)\n40.5\n2.80 (1.73-4.55)\nElevated perceived stress during pregnancy\n9.8\n1.00 (Reference)\n13.7\n1.44 (0.88-2.35)\n13.3\n1.44 (0.94-2.23)\n21.4\n2.55 (1.42-4.59)",
+  "pred_html": "<table><tr><td>No Migraine</td><td>No Overweight</td><td>Yes Migraine</td><td>No Migraine</td><td>Yes Migraine</td><td>No Overweight</td><td>(N = 819)</td><td>Yes Overweight</td><td>Yes Overweight</td><td>(N = 175)</td><td>(N=256)</td><td>(N = 84)</td></tr></table>"
+}

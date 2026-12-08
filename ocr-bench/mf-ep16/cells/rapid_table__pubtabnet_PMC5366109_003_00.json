@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC5366109_003_00",
+  "engine": "rapid_table",
+  "teds": 0.7538,
+  "cer": 0.7723,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1.702,
+  "pred_text": "PPV (95% CI) NPV (95% CI) LR+ (95% CI) LR– (95% CI) Laboratory-confirmed V. (from BC-CfE)a VL VL ≥50 copies/mL Self-teport VL (from CHIWOS) Undetectable (.e 267 18 93.7 (90.2–96.2) 80.4 (66.9–90.2) 3.2 (2.1–4.6) 0.05 (0.03-0.10) Detectable (ie ≥S0 copies/mL} 10 41",
+  "pred_html": "<html><body><table><tr><td></td><td colspan=\"2\"></td><td>PPV (95% CI)</td><td>NPV (95% CI)</td><td>LR+ (95% CI) LR– (95% CI)</td><td></td></tr><tr><td></td><td colspan=\"2\">Laboratory-confirmed V. (from BC-CfE)a</td><td></td><td></td><td></td><td></td></tr><tr><td></td><td>VL <50 copies/mL</td><td>VL ≥50 copies/mL</td><td></td><td></td><td></td><td></td></tr><tr><td>Self-teport VL (from CHIWOS)</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Undetectable (.e <50 copies/mL)</td><td>267</td><td>18</td><td></td><td>93.7 (90.2–96.2) 80.4 (66.9–90.2) 3.2 (2.1–4.6)</td><td></td><td>0.05 (0.03-0.10)</td></tr><tr><td>Detectable (ie ≥S0 copies/mL}</td><td>10</td><td>41</td><td></td><td></td><td></td><td></td></tr></table></body></html>"
+}

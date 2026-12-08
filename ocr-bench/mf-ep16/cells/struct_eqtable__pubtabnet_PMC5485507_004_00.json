@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC5485507_004_00",
+  "engine": "struct_eqtable",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1010.793,
+  "pred_text": "\\begin{tabular}{lllllllll}\n\\hline\nGroup & n & Height of P(mV) & Width of P(mS) & Width of QRS(ms) & Time of P-R(ms) & Time of Q-T(ms) & Width of T(mS) & Height of S(mV) \\\\\n\\hline\nSham & 9 & 0.11 ± 0.01 & 13.67 ± 0.53 & 23.56 ± 1.74 & 31.11 ± 2.34 & 27.33 ± 0.65 & 7.44 ± 0.56 & -0.20 ± 0.02 \\\\\nModel & 6 & 0.08 ± 0.01$^*$ & 17.00 ± 0.58$^*$ & 30.17 ± 2.80$^*$ & 38.33 ± 2.03$^*$ & 33.17 ± 3.09$^*$ & 9.83 ± 1.01$^*$ & 0.11 ± 0.01$^*$ \\\\\nXJEK & 8 & 0.12 ± 0.01$^*$ & 12.25 ± 1.55$^*$ & 21.75 ± 1.50$^*$ & 25.50 ± 2.92$^*$ & 26.29 ± 1.20$^*$ & 7.13 ± 0.44$^*$ & -0.19 ± 0.02$^*$ \\\\\nFasinapril & 7 & 0.11 ± 0.01$^*$ & 13.14 ± 1.08$^*$ & 21.71 ± 1.63$^*$ & 23.71 ± 1.41$^*$ & 24.50 ± 2.06$^*$ & 7.14 ± 0.63$^*$ & -0.17 ± 0.01$^*$ \\\\\n\\hline\n\\end{tabular}",
+  "pred_html": "<table><tr><td>\\begin{tabular}{lllllllll}\n\\hline\nGroup</td><td>n</td><td>Height of P(mV)</td><td>Width of P(mS)</td><td>Width of QRS(ms)</td><td>Time of P-R(ms)</td><td>Time of Q-T(ms)</td><td>Width of T(mS)</td><td>Height of S(mV)</td></tr><tr><td>\\hline\nSham</td><td>9</td><td>0.11 ± 0.01</td><td>13.67 ± 0.53</td><td>23.56 ± 1.74</td><td>31.11 ± 2.34</td><td>27.33 ± 0.65</td><td>7.44 ± 0.56</td><td>-0.20 ± 0.02</td></tr><tr><td>Model</td><td>6</td><td>0.08 ± 0.01$^*$</td><td>17.00 ± 0.58$^*$</td><td>30.17 ± 2.80$^*$</td><td>38.33 ± 2.03$^*$</td><td>33.17 ± 3.09$^*$</td><td>9.83 ± 1.01$^*$</td><td>0.11 ± 0.01$^*$</td></tr><tr><td>XJEK</td><td>8</td><td>0.12 ± 0.01$^*$</td><td>12.25 ± 1.55$^*$</td><td>21.75 ± 1.50$^*$</td><td>25.50 ± 2.92$^*$</td><td>26.29 ± 1.20$^*$</td><td>7.13 ± 0.44$^*$</td><td>-0.19 ± 0.02$^*$</td></tr><tr><td>Fasinapril</td><td>7</td><td>0.11 ± 0.01$^*$</td><td>13.14 ± 1.08$^*$</td><td>21.71 ± 1.63$^*$</td><td>23.71 ± 1.41$^*$</td><td>24.50 ± 2.06$^*$</td><td>7.14 ± 0.63$^*$</td><td>-0.17 ± 0.01$^*$</td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}

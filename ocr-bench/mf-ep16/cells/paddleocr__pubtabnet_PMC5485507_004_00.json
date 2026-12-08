@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC5485507_004_00",
+  "engine": "paddleocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 4.498,
+  "pred_text": "Group\nn\nHeight of P(mv)\nWidth of P(ms)\nWidth of QRS(ms)\nTime of P-R(ms)\nTime of Q-T(ms)\nWidth of T(ms)\nHeight of S(mv)\nSham\n9\n0.11 ± 0.01\n13.67 ± 0.53\n23.56 ± 1.74\n31.11 ± 2.34\n27.33 ± 0.65\n7.44 ± 0.56\n−0.20 ± 0.02\nModel\n6\n0.08 ± 0.01\n17.00 ± 0.58\n30.17 ± 2.80°\n38.33 ± 2.03\n33.17 ± 3.09\n9.83 ± 1.01\n0.11 ± 0.01\nXJEK\n8\n0.12 ± 0.01*\n12.25 ± 1.15**\n21.75 ± 1.50**\n25.50 ± 2.92**\n26.29 ± 1.20\n7.13 ± 0.44*\n−0.19 ± 0.02*\nFosinopril\n7\n0.11 ± 0.01*\n13.14 ± 1.08**\n21.71 ± 1.63\n23.71 ± 1.41**\n24.50 ± 2.00\n7.14 ± 0.63*\n−0.17 ± 0.01**",
+  "pred_html": "<table><tr><td>Group</td><td>n</td><td>Height of P(mv)</td><td>Width of P(ms)</td><td>Width of QRS(ms)</td><td>Time of P-R(ms)</td><td>Time of Q-T(ms)</td><td>Width of T(ms)</td><td>Height of S(mv)</td><td>Sham</td><td>9</td><td>0.11 ± 0.01</td></tr></table>"
+}

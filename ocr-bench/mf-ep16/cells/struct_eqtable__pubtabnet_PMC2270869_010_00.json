@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC2270869_010_00",
+  "engine": "struct_eqtable",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 589.374,
+  "pred_text": "\\begin{tabular}{cccccccc}\n\\hline\nPatient & Age/Sex & Months since & Treatment\\textsuperscript{\\textregistered} & Viral Load & CD4 T-cells & Number of & Time to \\\\\n& & diagnosis & & (log(s)) & (cells/μl) & clones & emergence of \\\\\n& & & & & & & clones (days) \\\\\n\\hline\n1 & 35/M & 17 & none & 5.52 & 276 & 9 & 18 -- 26 \\\\\n2 & 38/M & 26 & none & 6.67 & 7 & 9 & 11 -- 20 \\\\\n& & 34 & 3TC ddi LPV \\textsuperscript{\\textregistered} & 6.32 & 18 & 16 & 11 -- 20 \\\\\n3 & 41/M & 210 & none & 6.22 & 151 & 16 & 20 -- 36 \\\\\n4 & 38/M & 114 & 3TC SQV/RTV & 5.43 & 11 & 12 & 14 -- 27 \\\\\n5 & 40/M & 139 & 3TC ddi TDF & 5.33 & 8 & 8 & 10 -- 21 \\\\\n& & & 3TPV/RTV APV & & & & \\\\\n\\hline\n\\end{tabular}",
+  "pred_html": "<table><tr><td>\\begin{tabular}{cccccccc}\n\\hline\nPatient</td><td>Age/Sex</td><td>Months since</td><td>Treatment\\textsuperscript{\\textregistered}</td><td>Viral Load</td><td>CD4 T-cells</td><td>Number of</td><td>Time to</td></tr><tr><td></td><td></td><td>diagnosis</td><td></td><td>(log(s))</td><td>(cells/μl)</td><td>clones</td><td>emergence of</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>clones (days)</td></tr><tr><td>\\hline\n1</td><td>35/M</td><td>17</td><td>none</td><td>5.52</td><td>276</td><td>9</td><td>18 -- 26</td></tr><tr><td>2</td><td>38/M</td><td>26</td><td>none</td><td>6.67</td><td>7</td><td>9</td><td>11 -- 20</td></tr><tr><td></td><td></td><td>34</td><td>3TC ddi LPV \\textsuperscript{\\textregistered}</td><td>6.32</td><td>18</td><td>16</td><td>11 -- 20</td></tr><tr><td>3</td><td>41/M</td><td>210</td><td>none</td><td>6.22</td><td>151</td><td>16</td><td>20 -- 36</td></tr><tr><td>4</td><td>38/M</td><td>114</td><td>3TC SQV/RTV</td><td>5.43</td><td>11</td><td>12</td><td>14 -- 27</td></tr><tr><td>5</td><td>40/M</td><td>139</td><td>3TC ddi TDF</td><td>5.33</td><td>8</td><td>8</td><td>10 -- 21</td></tr><tr><td></td><td></td><td></td><td>3TPV/RTV APV</td><td></td><td></td><td></td><td></td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}

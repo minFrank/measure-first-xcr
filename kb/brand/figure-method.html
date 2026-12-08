@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="UTF-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:900px;height:383px;position:relative;overflow:hidden;background:#eef2f8;
+background-image:linear-gradient(rgba(0,113,227,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(0,113,227,.04) 1px,transparent 1px);
+background-size:24px 24px;font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+.title{position:absolute;top:34px;left:48px;font-size:26px;font-weight:700;color:#1d1d1f}
+.sub{position:absolute;top:72px;left:48px;font-size:13px;color:#6e6e73}
+.flow{position:absolute;top:118px;left:48px;right:48px;display:flex;align-items:center}
+.node{background:#fff;border:1.5px solid #d0d7e2;border-radius:12px;padding:13px 10px;width:170px;text-align:center;box-shadow:0 2px 8px rgba(29,29,31,.06)}
+.node .t{font-size:14px;font-weight:600;color:#1d1d1f}
+.node .d{font-size:11px;color:#6e6e73;margin-top:5px;line-height:1.5}
+.node.hl{background:linear-gradient(135deg,#0071e3,#4aa3ff);border-color:#0071e3}
+.node.hl .t{color:#fff}.node.hl .d{color:rgba(255,255,255,.9)}
+.arrow{font-size:20px;color:#0071e3;margin:0 9px;font-weight:700}
+.foot{position:absolute;bottom:34px;left:48px;right:48px;display:flex;gap:12px}
+.k{flex:1;background:#fff;border:1px solid #e1e6ee;border-radius:10px;padding:10px 13px}
+.k .n{font-size:19px;font-weight:700;color:#0071e3}
+.k .l{font-size:11px;color:#6e6e73;margin-top:2px}
+.wm{position:absolute;right:16px;bottom:10px;font-size:11px;color:#a8b0bd;letter-spacing:.6px}
+</style></head><body>
+<div class="title">{{TITLE}}</div>
+<div class="sub">{{SUB}}</div>
+<div class="flow">{{NODES}}</div>
+<div class="foot">{{FOOT}}</div>
+<div class="wm">公众号 · AI 积木师</div>
+</body></html>

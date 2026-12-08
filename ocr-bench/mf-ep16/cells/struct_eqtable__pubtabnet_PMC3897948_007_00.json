@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3897948_007_00",
+  "engine": "struct_eqtable",
+  "teds": 0.8205,
+  "cer": 0.5845,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1619.599,
+  "pred_text": "\\begin{tabular}{llll}\n\\hline\n\\multicolumn{4}{l}{\\textbf{A}} \\\\ \\hline\n\\textbf{Learning data set} & \\textbf{CRS$>6.8$ (n)} & \\textbf{CRS$\\leq 6.8$ (n)} & \\textbf{\\% correct classified} \\\\ \\hline\nCRD (n = 16) & 14 & 2 & 87,50 \\\\\nno CRD (n = 87) & 22 & 65 & 74,71 \\\\\noverall & & & 76,70 \\\\ \\hline\n\\multicolumn{4}{l}{\\textbf{B}} \\\\ \\hline\n\\textbf{Test data set} & \\textbf{CRS$>6.8$ (n)}  & \\textbf{CRS$\\leq 6.8$ (n)} &  \\textbf{\\% correct classified} \\\\ \\hline\nCRD (n =  15) & 13 & 2 & 86,67 \\\\\nno CRD (n = 20) & 3 & 17 & 85,00 \\\\\noverall & & & 85,71 \\\\ \\hline\n\\end{tabular}",
+  "pred_html": "<table><tr><td>\\begin{tabular}{llll}\n\\hline\n\\multicolumn{4}{l}{A}</td></tr><tr><td>\\hline\nLearning data set</td><td>CRS$>6.8$ (n)</td><td>CRS$\\leq 6.8$ (n)</td><td>\\% correct classified</td></tr><tr><td>\\hline\nCRD (n = 16)</td><td>14</td><td>2</td><td>87,50</td></tr><tr><td>no CRD (n = 87)</td><td>22</td><td>65</td><td>74,71</td></tr><tr><td>overall</td><td></td><td></td><td>76,70</td></tr><tr><td>\\hline\n\\multicolumn{4}{l}{B}</td></tr><tr><td>\\hline\nTest data set</td><td>CRS$>6.8$ (n)</td><td>CRS$\\leq 6.8$ (n)</td><td>\\% correct classified</td></tr><tr><td>\\hline\nCRD (n =  15)</td><td>13</td><td>2</td><td>86,67</td></tr><tr><td>no CRD (n = 20)</td><td>3</td><td>17</td><td>85,00</td></tr><tr><td>overall</td><td></td><td></td><td>85,71</td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}

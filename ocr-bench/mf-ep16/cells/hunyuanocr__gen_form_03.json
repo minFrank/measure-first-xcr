@@ -1,0 +1,13 @@
+{
+  "sample_id": "gen_form_03",
+  "engine": "hunyuanocr",
+  "text": "<table><tr><td>设备名称</td><td>规格型号</td><td>数量</td><td>保管人(样例271)</td></tr><tr><td>扫描仪</td><td>SK-2551</td><td>3529</td><td>周敏</td></tr><tr><td>打印机</td><td>PR-2461</td><td>7898</td><td>李伟</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<table><tr><td>设备名称</td><td>规格型号</td><td>数量</td><td>保管人(样例271)</td></tr><tr><td>扫描仪</td><td>SK-2551</td><td>3529</td><td>周敏</td></tr><tr><td>打印机</td><td>PR-2461</td><td>7898</td><td>李伟</td></tr></table>",
+  "error_type": "",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "pred_html": "<table><tr><td>设备名称</td><td>规格型号</td><td>数量</td><td>保管人(样例271)</td></tr><tr><td>扫描仪</td><td>SK-2551</td><td>3529</td><td>周敏</td></tr><tr><td>打印机</td><td>PR-2461</td><td>7898</td><td>李伟</td></tr></table>",
+  "pred_text": "<table><tr><td>设备名称</td><td>规格型号</td><td>数量</td><td>保管人(样例271)</td></tr><tr><td>扫描仪</td><td>SK-2551</td><td>3529</td><td>周敏</td></tr><tr><td>打印机</td><td>PR-2461</td><td>7898</td><td>李伟</td></tr></table>"
+}

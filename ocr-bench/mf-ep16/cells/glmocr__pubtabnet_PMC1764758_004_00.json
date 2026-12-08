@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC1764758_004_00",
+  "engine": "glmocr",
+  "text": "<table><thead><tr><th rowspan=\"2\">Response</th><th colspan=\"2\">Symptom Improvement</th></tr><tr><th>No.</th><th>%</th></tr></thead><tbody><tr><td>CR+PR</td><td>1+5</td><td>18.2</td></tr><tr><td>SD</td><td>12</td><td>36.3</td></tr><tr><td>PD</td><td>0</td><td>0</td></tr><tr><td>Total</td><td>18</td><td>54.5</td></tr></tbody></table>",
+  "confidence": 1.0,
+  "table_html": "<table><thead><tr><th rowspan=\"2\">Response</th><th colspan=\"2\">Symptom Improvement</th></tr><tr><th>No.</th><th>%</th></tr></thead><tbody><tr><td>CR+PR</td><td>1+5</td><td>18.2</td></tr><tr><td>SD</td><td>12</td><td>36.3</td></tr><tr><td>PD</td><td>0</td><td>0</td></tr><tr><td>Total</td><td>18</td><td>54.5</td></tr></tbody></table>",
+  "error_type": "",
+  "teds": 0.881,
+  "cer": 0.0114,
+  "excluded": false
+}

@@ -14,7 +14,9 @@
  "license": "IAM-line（Teklia/IAM-line · MIT）",
  "license_evidence": "okraPDF 基准文明示 MIT-licensed hosted on HF（2026-11-28 核）",
  "publishable": true,
- "episode_refs": [],
+ "episode_refs": [
+  "ep15"
+ ],
  "tag_basis": {
   "pipeline": "import"
  },

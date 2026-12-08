@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC5366109_003_00",
+  "engine": "glmocr",
+  "text": "<table><thead><tr><th></th><th></th><th>Laboratory-confirmed VL (from BC-CE)<sup>a</sup><br>VL &lt;50 copies/mL<br>VL ≥50 copies/mL</th><th>PPV (95% CI)</th><th>NPV (95% CI)</th><th>LR+ (95% CI)</th><th>LR− (95% CI)</th></tr></thead><tbody><tr><td>SeF-report VL (from CH4WOS)</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Undetectable (i.e. &lt;50 copies/mL)</td><td>267</td><td>18</td><td>93.7 (90.2–96.2)</td><td>80.4 (66.9–90.2)</td><td>3.2 (2.1–4.6)</td><td>0.05 (0.03–0.10)</td></tr><tr><td>Detectable (i.e. ≥50 copies/mL)</td><td>10</td><td>41</td><td></td><td></td><td></td><td></td></tr></tbody></table>",
+  "confidence": 1.0,
+  "table_html": "<table><thead><tr><th></th><th></th><th>Laboratory-confirmed VL (from BC-CE)<sup>a</sup><br>VL &lt;50 copies/mL<br>VL ≥50 copies/mL</th><th>PPV (95% CI)</th><th>NPV (95% CI)</th><th>LR+ (95% CI)</th><th>LR− (95% CI)</th></tr></thead><tbody><tr><td>SeF-report VL (from CH4WOS)</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Undetectable (i.e. &lt;50 copies/mL)</td><td>267</td><td>18</td><td>93.7 (90.2–96.2)</td><td>80.4 (66.9–90.2)</td><td>3.2 (2.1–4.6)</td><td>0.05 (0.03–0.10)</td></tr><tr><td>Detectable (i.e. ≥50 copies/mL)</td><td>10</td><td>41</td><td></td><td></td><td></td><td></td></tr></tbody></table>",
+  "error_type": "",
+  "teds": 0.7059,
+  "cer": 0.5877,
+  "excluded": false
+}

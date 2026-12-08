@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC4003957_018_00",
+  "engine": "paddleocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 8.032,
+  "pred_text": "Exercise plan\nDate: 2013/08/17 Time: 2:30 pm Frequency: 3-4 times/ week\nGoal: Exercise regularly\nCardiopulmonary training\nNo\nGoal of exercise\nType of exercise\nIntensity of exercise\n1\nCardiopulmonary\nfunction improvement\nSwimming\nModerate\n2\nCardiopulmonary\nBrisk walking\nModerate\nfunction improvement\n2\nCardiopulmonary\nfunction improvement\nBicycle\nModerate\nResistance training\nNo\nGoal of exercise\nType of exercise\nIntensity of exercise\n1\nUpper limb improvement\nCore muscle training\nHigh (15–20 times)\n2\nUpper limb improvement\nLow bridge\nHigh (15–20 times)\n3\nUpper limb improvement\nHand training\nModerate (12–15 times)\n4\nUpper limb improvement\nHyperextension\nHigh (15–20 times)\n5\nUpper limb improvement\nLow back training\nModerate (12–15 times)\n6\nLower limb improvement\nWall squat\nHigh (15–20 times)\n7\nLower limb improvement\nSquat\nHigh (15–20 times)\n8\nLower limb improvement\nLow limb training\nHigh (15–20 times)\nStretch training\nNo\nGoal of exercise\nType of exercise\nIntensity of exercise\nFlexibility improvement\nPilatisi\nHigh (3-4 rounds, repeat fifteen\nminutes per round)\n2\nFlexibility improvement\nYoga\nHigh (3-4 rounds, repeat fifteen\nminutes per round)",
+  "pred_html": "<table><tr><td>Exercise plan</td><td>Date: 2013/08/17 Time: 2:30 pm Frequency: 3-4 times/ week</td><td>Goal: Exercise regularly</td><td>Cardiopulmonary training</td><td>No</td><td>Goal of exercise</td><td>Type of exercise</td><td>Intensity of exercise</td><td>1</td><td>Cardiopulmonary</td><td>function improvement</td><td>Swimming</td></tr></table>"
+}

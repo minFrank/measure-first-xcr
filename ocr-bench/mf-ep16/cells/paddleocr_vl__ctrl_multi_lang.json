@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_multi_lang",
+  "engine": "paddleocr_vl",
+  "teds": 0.8947,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 238.797,
+  "pred_text": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>Model / 模型</td><td style='text-align: center; word-wrap: break-word;'>Params / 参数量</td><td style='text-align: center; word-wrap: break-word;'>WER / 词错率</td><td style='text-align: center; word-wrap: break-word;'>Status / 状态</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>Whisper-large-v3</td><td style='text-align: center; word-wrap: break-word;'>1550M</td><td style='text-align: center; word-wrap: break-word;'>9.8%</td><td style='text-align: center; word-wrap: break-word;'>Released / 已发布</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>FunASR-Paraformer</td><td style='text-align: center; word-wrap: break-word;'>220M</td><td style='text-align: center; word-wrap: break-word;'>11.2%</td><td style='text-align: center; word-wrap: break-word;'>Released / 已发布</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>SenseVoice-Small</td><td style='text-align: center; word-wrap: break-word;'>234M</td><td style='text-align: center; word-wrap: break-word;'>10.5%</td><td style='text-align: center; word-wrap: break-word;'>Released / 已发布</td></tr></table>",
+  "pred_html": "<table><tr><td>Model / 模型</td><td>Params / 参数量</td><td>WER / 词错率</td><td>Status / 状态</td></tr><tr><td>Whisper-large-v3</td><td>1550M</td><td>9.8%</td><td>Released / 已发布</td></tr><tr><td>FunASR-Paraformer</td><td>220M</td><td>11.2%</td><td>Released / 已发布</td></tr><tr><td>SenseVoice-Small</td><td>234M</td><td>10.5%</td><td>Released / 已发布</td></tr></table>"
+}

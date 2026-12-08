@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_multi_level_header",
+  "engine": "paddleocr",
+  "teds": 0.3371,
+  "cer": 0.6522,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 4.095,
+  "pred_text": "2026年上半年营收（万元）\n部门\n一季度\n二季度\n同比\n线上\n线下\n线上\n线下\n华东\n128.4\n96.2\n141.7\n88.5\n+12.3%\n华南\n98.1\n74.6\n105.3\n70.2\n+8.7%\n华北\n76.5\n63.8\n81.2\n59.4\n+5.1%",
+  "pred_html": "<table><tr><td>2026年上半年营收（万元）</td><td>部门</td><td>一季度</td><td>二季度</td><td>同比</td><td>线上</td><td>线下</td><td>线上</td><td>线下</td><td>华东</td><td>128.4</td><td>96.2</td></tr></table>"
+}

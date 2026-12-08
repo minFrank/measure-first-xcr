@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3907710_006_00",
+  "engine": "rapid_table",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1.455,
+  "pred_text": "Number CS US Magnitude Interval (s) 1 [1.0.0] [1.1,0,0] 0.8 2 2 [0.1,0] [1.0,1,0] 0.5 3 3 [0,0.1] [1,0,1,1] 1.0 4",
+  "pred_html": "<html><body><table><tr><td>Number</td><td>CS</td><td>US</td><td>Magnitude</td><td>Interval (s)</td></tr><tr><td>1</td><td>[1.0.0]</td><td>[1.1,0,0]</td><td>0.8</td><td>2</td></tr><tr><td>2</td><td>[0.1,0]</td><td>[1.0,1,0]</td><td>0.5</td><td>3</td></tr><tr><td>3</td><td>[0,0.1]</td><td>[1,0,1,1]</td><td>1.0</td><td>4</td></tr></table></body></html>"
+}

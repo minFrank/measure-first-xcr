@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC2753619_002_00",
+  "engine": "struct_eqtable",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1564.344,
+  "pred_text": "\\begin{tabular}{cccccc}\n\\hline\nTrait & Number of Phenotypes & Mean & Standard Deviation & Minimum & Maximum \\\\\n\\hline\n\\texttt{SCS} & 1058 & -0.1024 & 0.383 & -1.211 & 1.072 \\\\\n\\hline\n\\end{tabular}",
+  "pred_html": "<table><tr><td>\\begin{tabular}{cccccc}\n\\hline\nTrait</td><td>Number of Phenotypes</td><td>Mean</td><td>Standard Deviation</td><td>Minimum</td><td>Maximum</td></tr><tr><td>\\hline\n\\texttt{SCS}</td><td>1058</td><td>-0.1024</td><td>0.383</td><td>-1.211</td><td>1.072</td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}

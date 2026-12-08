@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3653128_012_00",
+  "engine": "paddleocr",
+  "teds": 0.2202,
+  "cer": 0.9216,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 6.822,
+  "pred_text": "Area\nMean location (mm)\nReferences\nDistance (mm)\n(Talairach coordinates)\nx\ny\nz\nSTS\n50\n-40\n12\nGrosbras et al., 2005\n1.61\nPMV\n-50\n5\n22\nMayka et al., 2006\n0.83\nIPL\n-32\n-40\n52\nBlangero et al., 2009\n11.84\nVIP\n38\n-44\n46\nBremmer et al., 2001\n1.64\nFEF\n31\n-2\n47\nPaus, 1996\n2.32\nSPL\n23\n-64\n44\nNickel and Seitz, 2005\n11.07\nmIPS\n18\n-60\n54\nBlangero et al., 2009\n14.71\nM1\n-37\n-21\n58\nMayka et al., 2006\n5.20\nS1\n-40\n-24\n50\nMayka et al., 2008\n2.12\nAG\n36.3\n-70.5\n42.6\nVesia et al., 2010\n8.97\nSMA\n-2\n-7\n55\nMayka et al., 2006\n4.57\nSPOC\n9.5\n-80.6\n44.2\nVesia et al., 2010\n10.44\nPMd\n-30\n-4\n58\nMayka et al., 2006\n11.30",
+  "pred_html": "<table><tr><td>Area</td><td>Mean location (mm)</td><td>References</td><td>Distance (mm)</td><td>(Talairach coordinates)</td><td>x</td><td>y</td><td>z</td><td>STS</td><td>50</td><td>-40</td><td>12</td></tr></table>"
+}

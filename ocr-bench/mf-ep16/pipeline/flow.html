@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>实测线（B 线）流水线全景</title>
+<style>
+  :root{
+    --bg:#f7f9fc; --card:#fff; --ink:#1d1d1f; --sub:#6e6e73; --line:#e3e8f0;
+    --blue:#0071e3; --green:#0a8f4a; --amber:#c77700; --red:#d93025; --grey:#9aa4b2;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);
+    font:15px/1.7 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+    padding:28px 16px 64px}
+  .wrap{max-width:1080px;margin:0 auto}
+  header{margin-bottom:26px}
+  h1{font-size:26px;font-weight:700;letter-spacing:.3px}
+  .lede{color:var(--sub);font-size:14px;margin-top:8px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:22px;margin-bottom:20px;box-shadow:0 1px 3px rgba(20,30,50,.04)}
+  h2{font-size:16px;font-weight:700;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+  h2 .dot{width:7px;height:7px;border-radius:50%;background:var(--blue)}
+
+  /* 流程 */
+  .flow{display:flex;flex-direction:column;gap:0}
+  .stage{display:flex;gap:14px;position:relative;padding-bottom:6px}
+  .rail{width:44px;flex:0 0 44px;display:flex;flex-direction:column;align-items:center}
+  .badge{width:44px;height:30px;border-radius:8px;display:flex;align-items:center;
+    justify-content:center;font-size:12px;font-weight:700;color:#fff;background:var(--grey);flex:0 0 auto}
+  .badge.ok{background:var(--green)}
+  .badge.warn{background:var(--amber)}
+  .badge.wait{background:var(--grey)}
+  .badge.gate{background:var(--blue)}
+  .conn{flex:1;width:2px;background:var(--line);margin:4px 0}
+  .body{flex:1;padding-bottom:14px}
+  .row1{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .name{font-weight:650;font-size:15px}
+  .who{font-size:11px;padding:2px 7px;border-radius:5px;border:1px solid var(--line);color:var(--sub)}
+  .who.script{background:#eef4ff;border-color:#d3e2ff;color:#2257b0}
+  .who.agent{background:#f0f7f2;border-color:#d5e9dd;color:#1f7a4d}
+  .who.human{background:#fff6ea;border-color:#f3e0c4;color:#a86200}
+  .desc{color:var(--sub);font-size:13px;margin-top:3px}
+  .art{font-size:12px;color:var(--grey);margin-top:3px;font-family:ui-monospace,Menlo,Consolas,monospace}
+  .state{font-size:12.5px;margin-top:5px}
+  .state.g{color:var(--green)} .state.a{color:var(--amber)} .state.n{color:var(--grey)}
+
+  /* 表 */
+  table{width:100%;border-collapse:collapse;font-size:13.5px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--sub);font-weight:600;font-size:12.5px;background:#fafbfd}
+  code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;
+    background:#f3f5f9;padding:1px 5px;border-radius:4px}
+  .pill{display:inline-block;font-size:11.5px;padding:1px 8px;border-radius:999px}
+  .pill.ok{background:#e8f6ee;color:var(--green)}
+  .pill.warn{background:#fdf3e3;color:var(--amber)}
+  .pill.wait{background:#f1f3f7;color:var(--sub)}
+  .note{background:#fffaf0;border-left:3px solid var(--amber);padding:11px 14px;border-radius:0 8px 8px 0;
+    font-size:13.5px;color:#5c4a20;margin-top:12px}
+  .note b{color:#8a5a00}
+  footer{color:var(--grey);font-size:12px;text-align:center;margin-top:26px}
+
+  @media(max-width:760px){
+    body{padding:18px 12px 48px}
+    h1{font-size:21px}
+    .card{padding:16px;border-radius:12px}
+    th,td{padding:8px 7px;font-size:12.5px}
+    .tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+    table{min-width:620px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>实测线（B 线）流水线全景</h1>
+    <div class="lede">mf-ep16 表格识别实测 · 11 段 · 每段有真动作与产物 · 闸门带前置条件</div>
+  </header>
+
+  <div class="card">
+    <h2><span class="dot"></span>流程（当前状态）</h2>
+    <div class="flow">
+
+      <div class="stage"><div class="rail"><div class="badge ok">B0</div><div class="conn"></div></div>
+        <div class="body"><div class="row1"><span class="name">立项</span><span class="who human">人</span></div>
+        <div class="desc">定赛道（表格识别，不含提取）、定期号、定判据</div></div></div>
+
+      <div class="stage"><div class="rail"><div class="badge ok">B1</div><div class="conn"></div></div>
+        <div class="body"><div class="row1"><span class="name">输入清单</span><span class="who script">脚本</span></div>
+        <div class="desc">核对样本：图是否齐、GT 是否齐</div>
+        <div class="art">→ B1_inputs.json</div>
+        <div class="state g">✅ 62 张图 / 62 个 GT 全齐</div></div></div>
+
+      <div class="stage"><div class="rail"><div class="badge ok">B2</div><div class="conn"></div></div>
+        <div class="body"><div class="row1"><span class="name">选型 · 许可核验</span><span class="who script">脚本</span></div>
+        <div class="desc">7 个引擎的许可证 + 是否可商用</div>
+        <div class="art">→ B2_licenses.json</div>
+        <div class="state g">✅ 7 明确（Hunyuan 商用条款待核实）</div></div></div>
+
+      <div class="stage"><div class="rail"><div class="badge ok">B3</div><div class="conn"></div></div>
+        <div class="body"><div class="row1"><span class="name">跑测脚本就位</span><span class="who script">脚本</span></div>
+        <div class="desc">判分器 / 适配器 / 批跑脚本三件齐 + 判分模块可导入</div>
+        <div class="art">→ B3_scripts.json</div>
+        <div class="state g">✅ 3/3 就位</div></div></div>
+
+      <div class="stage"><div class="rail"><div class="badge warn">B4</div><div class="conn"></div></div>
+        <div class="body"><div class="row1"><span class="name">跑测执行</span><span class="who script">脚本</span></div>
+        <div class="desc">每个引擎的样本覆盖率（必须有数据才算跑过）</div>
+        <div class="art">→ B4_coverage.json</div>
+        <div class="state a">⚠️ 6/7 引擎满格（StructEqTable 缺 26 格，补跑中）</div></div></div>
+
+      <div class="stage"><div class="rail"><div class="badge ok">B5</div><div class="conn"></div></div>
+        <div class="body"><div class="row1"><span class="name">数据回收</span><span class="who script">脚本</span></div>
+        <div class="desc">统计落盘格数、异常格（失败计 0 不剔除）</div>
+        <div class="art">→ B5_collect.json</div>
+        <div class="state g">✅ 530 格 / 异常 0</div></div></div>
+
+      <div class="stage"><div class="rail"><div class="badge ok">B6</div><div class="conn"></div></div>
+        <div class="body"><div class="row1"><span class="name">机械打分</span><span class="who script">脚本</span></div>
+        <div class="desc">重判 + 汇总，产出 TEDS 榜单</div>
+        <div class="art">→ B6_score.json</div>
+        <div class="state g">✅ 7 引擎出榜</div></div></div>
+
+      <div class="stage"><div class="rail"><div class="badge ok">B7</div><div class="conn"></div></div>
+        <div class="body"><div class="row1"><span class="name">失败复核</span><span class="who script">脚本</span></div>
+        <div class="desc">挑出低分样本，归类失败原因</div>
+        <div class="art">→ B7_failures.json</div>
+        <div class="state g">✅ TEDS&lt;0.3 共 40/530（7.5%）</div></div></div>
+
+      <div class="stage"><div class="rail"><div class="badge ok">B8</div><div class="conn"></div></div>
+        <div class="body"><div class="row1"><span class="name">质量守卫</span><span class="who script">脚本</span></div>
+        <div class="desc">绝对化用语、图数、字数、数字一致性</div>
+        <div class="art">→ B8_guard.json</div>
+        <div class="state g">✅ 4072 字 / 2 图 / 绝对化 0</div></div></div>
+
+      <div class="stage"><div class="rail"><div class="badge gate">B9</div><div class="conn"></div></div>
+        <div class="body"><div class="row1"><span class="name">真人闸门</span><span class="who human">人</span></div>
+        <div class="desc"><b>前置条件：B4 必须 ok（数据满）+ B8 必须 ok（质量过）</b></div>
+        <div class="state n">⏳ 未签 —— 被 B4 的 warn 拦住了（这正是修好的地方）</div></div></div>
+
+      <div class="stage"><div class="rail"><div class="badge wait">B10</div></div>
+        <div class="body"><div class="row1"><span class="name">成稿 · 入库</span><span class="who human">人</span></div>
+        <div class="desc">签字后归档、更新知识库/榜单</div>
+        <div class="state n">⏳ 等 B9</div></div></div>
+
+    </div>
+  </div>
+
+  <div class="card">
+    <h2><span class="dot"></span>自动衔接（解决「建议传不回流水线」）</h2>
+    <div class="tblwrap">
+      <table>
+        <tr><th>环节</th><th>机制</th></tr>
+        <tr><td>StructEqTable 补跑</td><td>等覆盖满 62 + 批跑进程退出（双条件，防误判）</td></tr>
+        <tr><td>自动重跑</td><td>衔接器触发 <code>mf-ep16-pipeline.py</code> 重跑 B1→B8（幂等，不重复堆积）</td></tr>
+        <tr><td>状态回写</td><td>B4 由 <span class="pill warn">warn</span> 转 <span class="pill ok">ok</span>，闸门自动解锁</td></tr>
+        <tr><td>通知</td><td>日志写「B4 已过 —— 可以签 B9」，我会告诉你</td></tr>
+      </table>
+    </div>
+    <div class="note">
+      <b>之前的问题</b>：B9 闸门只检查 B8，数据缺了也能签；「等 Struct 补完」只是我说过的一句话，流水线不知道。<br>
+      <b>现在</b>：B9 同时检查 B4 + B8；补跑完成会自动重跑并回写状态，闸门自己解锁。
+    </div>
+  </div>
+
+  <div class="card">
+    <h2><span class="dot"></span>三段职责划分</h2>
+    <div class="tblwrap">
+      <table>
+        <tr><th>执行者</th><th>管什么</th><th>本线涉及</th></tr>
+        <tr><td><span class="who script">script</span></td><td>可重复、可验证的机器动作</td><td>B1-B8（核对/跑测/打分/守卫）</td></tr>
+        <tr><td><span class="who agent">agent</span></td><td>需要判断但不签字的分析</td><td>B2 选型判断、B7 失败归因</td></tr>
+        <tr><td><span class="who human">人</span></td><td>签字放行 / 立项 / 成稿</td><td>B0、B9、B10</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <footer>mf-ep16 · 流水线状态快照 · 2026-12-08</footer>
+</div>
+</body>
+</html>

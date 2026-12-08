@@ -1,0 +1,13 @@
+{
+  "sample_id": "ctrl_simple_2x3",
+  "engine": "hunyuanocr",
+  "text": "<table><tr><td>姓名</td><td>部门</td><td>工号</td></tr><tr><td>张明</td><td>研发</td><td>1024</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<table><tr><td>姓名</td><td>部门</td><td>工号</td></tr><tr><td>张明</td><td>研发</td><td>1024</td></tr></table>",
+  "error_type": "",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "pred_html": "<table><tr><td>姓名</td><td>部门</td><td>工号</td></tr><tr><td>张明</td><td>研发</td><td>1024</td></tr></table>",
+  "pred_text": "<table><tr><td>姓名</td><td>部门</td><td>工号</td></tr><tr><td>张明</td><td>研发</td><td>1024</td></tr></table>"
+}

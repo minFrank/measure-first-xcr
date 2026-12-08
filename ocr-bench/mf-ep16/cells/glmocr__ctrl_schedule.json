@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_schedule",
+  "engine": "glmocr",
+  "text": "<table class=\"table table-bordered\"><thead><tr><th>时间</th><th>周一</th><th>周二</th><th>周三</th></tr></thead><tbody><tr><td>08:00</td><td>数学</td><td>语文</td><td>英语</td></tr><tr><td>10:00</td><td>物理</td><td>化学</td><td>生物</td></tr></tbody></table>",
+  "confidence": 1.0,
+  "table_html": "<table class=\"table table-bordered\"><thead><tr><th>时间</th><th>周一</th><th>周二</th><th>周三</th></tr></thead><tbody><tr><td>08:00</td><td>数学</td><td>语文</td><td>英语</td></tr><tr><td>10:00</td><td>物理</td><td>化学</td><td>生物</td></tr></tbody></table>",
+  "error_type": "",
+  "teds": 0.8333,
+  "cer": 0.0,
+  "excluded": false
+}

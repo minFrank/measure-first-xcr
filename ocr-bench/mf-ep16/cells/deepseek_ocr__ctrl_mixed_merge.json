@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_mixed_merge",
+  "engine": "deepseek_ocr",
+  "text": "<|ref|>table<|/ref|><|det|>[[10, 33, 310, 320]]<|/det|>\n<table><tr><td rowspan=\"2\">类别</td><td colspan=\"2\">销量</td></tr><tr><td>一月</td><td>二月</td></tr><tr><td>硬件</td><td>320</td><td>410</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<|ref|>table<|/ref|><|det|>[[10, 33, 310, 320]]<|/det|>\n<table><tr><td rowspan=\"2\">类别</td><td colspan=\"2\">销量</td></tr><tr><td>一月</td><td>二月</td></tr><tr><td>硬件</td><td>320</td><td>410</td></tr></table>",
+  "error_type": "",
+  "teds": 0.8261,
+  "cer": 1.04,
+  "excluded": false
+}

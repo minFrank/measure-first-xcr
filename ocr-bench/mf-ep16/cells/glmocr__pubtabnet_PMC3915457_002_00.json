@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3915457_002_00",
+  "engine": "glmocr",
+  "text": "<table><thead><tr><th colspan=\"7\">Grade</th></tr><tr><th>Adverse event</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr></thead><tbody><tr><td>Neuropathy-sensory</td><td>Normal</td><td>Asymptomatic; loss of deep tendon reflexes or paresthesia (including tingling) but not interfering with function</td><td>Sensory alteration or paresthesia (including tingling), interfering with function but not interfering with ADL</td><td>Sensory alteration or paresthesia interfering with ADL</td><td>Disabling</td><td>Death</td></tr><tr><td>In this study</td><td>33(64%)</td><td>9(17.6%)</td><td>7(13.7%)</td><td>2(3.9%)</td><td>0</td><td>0</td></tr></tbody></table>",
+  "confidence": 1.0,
+  "table_html": "<table><thead><tr><th colspan=\"7\">Grade</th></tr><tr><th>Adverse event</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr></thead><tbody><tr><td>Neuropathy-sensory</td><td>Normal</td><td>Asymptomatic; loss of deep tendon reflexes or paresthesia (including tingling) but not interfering with function</td><td>Sensory alteration or paresthesia (including tingling), interfering with function but not interfering with ADL</td><td>Sensory alteration or paresthesia interfering with ADL</td><td>Disabling</td><td>Death</td></tr><tr><td>In this study</td><td>33(64%)</td><td>9(17.6%)</td><td>7(13.7%)</td><td>2(3.9%)</td><td>0</td><td>0</td></tr></tbody></table>",
+  "error_type": "",
+  "teds": 0.7767,
+  "cer": 0.3196,
+  "excluded": false
+}

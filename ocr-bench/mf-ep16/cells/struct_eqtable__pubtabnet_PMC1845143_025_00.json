@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC1845143_025_00",
+  "engine": "struct_eqtable",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 501.269,
+  "pred_text": "\\begin{tabular}{lllll}\n\\hline\nProvince & Total population & Population exposed & Percentage of the total & Percentage of the total \\\\\n& & & population (province level) & population (country level) \\\\\n\\hline\nTehran & 12,030,891 & 7,547,300 & 63 & 19 \\\\\nKhuzestan & 4,281,555 & 3,311,495 & 77 & 8 \\\\\nEast Azerbaijan & 3,837,415 & 3,051,983 & 80 & 8 \\\\\nMazandaran & 3,023,111 & 2,661,996 & 88 & 7 \\\\\nGilan & 2,574,801 & 2,284,661 & 89 & 6 \\\\\nKhorasan & 7,026,625 & 2,228,333 & 32 & 6 \\\\\nFars & 4,439,231 & 2,091,992 & 47 & 6 \\\\\nWest Azerbaijan & 2,898,891 & 1,824,729 & 63 & 5 \\\\\nKermanshah & 2,064,701 & 1,553,533 & 75 & 4 \\\\\nGolestan & 1,652,543 & 1,442,763 & 87 & 4 \\\\\n\\hline\n\\end{tabular}",
+  "pred_html": "<table><tr><td>\\begin{tabular}{lllll}\n\\hline\nProvince</td><td>Total population</td><td>Population exposed</td><td>Percentage of the total</td><td>Percentage of the total</td></tr><tr><td></td><td></td><td></td><td>population (province level)</td><td>population (country level)</td></tr><tr><td>\\hline\nTehran</td><td>12,030,891</td><td>7,547,300</td><td>63</td><td>19</td></tr><tr><td>Khuzestan</td><td>4,281,555</td><td>3,311,495</td><td>77</td><td>8</td></tr><tr><td>East Azerbaijan</td><td>3,837,415</td><td>3,051,983</td><td>80</td><td>8</td></tr><tr><td>Mazandaran</td><td>3,023,111</td><td>2,661,996</td><td>88</td><td>7</td></tr><tr><td>Gilan</td><td>2,574,801</td><td>2,284,661</td><td>89</td><td>6</td></tr><tr><td>Khorasan</td><td>7,026,625</td><td>2,228,333</td><td>32</td><td>6</td></tr><tr><td>Fars</td><td>4,439,231</td><td>2,091,992</td><td>47</td><td>6</td></tr><tr><td>West Azerbaijan</td><td>2,898,891</td><td>1,824,729</td><td>63</td><td>5</td></tr><tr><td>Kermanshah</td><td>2,064,701</td><td>1,553,533</td><td>75</td><td>4</td></tr><tr><td>Golestan</td><td>1,652,543</td><td>1,442,763</td><td>87</td><td>4</td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}

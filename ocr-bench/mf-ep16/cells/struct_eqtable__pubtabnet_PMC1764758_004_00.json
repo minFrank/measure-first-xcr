@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC1764758_004_00",
+  "engine": "struct_eqtable",
+  "teds": 0.7826,
+  "cer": 1.1364,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 729.315,
+  "pred_text": "\\begin{tabular}{l l l l}\n\\hline\nResponse & \\multicolumn{3}{c}{Symptom Improvement} \\\\\n\\hline\n & No. &  \\% & \\\\\n\\hline\nCR+PR & 1+5 & 18.2 & \\\\\nSD & 12 & 36.3 & \\\\\nPD & 0 & 0 & \\\\\n\\hline\nTotal & 18 & 54.5 & \\\\\n\\hline\n\\end{tabular}",
+  "pred_html": "<table><tr><td>\\begin{tabular}{l l l l}\n\\hline\nResponse</td><td>\\multicolumn{3}{c}{Symptom Improvement}</td></tr><tr><td>\\hline</td><td>No.</td><td>\\%</td><td></td></tr><tr><td>\\hline\nCR+PR</td><td>1+5</td><td>18.2</td><td></td></tr><tr><td>SD</td><td>12</td><td>36.3</td><td></td></tr><tr><td>PD</td><td>0</td><td>0</td><td></td></tr><tr><td>\\hline\nTotal</td><td>18</td><td>54.5</td><td></td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}

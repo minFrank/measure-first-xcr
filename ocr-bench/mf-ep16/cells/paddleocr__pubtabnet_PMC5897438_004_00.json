@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC5897438_004_00",
+  "engine": "paddleocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 3.58,
+  "pred_text": "Primer name\nPrimer sequence (5'-3)\nTntrsf12a sense\nCOCCAGTACACACGGAAACAA\nTntrsf12a antisense\nIL6 sense\nGOCCACCAAGAACGATAGTCA\nIL6 antisense\nACCAGCATCAGTCCCAAGAAG\nCol3a1 sense\nColBa1 antisanse\nAGCGGCTGAGTTTTATGACG\nPla2g2f sense\nTACGGCTGCTACTGCGGG\nCAGGTGTAGAAGGCTGTGGG\nPla2g2f antisense\nGTAGACCCCAGOGGGACAT\nGAPDH sense\nTGGTGAAGCAGGCATCTGAG\nGAPDH antsense\nTGCTGTTGAAGTCGCAGGAG",
+  "pred_html": "<table><tr><td>Primer name</td><td>Primer sequence (5'-3)</td><td>Tntrsf12a sense</td><td>COCCAGTACACACGGAAACAA</td><td>Tntrsf12a antisense</td><td>IL6 sense</td><td>GOCCACCAAGAACGATAGTCA</td><td>IL6 antisense</td><td>ACCAGCATCAGTCCCAAGAAG</td><td>Col3a1 sense</td><td>ColBa1 antisanse</td><td>AGCGGCTGAGTTTTATGACG</td></tr></table>"
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC2311275_003_00",
+  "engine": "paddleocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 3.637,
+  "pred_text": "Genetic regulators\nTFs\nSigma factors\nOthers\nTotal\nMetabolic effector\n40\n00\n190200\nEffector related to metabolism (ion, PTS component)\n8\n59\n8\nNo effector\n287\n90\n13\nPutative metabolic effector\n8\nUnknown effector\n0\nTotal\n65\n9\n21\n95",
+  "pred_html": "<table><tr><td>Genetic regulators</td><td>TFs</td><td>Sigma factors</td><td>Others</td><td>Total</td><td>Metabolic effector</td><td>40</td><td>00</td><td>190200</td><td>Effector related to metabolism (ion, PTS component)</td><td>8</td><td>59</td></tr></table>"
+}

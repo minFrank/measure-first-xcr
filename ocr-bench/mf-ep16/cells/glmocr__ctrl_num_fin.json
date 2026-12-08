@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_num_fin",
+  "engine": "glmocr",
+  "text": "<table class=\"table table-bordered\"><thead><tr><th>科目</th><th>本期</th><th>上期</th></tr></thead><tbody><tr><td>营业收入</td><td>1,250,000</td><td>980,000</td></tr><tr><td>营业成本</td><td>860,000</td><td>720,000</td></tr><tr><td>净利润</td><td>390,000</td><td>260,000</td></tr></tbody></table>",
+  "confidence": 1.0,
+  "table_html": "<table class=\"table table-bordered\"><thead><tr><th>科目</th><th>本期</th><th>上期</th></tr></thead><tbody><tr><td>营业收入</td><td>1,250,000</td><td>980,000</td></tr><tr><td>营业成本</td><td>860,000</td><td>720,000</td></tr><tr><td>净利润</td><td>390,000</td><td>260,000</td></tr></tbody></table>",
+  "error_type": "",
+  "teds": 0.871,
+  "cer": 0.0,
+  "excluded": false
+}

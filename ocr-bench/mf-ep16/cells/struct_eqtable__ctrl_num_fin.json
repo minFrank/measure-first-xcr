@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_num_fin",
+  "engine": "struct_eqtable",
+  "teds": 0.8254,
+  "cer": 0.9868,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 317.539,
+  "pred_text": "\\begin{tabular}{|l|l|l|}\n\\hline\n\\textbf{科目} & \\textbf{本期} & \\textbf{上期} \\\\\n\\hline\n\\textbf{营业收入} & 1,250,000 & 980,000 \\\\\n\\hline\n\\textbf{营业成本} & 860,000 & 720,000 \\\\\n\\hline\n\\textbf{净利润} & 390,000 & 260,000 \\\\\n\\hline\n\\end{tabular}",
+  "pred_html": "<table><tr><td>\\begin{tabular}{|l|l|l|}\n\\hline\n科目</td><td>本期</td><td>上期</td></tr><tr><td>\\hline\n营业收入</td><td>1,250,000</td><td>980,000</td></tr><tr><td>\\hline\n营业成本</td><td>860,000</td><td>720,000</td></tr><tr><td>\\hline\n净利润</td><td>390,000</td><td>260,000</td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}

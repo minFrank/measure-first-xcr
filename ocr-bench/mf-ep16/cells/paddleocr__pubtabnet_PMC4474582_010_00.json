@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC4474582_010_00",
+  "engine": "paddleocr",
+  "teds": 0.3929,
+  "cer": 0.834,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 2.46,
+  "pred_text": "English\nSpanish\nTotal\n#Syn #Concepts #Syn\n#Concepts #Syn\n#Concepts\nDisorder\n3,975\n3,063 2,231\n857 1,866\n1,602 4,362\n3,275\nFinding\n1,690\n759 2,855\n1,018\nBody\n5,554\n2,747 5,076\n2,616 7,077\n3,295\nStructure\nProcedure\n557\n405 536\n377 775\n501",
+  "pred_html": "<table><tr><td>English</td><td>Spanish</td><td>Total</td><td>#Syn #Concepts #Syn</td><td>#Concepts #Syn</td><td>#Concepts</td><td>Disorder</td><td>3,975</td><td>3,063 2,231</td><td>857 1,866</td><td>1,602 4,362</td><td>3,275</td></tr></table>"
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3472200_004_00",
+  "engine": "struct_eqtable",
+  "teds": 0.8772,
+  "cer": 0.6089,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1567.045,
+  "pred_text": "\\begin{tabular}{lllllll}\n\\hline\n\\textbf{Type of reconstruction} & \\multicolumn{2}{l}{\\textbf{Mode of injury}} & \\multicolumn{3}{l}{\\textbf{Total}} \\\\ \\cline{2-3} \\cline{4-6} \n & \\textbf{Blunt trauma} & \\textbf{Gunshot injury} & \\textbf{Landmine injury} & \\textbf{Sharp object} & \\textbf{N} & \\textbf{\\%} \\\\ \\hline\nPrimary armputation & - & 1 & 6 & - & 7 & 5.8 \\\\ \\hline\nDeath causalsities & 1 & 3 & - & - & 4 & 3.3 \\\\ \\hline\nVascular reconstruction & 15 & 34 & 4 & 56 & 109 & 90.8 \\\\ \\hline\n\\textbf{Total} & \\textbf{16} & \\textbf{38} & \\textbf{10} & \\textbf{56} & \\textbf{120} & \\textbf{100.0} \\\\ \\hline\n\\end{tabular}",
+  "pred_html": "<table><tr><td>\\begin{tabular}{lllllll}\n\\hline\nType of reconstruction</td><td>\\multicolumn{2}{l}{Mode of injury}</td><td>\\multicolumn{3}{l}{Total}</td></tr><tr><td>\\cline{2-3} \\cline{4-6}</td><td>Blunt trauma</td><td>Gunshot injury</td><td>Landmine injury</td><td>Sharp object</td><td>N</td><td>\\%</td></tr><tr><td>\\hline\nPrimary armputation</td><td>-</td><td>1</td><td>6</td><td>-</td><td>7</td><td>5.8</td></tr><tr><td>\\hline\nDeath causalsities</td><td>1</td><td>3</td><td>-</td><td>-</td><td>4</td><td>3.3</td></tr><tr><td>\\hline\nVascular reconstruction</td><td>15</td><td>34</td><td>4</td><td>56</td><td>109</td><td>90.8</td></tr><tr><td>\\hline\nTotal</td><td>16</td><td>38</td><td>10</td><td>56</td><td>120</td><td>100.0</td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}

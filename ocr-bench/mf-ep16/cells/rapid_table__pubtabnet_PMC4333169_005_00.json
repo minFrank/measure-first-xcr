@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC4333169_005_00",
+  "engine": "rapid_table",
+  "teds": 0.7697,
+  "cer": 0.5245,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1.678,
+  "pred_text": "Outcome expectancy stage Independent variable Nullig 609 = u snoued Multiparous n 801 (%) u 1 pvalue (%) u 1 p-value Age 602 (99) 05 25 773 (97) 03 37 Education 599 (98) .06 .14 (6) ELL 02 .66 Childbirth knowledge 595 (98) 19* .03 773 (97) D9* .01 History miscarriage 602 (99) 07 60 774 (97) .02 .66 Supportive partner 594 (98) D7 11 765 (96) 10** .01 Preferred birth 594 (98) .10° .01 (56) 09 .10** .01 Pain 2°º trimester 601 (99) .10° .01 (96) uu 05 14 WDEQ 597 (98) oLE (5) 195) 36** EPDS 602 (99) .14** 100 774 (97) .15**",
+  "pred_html": "<html><body><table><tr><td></td><td colspan=\"6\">Outcome expectancy stage</td></tr><tr><td>Independent variable</td><td colspan=\"3\">Nullig 609 = u snoued</td><td colspan=\"3\">Multiparous n 801</td></tr><tr><td></td><td>(%) u</td><td>1</td><td>pvalue</td><td>(%) u</td><td>1</td><td>p-value</td></tr><tr><td>Age</td><td>602 (99)</td><td>05</td><td>25</td><td>773 (97)</td><td>03</td><td>37</td></tr><tr><td>Education</td><td>599 (98)</td><td>.06</td><td>.14</td><td>(6) ELL</td><td>02</td><td>.66</td></tr><tr><td>Childbirth knowledge</td><td>595 (98)</td><td>19*</td><td>.03</td><td>773 (97)</td><td>D9*</td><td>.01</td></tr><tr><td>History miscarriage</td><td>602 (99)</td><td>07</td><td>60</td><td>774 (97)</td><td>.02</td><td>.66</td></tr><tr><td>Supportive partner</td><td>594 (98)</td><td>D7</td><td>11</td><td>765 (96)</td><td>10**</td><td>.01</td></tr><tr><td>Preferred birth</td><td>594 (98)</td><td>.10°</td><td>.01</td><td>(56) 09</td><td>.10**</td><td>.01</td></tr><tr><td>Pain 2°º trimester</td><td>601 (99)</td><td>.10°</td><td>.01</td><td>(96) uu</td><td>05</td><td>14</td></tr><tr><td>WDEQ</td><td>597 (98)</td><td>oLE</td><td><.001</td><td>(5) 195)</td><td>36**</td><td><.001</td></tr><tr><td>EPDS</td><td>602 (99)</td><td>.14**</td><td>100</td><td>774 (97)</td><td>.15**</td><td><.001</td></tr></table></body></html>"
+}

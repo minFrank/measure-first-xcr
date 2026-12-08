@@ -1,0 +1,13 @@
+{
+  "sample_id": "ctrl_rowspan",
+  "engine": "hunyuanocr",
+  "text": "<table><tr><td rowspan=\"2\">语文</td><td>期中</td><td>90</td></tr><tr><td>期末</td><td>88</td></tr><tr><td rowspan=\"2\">数学</td><td>期中</td><td>95</td></tr><tr><td>期末</td><td>92</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<table><tr><td rowspan=\"2\">语文</td><td>期中</td><td>90</td></tr><tr><td>期末</td><td>88</td></tr><tr><td rowspan=\"2\">数学</td><td>期中</td><td>95</td></tr><tr><td>期末</td><td>92</td></tr></table>",
+  "error_type": "",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "pred_html": "<table><tr><td rowspan=\"2\">语文</td><td>期中</td><td>90</td></tr><tr><td>期末</td><td>88</td></tr><tr><td rowspan=\"2\">数学</td><td>期中</td><td>95</td></tr><tr><td>期末</td><td>92</td></tr></table>",
+  "pred_text": "<table><tr><td rowspan=\"2\">语文</td><td>期中</td><td>90</td></tr><tr><td>期末</td><td>88</td></tr><tr><td rowspan=\"2\">数学</td><td>期中</td><td>95</td></tr><tr><td>期末</td><td>92</td></tr></table>"
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC4222643_005_00",
+  "engine": "paddleocr",
+  "teds": 0.2273,
+  "cer": 0.7885,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 4.075,
+  "pred_text": "Factor label\nMean\n(SD)\nMedian\n(IQR)\nCronbach\n(a)\nNo. of\nitems\nSeeing Functions\n1.4 (0.50)\n1.2 (0.50)\n0.86\nParticipation\n6\n2\nMoving Around and\n1.2 (0.40)\n1.0 (0.20)\n0.85\nCommunication\n5\nEmotional Function\n1.5 (0.51)\n1.4 (0.40)\n0.84\n5\nWalking Around\nObstacies\n1.3 (0.46)\n1.0 (0.33)\n0.81\n3\n5\nLight\n1.8 (0.66)\n1.6 (1.00)\n0.86\n5\nSeeing Functions\n1.1 (0.31)\n1.0 (0.00)\n0.78\nDomestic & social Life\n4\n7 Mobility\n1.4 (0.47)\n1.3 (0.67)\n0.68\n3",
+  "pred_html": "<table><tr><td>Factor label</td><td>Mean</td><td>(SD)</td><td>Median</td><td>(IQR)</td><td>Cronbach</td><td>(a)</td><td>No. of</td><td>items</td><td>Seeing Functions</td><td>1.4 (0.50)</td><td>1.2 (0.50)</td></tr></table>"
+}

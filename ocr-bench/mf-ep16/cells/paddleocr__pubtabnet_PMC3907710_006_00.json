@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3907710_006_00",
+  "engine": "paddleocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 2.947,
+  "pred_text": "Number\nCS\nus\nMagnitudo\nInterval (s)\n1\n[1.0.0]\n[1,1,0,0]\n0.8\n2\n2\n[0.1,0]\n[1, 0, 1, 0]\n0.5\nM\n3\n[0, 0.1]\n[1, 0, 1, 1]\n1.0\n4",
+  "pred_html": "<table><tr><td>Number</td><td>CS</td><td>us</td><td>Magnitudo</td><td>Interval (s)</td><td>1</td><td>[1.0.0]</td><td>[1,1,0,0]</td><td>0.8</td><td>2</td><td>2</td><td>[0.1,0]</td></tr></table>"
+}

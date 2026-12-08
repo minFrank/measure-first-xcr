@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3924227_007_00",
+  "engine": "paddleocr",
+  "teds": 0.2488,
+  "cer": 0.8569,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 6.331,
+  "pred_text": "Normal Walking\nMuscles point load (N)\nX\ny\nz\nPoint load\nHip contact\n-378\n-229.6\n-16044\nP0\nAbductor\n406\n30.1\n605.5\nP1\nTensor fascia lata, proximal part\n50.4\n812\n92.4\nP1\nTensor fascia lata, distal part\n-3.5\n-4.9\n-133\nP1\nVastus lateralis\n-6.3\n1295\n-650.3\nP2\nStairs Climbing\nMuscles point load (N)\nx\ny\nz\nPoint load\nHip contact\n-415.1\n-424.2\n-1654.1\nP0\nAbductor\n490.7\n201.6\n594.3\nP1\nIlio-tibial tract, proximal part\n73.5\n-21\n89.6\nP1\nllio-tibial tract, distal part\n-3.5\n-5.6\n-117.6\nP!\nTensor fascia lata, proximal part\n212\n34.3\n20.3\nP1\nTensor fascia lata, distal part\n-1.4\n-2.1\n-45.5\nP1\nVastus lateralis\n-15.4\n156.8\n-945.7\nP2\nVastus medialis\n-61.6\n2772\n-1869.7\nP3",
+  "pred_html": "<table><tr><td>Normal Walking</td><td>Muscles point load (N)</td><td>X</td><td>y</td><td>z</td><td>Point load</td><td>Hip contact</td><td>-378</td><td>-229.6</td><td>-16044</td><td>P0</td><td>Abductor</td></tr></table>"
+}

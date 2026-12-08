@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC2064926_005_00",
+  "engine": "struct_eqtable",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 580.302,
+  "pred_text": "\\begin{tabular}{lllll}\n\\hline\n\\textbf{Condition} & \\textbf{Realistic low} & \\textbf{Overestimators} & \\textbf{Underestimators} & \\textbf{Realistic high} \\\\\n& \\textbf{category} & & & \\textbf{category} \\\\\n\\hline\nQS & 16 & 16.4 & 17.2 & 50.4 \\\\\nSQ & 17.8 & 15.2 & 13.7 & 53.3 \\\\\n\\hline\n\\end{tabular}",
+  "pred_html": "<table><tr><td>\\begin{tabular}{lllll}\n\\hline\nCondition</td><td>Realistic low</td><td>Overestimators</td><td>Underestimators</td><td>Realistic high</td></tr><tr><td></td><td>category</td><td></td><td></td><td>category</td></tr><tr><td>\\hline\nQS</td><td>16</td><td>16.4</td><td>17.2</td><td>50.4</td></tr><tr><td>SQ</td><td>17.8</td><td>15.2</td><td>13.7</td><td>53.3</td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}

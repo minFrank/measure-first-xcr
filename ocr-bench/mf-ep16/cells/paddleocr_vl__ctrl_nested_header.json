@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_nested_header",
+  "engine": "paddleocr_vl",
+  "teds": 0.7586,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 49.193,
+  "pred_text": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td rowspan=\"2\">地区</td><td colspan=\"2\">上半年</td><td colspan=\"2\">下半年</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>营收</td><td style='text-align: center; word-wrap: break-word;'>利润</td><td style='text-align: center; word-wrap: break-word;'>营收</td><td style='text-align: center; word-wrap: break-word;'>利润</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>华东</td><td style='text-align: center; word-wrap: break-word;'>820</td><td style='text-align: center; word-wrap: break-word;'>210</td><td style='text-align: center; word-wrap: break-word;'>900</td><td style='text-align: center; word-wrap: break-word;'>240</td></tr></table>",
+  "pred_html": "<table><tr><td rowspan=\"2\">地区</td><td colspan=\"2\">上半年</td><td colspan=\"2\">下半年</td></tr><tr><td>营收</td><td>利润</td><td>营收</td><td>利润</td></tr><tr><td>华东</td><td>820</td><td>210</td><td>900</td><td>240</td></tr></table>"
+}

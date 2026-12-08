@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC4333169_005_00",
+  "engine": "struct_eqtable",
+  "teds": 0.1326,
+  "cer": 1.0355,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1417.391,
+  "pred_text": "\\begin{tabular}{l|ll|ll|ll}\n\\hline\n\\multicolumn{7}{c}{\\textbf{Outcome expectancy 1'' stage}} \\\\\n\\hline\n\\textbf{Independent variable} & \\multicolumn{3}{l|}{\\textbf{Nulliparous n = 609}} & \\multicolumn{3}{l}{\\textbf{Multiparous n = 801}} \\\\\n\\hline\n& n (9\\%) &",
+  "pred_html": "<table><tr><td>\\begin{tabular}{l|ll|ll|ll}\n\\hline\n\\multicolumn{7}{c}{Outcome expectancy 1'' stage}</td></tr><tr><td>\\hline\nIndependent variable</td><td>\\multicolumn{3}{l|}{Nulliparous n = 609}</td><td>\\multicolumn{3}{l}{Multiparous n = 801}</td></tr><tr><td>\\hline</td><td>n (9\\%)</td><td></td></tr></table>"
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_nested_header",
+  "engine": "rapid_table",
+  "teds": 0.6774,
+  "cer": 0.0909,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 0.966,
+  "pred_text": "地区 上半年 下半年 营收 利润 营收 利润 华东 820 210 006 240",
+  "pred_html": "<html><body><table><tr><td rowspan=\"2\">地区</td><td colspan=\"2\">上半年</td><td colspan=\"2\">下半年</td><td rowspan=\"2\"></td></tr><tr><td>营收</td><td>利润</td><td>营收</td><td>利润</td></tr><tr><td>华东</td><td>820</td><td>210</td><td>006</td><td>240</td><td></td></tr></table></body></html>"
+}

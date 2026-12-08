@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_simple_2x3",
+  "engine": "struct_eqtable",
+  "teds": 0.8,
+  "cer": 2.9048,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 308.304,
+  "pred_text": "\\begin{tabular}{|l|l|l|}\n\\hline\n姓名 & 部门 & 工号 \\\\\n\\hline\n张明 & 研发 & 1024 \\\\\n\\hline\n\\end{tabular}",
+  "pred_html": "<table><tr><td>\\begin{tabular}{|l|l|l|}\n\\hline\n姓名</td><td>部门</td><td>工号</td></tr><tr><td>\\hline\n张明</td><td>研发</td><td>1024</td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}

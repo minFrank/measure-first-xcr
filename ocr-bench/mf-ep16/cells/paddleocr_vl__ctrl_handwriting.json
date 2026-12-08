@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_handwriting",
+  "engine": "paddleocr_vl",
+  "teds": 0.8919,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 255.986,
+  "pred_text": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>姓名</td><td style='text-align: center; word-wrap: break-word;'>单位</td><td style='text-align: center; word-wrap: break-word;'>电话</td><td style='text-align: center; word-wrap: break-word;'>备注</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>李建军</td><td style='text-align: center; word-wrap: break-word;'>三车间</td><td style='text-align: center; word-wrap: break-word;'>13805623177</td><td style='text-align: center; word-wrap: break-word;'>夜班</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>王秀兰</td><td style='text-align: center; word-wrap: break-word;'>质检部</td><td style='text-align: center; word-wrap: break-word;'>13907218843</td><td style='text-align: center; word-wrap: break-word;'></td></tr><tr><td style='text-align: center; word-wrap: break-word;'>张海涛</td><td style='text-align: center; word-wrap: break-word;'>二车间</td><td style='text-align: center; word-wrap: break-word;'>15802336610</td><td style='text-align: center; word-wrap: break-word;'>调岗</td></tr></table>",
+  "pred_html": "<table><tr><td>姓名</td><td>单位</td><td>电话</td><td>备注</td></tr><tr><td>李建军</td><td>三车间</td><td>13805623177</td><td>夜班</td></tr><tr><td>王秀兰</td><td>质检部</td><td>13907218843</td><td></td></tr><tr><td>张海涛</td><td>二车间</td><td>15802336610</td><td>调岗</td></tr></table>"
+}

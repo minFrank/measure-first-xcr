@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_ultra_wide",
+  "engine": "paddleocr",
+  "teds": 0.3333,
+  "cer": 0.733,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 6.446,
+  "pred_text": "编号\n名称\n规格\n材质\n单重(g)\n库存\n单价(元)\n供应商\nW-0012\n轴承座\nφ45×120\n铸铁 HT250\n860\n1,280\n45.60\n恒力精工\nW-0013\n连接轴\nφ32×305\n45#钢\n1,420\n640\n88.20\n中信机械\nW-0014\n密封圈\nφ58×3.5\n氟橡胶\n18\n12,500\n2.35\n华密橡塑\nW-0015\n齿轮\nm2 z28\n20CrMnTi\n2,150\n320\n156.00\n恒力精工",
+  "pred_html": "<table><tr><td>编号</td><td>名称</td><td>规格</td><td>材质</td><td>单重(g)</td><td>库存</td><td>单价(元)</td><td>供应商</td><td>W-0012</td><td>轴承座</td><td>φ45×120</td><td>铸铁 HT250</td></tr></table>"
+}

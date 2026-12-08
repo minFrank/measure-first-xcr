@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_header_2row",
+  "engine": "glmocr",
+  "text": "<table class=\"table table-bordered\"><thead><tr><th colspan=\"2\">一季度</th><th colspan=\"2\">二季度</th></tr><tr><th>计划</th><th>实际</th><th>计划</th><th>实际</th></tr></thead><tbody><tr><td>100</td><td>98</td><td>120</td><td>125</td></tr></tbody></table>",
+  "confidence": 1.0,
+  "table_html": "<table class=\"table table-bordered\"><thead><tr><th colspan=\"2\">一季度</th><th colspan=\"2\">二季度</th></tr><tr><th>计划</th><th>实际</th><th>计划</th><th>实际</th></tr></thead><tbody><tr><td>100</td><td>98</td><td>120</td><td>125</td></tr></tbody></table>",
+  "error_type": "",
+  "teds": 0.9615,
+  "cer": 0.0,
+  "excluded": false
+}

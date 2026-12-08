@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC5198506_004_00",
+  "engine": "rapid_table",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1.188,
+  "pred_text": "NC SIV substrates (min−1) HIV-1 substrates (min−3)} (a) SV (1.25 μM) 0.12 ±0.016 0.20 ± 0.021 HIV-1 (1.25 μM) E900平6€0 SE00キ 8ED (b) SIV (1.25 μM) 000干/800 0.064 ± 0.004 HIV-1 (1.25 μM) 0.20 ± 0.01 0.17 ± 0.01",
+  "pred_html": "<html><body><table><tr><td>NC</td><td>SIV substrates (min−1)</td><td>HIV-1 substrates (min−3)}</td></tr><tr><td colspan=\"3\">(a)</td></tr><tr><td>SV (1.25 μM)</td><td>0.12 ±0.016</td><td>0.20 ± 0.021</td></tr><tr><td>HIV-1 (1.25 μM)</td><td>E900平6€0</td><td>SE00キ 8ED</td></tr><tr><td colspan=\"3\">(b)</td></tr><tr><td>SIV (1.25 μM)</td><td>000干/800</td><td>0.064 ± 0.004</td></tr><tr><td>HIV-1 (1.25 μM)</td><td>0.20 ± 0.01</td><td>0.17 ± 0.01</td></tr></table></body></html>"
+}

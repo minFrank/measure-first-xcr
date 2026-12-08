@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC5769428_004_00",
+  "engine": "paddleocr",
+  "teds": 0.425,
+  "cer": 0.6503,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 5.065,
+  "pred_text": "Item descriptions\nn (n%)\nHave you been verbally\nabused in your work\nplace in the past 12\nmonths?\nYes\n312 (527)\nNo\n280 (47.3)\nHave you been sexually\nharassed in your workplace\nin the past 12 months?\nYes\n72 (12.2)\nNo\n520 (87.8)\nHave you been physically\nabused in your workplace\nin the past 12 months?\nYes\n53 (9.0)\nNo\n539 (91.0)\nHow concerned are you\nabout violence (min = 1,\nmax = 5, mean = 3.05,\nSD = 1.51)\nNumber of years in\nnursing (min = 1\nmax = 40, mean = 7.38,\nSD = 9.53)",
+  "pred_html": "<table><tr><td>Item descriptions</td><td>n (n%)</td><td>Have you been verbally</td><td>abused in your work</td><td>place in the past 12</td><td>months?</td><td>Yes</td><td>312 (527)</td><td>No</td><td>280 (47.3)</td><td>Have you been sexually</td><td>harassed in your workplace</td></tr></table>"
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_header_2row",
+  "engine": "struct_eqtable",
+  "teds": 0.5283,
+  "cer": 3.0541,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 315.735,
+  "pred_text": "\\begin{tabular}{|c|c|c|c|}\n\\hline\n\\multicolumn{2}{|c|}{\\textbf{一季度}} & \\multicolumn{2}{c|}{\\textbf{二季度}} \\\\\n\\hline\n\\textbf{计划} & \\textbf{实际} & \\textbf{计划} & \\textbf{实际} \\\\\n\\hline\n100 & 98 & 120 & 125 \\\\\n\\hline\n\\end{tabular}",
+  "pred_html": "<table><tr><td>\\begin{tabular}{|c|c|c|c|}\n\\hline\n\\multicolumn{2}{|c|}{一季度}</td><td>\\multicolumn{2}{c|}{二季度}</td></tr><tr><td>\\hline\n计划</td><td>实际</td><td>计划</td><td>实际</td></tr><tr><td>\\hline\n100</td><td>98</td><td>120</td><td>125</td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}

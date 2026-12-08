@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_simple_2x3",
+  "engine": "deepseek_ocr",
+  "text": "<|ref|>table<|/ref|><|det|>[[10, 23, 312, 225]]<|/det|>\n<table><tr><td>姓名</td><td>部门</td><td>工号</td></tr><tr><td>张明</td><td>研发</td><td>1024</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<|ref|>table<|/ref|><|det|>[[10, 23, 312, 225]]<|/det|>\n<table><tr><td>姓名</td><td>部门</td><td>工号</td></tr><tr><td>张明</td><td>研发</td><td>1024</td></tr></table>",
+  "error_type": "",
+  "teds": 0.8,
+  "cer": 1.2381,
+  "excluded": false
+}

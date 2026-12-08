@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_empty_header",
+  "engine": "rapid_table",
+  "teds": 0.3663,
+  "cer": 1.443,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 0.917,
+  "pred_text": "产量 合格率 一号线 白班 1,240 98.6% 夜班 1,105 97.2% 二号线 白班 980 99.1% 夜班 912 98.4%",
+  "pred_html": "<html><body><table><tr><td></td><td></td><td></td><td>产量</td><td>合格率</td><td rowspan=\"8\"></td></tr><tr><td>一号线</td><td>白班</td><td></td><td>1,240</td><td>98.6%</td></tr><tr><td></td><td></td><td>夜班</td><td>1,105</td><td>97.2%</td></tr><tr><td>二号线</td><td></td><td>白班</td><td>980</td><td>99.1%</td></tr><tr><td></td><td></td><td>夜班</td><td>912</td><td>98.4%</td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td></tr></table></body></html>"
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_mixed_merge",
+  "engine": "rapid_table",
+  "teds": 0.9048,
+  "cer": 0.08,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 0.988,
+  "pred_text": "类别 销量 一月 二月 硬件 320 410",
+  "pred_html": "<html><body><table><tr><td rowspan=\"2\">类别</td><td colspan=\"2\">销量</td><td rowspan=\"2\"></td></tr><tr><td>一月</td><td>二月</td></tr><tr><td>硬件</td><td>320</td><td>410</td><td></td></tr></table></body></html>"
+}

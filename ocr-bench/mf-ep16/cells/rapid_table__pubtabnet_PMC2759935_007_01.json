@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC2759935_007_01",
+  "engine": "rapid_table",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 2.558,
+  "pred_text": "Subnetwork Dimer formation Monomer binding Dimer binding IG-T IG-K SRG INI CRNT ab no no no yes yes yes saf yes abcd no yes* no no no ou no yes abc no yes no no no no yes yes abe yes no no no ou yes yes yes abefg yes ou yer' no no no no no abef yes no yer no no no yes yes abcde yes yes* no no no no no yas abcdefg yes yes* yes* no no no no no abcdef yes yes* yer no no no no yes abce yes yes no no no no yes yes abcef yes yes yer no ou no yes yes obcefg yes yes yes* no no no no no",
+  "pred_html": "<html><body><table><tr><td>Subnetwork</td><td>Dimer formation</td><td>Monomer binding</td><td>Dimer binding</td><td colspan=\"5\"></td></tr><tr><td></td><td></td><td></td><td></td><td>IG-T</td><td>IG-K</td><td>SRG</td><td>INI</td><td>CRNT</td></tr><tr><td>ab</td><td>no</td><td>no</td><td>no</td><td>yes</td><td>yes</td><td>yes</td><td>saf</td><td>yes</td></tr><tr><td>abcd</td><td>no</td><td>yes*</td><td>no</td><td>no</td><td>no</td><td>ou</td><td>no</td><td>yes</td></tr><tr><td>abc</td><td>no</td><td>yes</td><td>no</td><td>no</td><td>no</td><td>no</td><td>yes</td><td>yes</td></tr><tr><td>abe</td><td>yes</td><td>no</td><td>no</td><td>no</td><td>ou</td><td>yes</td><td>yes</td><td>yes</td></tr><tr><td>abefg</td><td>yes</td><td>ou</td><td>yer'</td><td>no</td><td>no</td><td>no</td><td>no</td><td>no</td></tr><tr><td>abef</td><td>yes</td><td>no</td><td>yer</td><td>no</td><td>no</td><td>no</td><td>yes</td><td>yes</td></tr><tr><td>abcde</td><td>yes</td><td>yes*</td><td>no</td><td>no</td><td>no</td><td>no</td><td>no</td><td>yas</td></tr><tr><td>abcdefg</td><td>yes</td><td>yes*</td><td>yes*</td><td>no</td><td>no</td><td>no</td><td>no</td><td>no</td></tr><tr><td>abcdef</td><td>yes</td><td>yes*</td><td>yer</td><td>no</td><td>no</td><td>no</td><td>no</td><td>yes</td></tr><tr><td>abce</td><td>yes</td><td>yes</td><td>no</td><td>no</td><td>no</td><td>no</td><td>yes</td><td>yes</td></tr><tr><td>abcef</td><td>yes</td><td>yes</td><td>yer</td><td>no</td><td>ou</td><td>no</td><td>yes</td><td>yes</td></tr><tr><td>obcefg</td><td>yes</td><td>yes</td><td>yes*</td><td>no</td><td>no</td><td>no</td><td>no</td><td>no</td></tr></table></body></html>"
+}

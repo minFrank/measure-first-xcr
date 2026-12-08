@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_empty_header",
+  "engine": "paddleocr_vl",
+  "teds": 0.8605,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 258.667,
+  "pred_text": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>产量</td><td style='text-align: center; word-wrap: break-word;'>合格率</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>一号线</td><td style='text-align: center; word-wrap: break-word;'>白班</td><td style='text-align: center; word-wrap: break-word;'>1,240</td><td style='text-align: center; word-wrap: break-word;'>98.6%</td></tr><tr><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>夜班</td><td style='text-align: center; word-wrap: break-word;'>1,105</td><td style='text-align: center; word-wrap: break-word;'>97.2%</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>二号线</td><td style='text-align: center; word-wrap: break-word;'>白班</td><td style='text-align: center; word-wrap: break-word;'>980</td><td style='text-align: center; word-wrap: break-word;'>99.1%</td></tr><tr><td style='text-align: center; word-wrap: break-word;'></td><td style='text-align: center; word-wrap: break-word;'>夜班</td><td style='text-align: center; word-wrap: break-word;'>912</td><td style='text-align: center; word-wrap: break-word;'>98.4%</td></tr></table>",
+  "pred_html": "<table><tr><td></td><td></td><td>产量</td><td>合格率</td></tr><tr><td>一号线</td><td>白班</td><td>1,240</td><td>98.6%</td></tr><tr><td></td><td>夜班</td><td>1,105</td><td>97.2%</td></tr><tr><td>二号线</td><td>白班</td><td>980</td><td>99.1%</td></tr><tr><td></td><td>夜班</td><td>912</td><td>98.4%</td></tr></table>"
+}

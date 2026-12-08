@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_merged_corner",
+  "engine": "paddleocr",
+  "teds": 0.4691,
+  "cer": 0.6354,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 5.041,
+  "pred_text": "季度达成率\n区域\nQ1\nQ2\nQ3\n北京\n102%\n98%\n105%\n北方\n天津\n96%\n101%\n99%\n上海\n110%\n108%\n112%\n南方\n广州\n99%\n97%\n103%",
+  "pred_html": "<table><tr><td>季度达成率</td><td>区域</td><td>Q1</td><td>Q2</td><td>Q3</td><td>北京</td><td>102%</td><td>98%</td><td>105%</td><td>北方</td><td>天津</td><td>96%</td></tr></table>"
+}

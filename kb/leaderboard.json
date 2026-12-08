@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "generated_by": "scripts/kb_leaderboard.py",
- "generated_at": "2026-11-28 15:50:11",
+ "generated_at": "2026-12-08 20:59:18",
  "criteria_note": "只有 criteria_ref 相同的期理论上可合榜；本文件按期分榜，不做跨期总排名",
  "boards": [
   {
@@ -242,6 +242,45 @@
      "weights_sha": "47f449d1bb652a1302b1854ae2c216d0b7b28e509cc794d5ce0a94af29ce2a40",
      "criteria_version": "cer-v1@1",
      "gt_version": "240640c187d62b1ee43b5c14e9981329ed75feea8f7c17d16bdc8e44ab631d90",
+     "tie_group": null,
+     "p90": null
+    }
+   ]
+  },
+  {
+   "episode": "ep15",
+   "date": "2026-12-05",
+   "criteria_ref": "cer-v1@1",
+   "gt_version": "",
+   "samples": 150,
+   "ranked_by": "cer_median（升序，越低越好）",
+   "order_note": "同期内排序；跨期不合并见文件尾 notes",
+   "rows": [
+    {
+     "engine": "hunyuan_vl",
+     "cells": 150,
+     "cells_ok": 150,
+     "samples": 150,
+     "cer_median": 0.05515,
+     "wall_median_s": 260.8,
+     "peak_rss_mb_median": null,
+     "weights_sha": null,
+     "criteria_version": "cer-v1@1",
+     "gt_version": "",
+     "tie_group": null,
+     "p90": null
+    },
+    {
+     "engine": "deepseek_vl_v2",
+     "cells": 150,
+     "cells_ok": 150,
+     "samples": 150,
+     "cer_median": 0.1577,
+     "wall_median_s": 301.05,
+     "peak_rss_mb_median": null,
+     "weights_sha": null,
+     "criteria_version": "cer-v1@1",
+     "gt_version": "",
      "tie_group": null,
      "p90": null
     }

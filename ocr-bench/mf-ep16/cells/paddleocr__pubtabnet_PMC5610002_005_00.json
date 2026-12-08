@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC5610002_005_00",
+  "engine": "paddleocr",
+  "teds": 0.1075,
+  "cer": 0.9462,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 15.629,
+  "pred_text": "Clinical characteristic\n<1 % TPS\n≥1 % TPS\n<5% TPS\n≥5% TPS\n<50% TPS\n≥50% TPS\nMale, n (%)\n9 (36)\n16 (64)\n10 (40)\n15 (60)\n14 (56)\n11 (44)\nFemale, n (%)\n4 (17.4)\n19 (82.6)\n6 (26.1)\n17 (73.9)\n12 (52.2)\n11 (47.8)\nChi-square:\n2.101\n1.043\n0.071\np-value:\n0.1472\n0.3071\n0.79\n<67 years old, n (%)\n8 (30.8)\n18 (69.2)\n10 (38.5)\n16 (61.5)\n16 (61.5)\n10 (38.5)\n≥67 years old, n (%)\n5 (22.7)\n17 (77.3)\n6 (27.3)\n16 (82.7)\n10 (45.4)\n12 (54.6)\nChi-square:\n0.39\n0.671\n1.242\np-value:\n0.5323\n0.4127\n0.2651\nSmokers, n (%)\n8 (21)\n30 (79)\n10 (26.3)\n28 (73.7)\n19 (50)\n19 (50)\nNon-smokers, n (%)\n5 (50)\n5 (50)\n6 (60)\n4 (40)\n7 (70)\n3 (30)\nChi-square:\n3.359\n4.042\n1.276\np-value:\n0.0668\n0.0444\n0.2586\nSCC, n (%)\n1 (7.1)\n13 (92.9)\n2 (14.3)\n12 (85.7)\n4 (28.6)\n10 (71.4)\nNon-SCC, n (%)\n12 (35.3)\n22 (64.7)\n14 (41.2)\n20 (58.8)\n22 (64.7)\n12 (35.3)\nChi-square:\n3.98\n3.227\n5.215\np-value:\n0.0460\n0.0724\n0.0224\nEarly stages (I-IIIA) , n (%)\n7 (20.6)\n27 (79.4)\n9 (26.5)\n25 (73.5)\n19 (55.9)\n15 (44.1)\nAdvanced stages (IIIB-IV),\n6 (42.9)\n8 (57.1)\n7 (50)\n7 (50)\n7 (50)\n7 (50)\nn (%)\nChi-square:\n2.49\n2.471\n0.138\np-value:\n0.1146\n0.116\n0.7103\nFFPE tissue, n (%)\n10 (23.3)\n33 (76.7)\n13 (30.2)\n30 (79.8)\n23 (53.5)\n20 (46.5)\nCellblock, n (%)\n3 (60)\n2 (40)\n3 (60)\n2 (40)\n3 (60)\n2 (40)\nChi-square:\n3.062\n1.786\n0.077\np-value:\n0.08\n0.1814\n0.7814\nEGFR wt, n (%)\n10 (24.4)\n31 (75.6)\n13 (31.7)\n28 (68.3)\n22 (53.7)\n19 (46.3)\nEGFR mut, n (%)\n3 (42.9)\n4 (57.1)\n3 (42.9)\n4 (57.1)\n4 (57.1)\n3 (42.9)\nChi-square:\n1.033\n0.334\n0.029\np-value:\n0.3095\n0.5633\n0.8648\nALK rearrangement, n (%)\n3 (100)\n0 (25)\n3 (100)\n0 (100)\n3 (100)\n0 (100)\nNo ALK rearrangement, n (%)\n10 (22.7)\n34 (77.3)\n13 (29.5)\n31 (70.5)\n23 (52.3)\n21 (47.7)\nChi-square:\n8.381\n6.209\n2.588\np-value:\n0.0038\n0.0127\n0.1077",
+  "pred_html": "<table><tr><td>Clinical characteristic</td><td><1 % TPS</td><td>≥1 % TPS</td><td><5% TPS</td><td>≥5% TPS</td><td><50% TPS</td><td>≥50% TPS</td><td>Male, n (%)</td><td>9 (36)</td><td>16 (64)</td><td>10 (40)</td><td>15 (60)</td></tr></table>"
+}

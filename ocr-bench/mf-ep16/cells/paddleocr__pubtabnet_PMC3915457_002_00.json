@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3915457_002_00",
+  "engine": "paddleocr",
+  "teds": 0.6154,
+  "cer": 0.8222,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 3.952,
+  "pred_text": "Grade\nAdverse event\n0\n1\n2\n3\n4\n5\nNormal\nAsymptomatic;\nSensory\nSensory\nDisabling\nDeath\nloss of deep\nalteration or\nalteration\nor\ntendon reflexes\nparesthesia\nor\nparesthesia\nNeuropathy-sensory\n(including\nparesthesia\ntingling).\ninterfering\n(including\nwith ADL\ninterfering\ntingling) but\nnot\nwith\nfunction\ninterfering\nwith\nbut not\nfunction\ninterfering\nwith ADL\nIn this study\n33(64%)\n9(17.6%)\n7(13.7%)\n2(3.9%)\n0\n0",
+  "pred_html": "<table><tr><td>Grade</td><td>Adverse event</td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>Normal</td><td>Asymptomatic;</td><td>Sensory</td><td>Sensory</td></tr></table>"
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_mixed_merge",
+  "engine": "glmocr",
+  "text": "<table class=\"table table-bordered\"><thead><tr><th rowspan=\"2\">类别</th><th colspan=\"2\">销量</th></tr><tr><th>一月</th><th>二月</th></tr></thead><tbody><tr><td>硬件</td><td>320</td><td>410</td></tr></tbody></table>",
+  "confidence": 1.0,
+  "table_html": "<table class=\"table table-bordered\"><thead><tr><th rowspan=\"2\">类别</th><th colspan=\"2\">销量</th></tr><tr><th>一月</th><th>二月</th></tr></thead><tbody><tr><td>硬件</td><td>320</td><td>410</td></tr></tbody></table>",
+  "error_type": "",
+  "teds": 0.75,
+  "cer": 0.0,
+  "excluded": false
+}

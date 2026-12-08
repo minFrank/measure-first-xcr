@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_cross_page",
+  "engine": "rapid_table",
+  "teds": 0.7395,
+  "cer": 0.1186,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1.04,
+  "pred_text": "附件2：设备清单（续） 序号 设备名称 型号 数量 单价(元) 11 空压机 GA-37 86,500 12 冷却塔 CT-200 42,800 13 配电柜 GGD-2 15,600 合计 325,400",
+  "pred_html": "<html><body><table><tr><td></td><td colspan=\"4\">附件2：设备清单（续）</td><td></td></tr><tr><td>序号</td><td>设备名称</td><td>型号</td><td>数量</td><td>单价(元)</td><td></td></tr><tr><td>11</td><td>空压机</td><td>GA-37</td><td></td><td>86,500</td><td></td></tr><tr><td>12</td><td>冷却塔</td><td>CT-200</td><td></td><td>42,800</td><td></td></tr><tr><td>13</td><td>配电柜</td><td>GGD-2</td><td></td><td></td><td>15,600</td></tr><tr><td>合计</td><td></td><td></td><td></td><td></td><td>325,400</td></tr></table></body></html>"
+}

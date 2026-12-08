@@ -1,0 +1,541 @@
+{
+  "episode": "mf-ep16",
+  "metric": "TEDS",
+  "sampling": {
+    "paper": "PubTabNet (docling-project/PubTabNet_OTSL) 中筛选含 rowspan/colspan 的表格，取 34 张，覆盖 6-400 单元格；单表一页、人工裁切（含表题与表头，不含表注）",
+    "ctrl": "自造：HTML 渲染后截图，覆盖三级表头/行列同跨/嵌套表/空表头/8列超宽/倾斜拍照/手写体/跨页续表/无边框密集/数字格式/中英混排 共 11 类",
+    "cn": "自造中文业务表单 4 张，结构简单（用于验证基础可用性，无区分度）"
+  },
+  "samples": [
+    {
+      "id": "pubtabnet_PMC1764758_004_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC1764758_004_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC2678110_006_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC2678110_006_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC2987887_006_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC2987887_006_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC3189129_002_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC3189129_002_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC3203030_010_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC3203030_010_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC3207944_003_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC3207944_003_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC3216462_005_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC3216462_005_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC3271237_005_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC3271237_005_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC3472200_004_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC3472200_004_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC3604957_002_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC3604957_002_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC3653128_012_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC3653128_012_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC3673892_003_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC3673892_003_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC3795317_003_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC3795317_003_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC3897948_007_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC3897948_007_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC3915457_002_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC3915457_002_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC3924227_007_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC3924227_007_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC4107617_005_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC4107617_005_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC4222643_005_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC4222643_005_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC4235437_007_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC4235437_007_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC4333169_005_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC4333169_005_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC4383069_004_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC4383069_004_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC4474582_010_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC4474582_010_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC4573298_004_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC4573298_004_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC4678080_004_01",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC4678080_004_01\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC4823891_009_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC4823891_009_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC4942939_003_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC4942939_003_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC5029229_003_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC5029229_003_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC5334698_008_02",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC5334698_008_02\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC5366109_003_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC5366109_003_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC5525088_003_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC5525088_003_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC5610002_005_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC5610002_005_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC5769428_004_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC5769428_004_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC5793366_003_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC5793366_003_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "pubtabnet_PMC6051025_001_00",
+      "bucket": "paper",
+      "source": "PubTabNet（docling-project/PubTabNet_OTSL）",
+      "license": "CDLA-Sharing-1.0",
+      "cut": "人工裁切",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\pubtabnet_PMC6051025_001_00\\img.png",
+      "gt": "html_restored → gt_table.html"
+    },
+    {
+      "id": "form_01",
+      "bucket": "cn",
+      "source": "自造",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\form_01\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "gen_form_01",
+      "bucket": "cn",
+      "source": "自造",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\gen_form_01\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "gen_form_02",
+      "bucket": "cn",
+      "source": "自造",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\gen_form_02\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "gen_form_03",
+      "bucket": "cn",
+      "source": "自造",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\gen_form_03\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "ctrl_borderless_dense",
+      "bucket": "ctrl",
+      "source": "自造（HTML 渲染截图）",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\ctrl_borderless_dense\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "ctrl_colspan",
+      "bucket": "ctrl",
+      "source": "自造（HTML 渲染截图）",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\ctrl_colspan\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "ctrl_cross_page",
+      "bucket": "ctrl",
+      "source": "自造（HTML 渲染截图）",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\ctrl_cross_page\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "ctrl_empty_cells",
+      "bucket": "ctrl",
+      "source": "自造（HTML 渲染截图）",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\ctrl_empty_cells\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "ctrl_empty_header",
+      "bucket": "ctrl",
+      "source": "自造（HTML 渲染截图）",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\ctrl_empty_header\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "ctrl_handwriting",
+      "bucket": "ctrl",
+      "source": "自造（HTML 渲染截图）",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\ctrl_handwriting\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "ctrl_header_2row",
+      "bucket": "ctrl",
+      "source": "自造（HTML 渲染截图）",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\ctrl_header_2row\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "ctrl_invoice_like",
+      "bucket": "ctrl",
+      "source": "自造（HTML 渲染截图）",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\ctrl_invoice_like\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "ctrl_long_cell",
+      "bucket": "ctrl",
+      "source": "自造（HTML 渲染截图）",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\ctrl_long_cell\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "ctrl_merged_corner",
+      "bucket": "ctrl",
+      "source": "自造（HTML 渲染截图）",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\ctrl_merged_corner\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "ctrl_mixed_merge",
+      "bucket": "ctrl",
+      "source": "自造（HTML 渲染截图）",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\ctrl_mixed_merge\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "ctrl_multi_lang",
+      "bucket": "ctrl",
+      "source": "自造（HTML 渲染截图）",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\ctrl_multi_lang\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "ctrl_multi_level_header",
+      "bucket": "ctrl",
+      "source": "自造（HTML 渲染截图）",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\ctrl_multi_level_header\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "ctrl_nested_3level",
+      "bucket": "ctrl",
+      "source": "自造（HTML 渲染截图）",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\ctrl_nested_3level\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "ctrl_nested_header",
+      "bucket": "ctrl",
+      "source": "自造（HTML 渲染截图）",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\ctrl_nested_header\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "ctrl_num_fin",
+      "bucket": "ctrl",
+      "source": "自造（HTML 渲染截图）",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\ctrl_num_fin\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "ctrl_numbers_mixed",
+      "bucket": "ctrl",
+      "source": "自造（HTML 渲染截图）",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\ctrl_numbers_mixed\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "ctrl_rowspan",
+      "bucket": "ctrl",
+      "source": "自造（HTML 渲染截图）",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\ctrl_rowspan\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "ctrl_schedule",
+      "bucket": "ctrl",
+      "source": "自造（HTML 渲染截图）",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\ctrl_schedule\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "ctrl_simple_2x3",
+      "bucket": "ctrl",
+      "source": "自造（HTML 渲染截图）",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\ctrl_simple_2x3\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "ctrl_skewed_photo",
+      "bucket": "ctrl",
+      "source": "自造（HTML 渲染截图）",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\ctrl_skewed_photo\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "ctrl_span_both",
+      "bucket": "ctrl",
+      "source": "自造（HTML 渲染截图）",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\ctrl_span_both\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "ctrl_ultra_wide",
+      "bucket": "ctrl",
+      "source": "自造（HTML 渲染截图）",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\ctrl_ultra_wide\\img.png",
+      "gt": "gt.txt"
+    },
+    {
+      "id": "ctrl_wide_5col",
+      "bucket": "ctrl",
+      "source": "自造（HTML 渲染截图）",
+      "license": "自有",
+      "img": "D:\\work\\ocr-realtest\\ocr-bench\\samples\\ctrl_wide_5col\\img.png",
+      "gt": "gt.txt"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC2893079_005_00",
+  "engine": "paddleocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 4.356,
+  "pred_text": "Baseline\nMean\nSD\nn\n18\nAge (y)\n27.8\n8.0\nBody weight (kg)\n69.3\n6.4\nBMI (kg/m²)\n22.0\n1.9\nWaist circumference (cm)\n75.2\n3.9\nTC (mmol/L)\n4.2\n0.7\nLDL-C (mmol/L)\n2.2\n0.5\nHDL-C (mmol/L)\n1.6\n0.3\nTAG (mmol/L)\n0.9\n0.4\nTC:HDL-C ratio\n2.7\n0.5\nGlucose (mmol/L)\n4.5\n0.3\nSBP (mm Hg)\n108\n13\nDBP (mm Hg)\n64\n8",
+  "pred_html": "<table><tr><td>Baseline</td><td>Mean</td><td>SD</td><td>n</td><td>18</td><td>Age (y)</td><td>27.8</td><td>8.0</td><td>Body weight (kg)</td><td>69.3</td><td>6.4</td><td>BMI (kg/m²)</td></tr></table>"
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3189129_002_00",
+  "engine": "paddleocr",
+  "teds": 0.1345,
+  "cer": 0.91,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 9.235,
+  "pred_text": "Strategy*\nRecommendation from the literature [2,12]\nRealised in the study\nYes\nNo\nEnvelope\nLogo\nV\naa\nPostage stamp (f N is small)\nLarge N\nAddress personally\n7\nCover letter\nTa\nReliable letter-head/letter-head of the university\n>>>\nPersonal form of address\nExplanation of aims of the study\nInformation about researchers\n>>>>>>\nOn demand\nEnsure anonymity\nName of the researchers/institution\nTelephone number\nOffice hours of the researchers\nX\na\nHand-written signature\nNot longer than 1 page\nClarify importance of participation\nBrief information about results\nOn demand\nQuestionnaire\nA4, white, tacked\n>>>>>>>>\nCT\nShort, not more than 16 pages\nEasily readable and understandable/blocks of questions\nNo sociodemographic/precarious questions at the beginning\nPreferably closed response format\nPreferably no filter questions\nConsider rules to formulate questions (eg. no double negative)\nFront page title, institution, address, contact\nDirections on how to fill in the questiorinaire\nX\nAt the end 1/2 page for comments\n4 page\nPrivacy policy\nHow are data handled?\n× ×\nEnsure anonymity\n√\nEnsure no disclosure of data\nData protection officer involved\nV\nEnvelope for reply\nReturn free of charge\n√\nAnnouncement\nC\nOnly if no intensive follow-up\n√\nSalience\nFollow-up\nT\nInteresting topic\nV\nF\nFirst dispatch, thank-you note/reminder, second dispatch of questionnaire √\nRecognised authorities\nHere: newspaper article, cover letter of National Medical Councol\nV\nMaterial incentives\nCC\nMonetary: no delayed incentives\nDelayed fixed amount\nNon-monetary (eg. brochure)\nX",
+  "pred_html": "<table><tr><td>Strategy*</td><td>Recommendation from the literature [2,12]</td><td>Realised in the study</td><td>Yes</td><td>No</td><td>Envelope</td><td>Logo</td><td>V</td><td>aa</td><td>Postage stamp (f N is small)</td><td>Large N</td><td>Address personally</td></tr></table>"
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_colspan",
+  "engine": "glmocr",
+  "text": "<table class=\"table table-bordered\"><thead><tr><th colspan=\"3\">设备清单</th></tr><tr><th>名称</th><th>数量</th><th>单价</th></tr></thead><tbody><tr><td>扫描仪</td><td>2</td><td>1,800</td></tr></tbody></table>",
+  "confidence": 1.0,
+  "table_html": "<table class=\"table table-bordered\"><thead><tr><th colspan=\"3\">设备清单</th></tr><tr><th>名称</th><th>数量</th><th>单价</th></tr></thead><tbody><tr><td>扫描仪</td><td>2</td><td>1,800</td></tr></tbody></table>",
+  "error_type": "",
+  "teds": 0.75,
+  "cer": 0.0,
+  "excluded": false
+}

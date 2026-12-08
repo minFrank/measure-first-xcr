@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC1845143_025_00",
+  "engine": "paddleocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 5.611,
+  "pred_text": "Province\nTotal population\nPopulation exposed\npopulation (province level)\nPercentage of the total\npopulation (country level)\nPercentage of the total\nTehran\n12,030,891\n7,547,300\n63\n19\nKhuzestan\n4,281,555\n3,311,495\n77\n80\n8\nEast Azarbayejan\n3,837,415\n3,051,983\n88\n8\nMazandaran\n3,023,111\n2,661,996\nKhorasan\nGilan\n2,574,801\n2,284,661\n89\n7,026,625\n2,228,333\n32\n6\nFars\n4,439,231\n2,091,992\n47\n6\nWest Azarbayejan\n2,899,891\n1.824,729\n63\n5\nKermansha\n2,064,701\n1.553.533\n75\nGolestan\n1,652,543\n1,442,763\n87",
+  "pred_html": "<table><tr><td>Province</td><td>Total population</td><td>Population exposed</td><td>population (province level)</td><td>Percentage of the total</td><td>population (country level)</td><td>Percentage of the total</td><td>Tehran</td><td>12,030,891</td><td>7,547,300</td><td>63</td><td>19</td></tr></table>"
+}

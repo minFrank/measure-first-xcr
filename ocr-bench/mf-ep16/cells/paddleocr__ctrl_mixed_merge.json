@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_mixed_merge",
+  "engine": "paddleocr",
+  "teds": 0.8333,
+  "cer": 0.32,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 2.397,
+  "pred_text": "销量\n类别\n一月\n二月\n硬件\n320\n410",
+  "pred_html": "<table><tr><td>销量</td><td>类别</td><td>一月</td><td>二月</td><td>硬件</td><td>320</td><td>410</td></tr></table>"
+}

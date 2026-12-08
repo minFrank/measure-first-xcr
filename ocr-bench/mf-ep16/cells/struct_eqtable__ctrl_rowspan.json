@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_rowspan",
+  "engine": "struct_eqtable",
+  "teds": 0.8136,
+  "cer": 3.7273,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 313.22,
+  "pred_text": "\\begin{tabular}{|l|l|l|l|l|}\n\\hline\n\\multirow{2}{*}{语文} & 期中 & 90 \\\\\n\\cline{2-4}\n & 期末 & 88 \\\\\n\\hline\n\\multirow{2}{*}{数学} & 期中 & 95 \\\\\n\\cline{2-4}\n & 期末 & 92 \\\\\n\\hline\n\\end{tabular}",
+  "pred_html": "<table><tr><td>\\begin{tabular}{|l|l|l|l|l|}\n\\hline\n\\multirow{2}{*}{语文}</td><td>期中</td><td>90</td></tr><tr><td>\\cline{2-4}</td><td>期末</td><td>88</td></tr><tr><td>\\hline\n\\multirow{2}{*}{数学}</td><td>期中</td><td>95</td></tr><tr><td>\\cline{2-4}</td><td>期末</td><td>92</td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}

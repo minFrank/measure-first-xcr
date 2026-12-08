@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3271237_005_00",
+  "engine": "struct_eqtable",
+  "teds": 0.7222,
+  "cer": 0.9695,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1784.739,
+  "pred_text": "\\begin{tabular}{ccccccc}\n\\hline\n& \\multicolumn{2}{c}{Probability of inpatient visit} & \\multicolumn{2}{c}{Inpatient visits} & \\multicolumn{2}{c}{Per-visit hospitalization days} \\\\ \\cline{2-7}\n& CI & HI & CI & HI & CI & HI \\\\ \\hline\n2003 & 0.2236$^*$ & 0.2386$^*$ & 0.2360$^*$ & 0.2487$^*$ & 0.0996$^*$ & 0.0841$^*$ \\\\\n2008 & 0.1145$^*$ & 0.1232$^*$ & 0.1310$^*$ & 0.1403$^*$ & 0.1160$^*$ & 0.1093$^*$ \\\\\nChange & -0.1091 & -0.1154 & -0.1060 & -0.1084 & 0.0164 & 0.0252 \\\\ \\hline\n\\end{tabular}\n",
+  "pred_html": "<table><tr><td>\\begin{tabular}{ccccccc}\n\\hline</td><td>\\multicolumn{2}{c}{Probability of inpatient visit}</td><td>\\multicolumn{2}{c}{Inpatient visits}</td><td>\\multicolumn{2}{c}{Per-visit hospitalization days}</td></tr><tr><td>\\cline{2-7}</td><td>CI</td><td>HI</td><td>CI</td><td>HI</td><td>CI</td><td>HI</td></tr><tr><td>\\hline\n2003</td><td>0.2236$^*$</td><td>0.2386$^*$</td><td>0.2360$^*$</td><td>0.2487$^*$</td><td>0.0996$^*$</td><td>0.0841$^*$</td></tr><tr><td>2008</td><td>0.1145$^*$</td><td>0.1232$^*$</td><td>0.1310$^*$</td><td>0.1403$^*$</td><td>0.1160$^*$</td><td>0.1093$^*$</td></tr><tr><td>Change</td><td>-0.1091</td><td>-0.1154</td><td>-0.1060</td><td>-0.1084</td><td>0.0164</td><td>0.0252</td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}

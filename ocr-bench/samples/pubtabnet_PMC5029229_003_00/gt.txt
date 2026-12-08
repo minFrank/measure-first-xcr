@@ -1,0 +1,116 @@
+Species
+TC∗
+NCI∗∗
+% F∗∗∗
+Ascomycota (teleomorphic)
+Chaetomium bostrychodes Zopf
+13
+6
+0.6
+Ch. Globosum Kunze
+333
+112
+11.2
+Ch. piluliferum J. Daniels
+17
+5
+0.5
+Thielavia terricola (J.C. Gilman & E.V. Abbott) C.W. Emmons
+30
+4
+0.4
+Ascomycota (anamorphic)
+Acremonium rutilum W. Gams
+130
+55
+5.5
+Alternaria alternate (Fr.) Keissl.
+288
+250
+25
+A. atrum (Preuss) Woudenberg & Crous
+12
+4
+0.4
+A. tenuissima (Kunze) Wiltshire
+27
+6
+0.6
+Aspergillus candidus Link
+6
+3
+0.3
+A. flavus Link
+35
+14
+1.4
+A. niger Tiegh.
+42
+28
+2.8
+A. terreus Thom
+17
+5
+0.5
+Botryotrichum piluliferum Sacc. & Marchal
+7
+7
+0.7
+Cladosporium cladosporioides (Fresen.) de Vries
+13
+9
+0.9
+Curvularia lunata (Wakker) Boedijn
+7
+3
+0.3
+Drechslera spicifera (Bainier) Arx
+90
+45
+4.5
+Fusarium solani (Mart.) Sacc.
+45
+15
+1.5
+Nigrospora oryzae (Berk. & Broome) Petch
+250
+230
+23
+Penicillium chrysogenum Thom
+19
+5
+0.5
+Penicillium rubrum Stoll
+3
+2
+0.2
+Phoma herbarum Westend.
+14
+7
+0.7
+Sarocladium strictum (W. Gams) Summerb.
+55
+25
+2.5
+Stachybotrys chartarum (Ehrenb.) S. Hughes
+5
+3
+0.3
+Stemphylium botryosum Sacc.
+7
+3
+0.3
+Trichothecium roseum (Pers.) Link
+5
+3
+0.3
+Trichoderma pseudokoningii Rifai
+12
+3
+0.3
+Ulocladium botrytis Preuss
+8
+3
+0.3
+Total
+1490

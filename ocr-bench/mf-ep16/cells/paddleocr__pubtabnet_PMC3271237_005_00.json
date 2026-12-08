@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3271237_005_00",
+  "engine": "paddleocr",
+  "teds": 0.4948,
+  "cer": 0.5725,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 2.855,
+  "pred_text": "Probability of inpatient visit\nInpatient visits\nPer-visit hospitalization days\nci\nHI\ncl\nHI\na\nHI\n2003\n0.2236*\n0.2386*\n0.2360*\n0.2487*\n0.0996*\n0.0841*\n2008\n0.1145*\n0.1232*\n0.1310*\n0.1403*\n0.1160*\n0.1093*\nChange\n-0.1091\n-0.1154\n-0.1050\n-0.1084\n0.0164\n0.0252",
+  "pred_html": "<table><tr><td>Probability of inpatient visit</td><td>Inpatient visits</td><td>Per-visit hospitalization days</td><td>ci</td><td>HI</td><td>cl</td><td>HI</td><td>a</td><td>HI</td><td>2003</td><td>0.2236*</td><td>0.2386*</td></tr></table>"
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_cross_page",
+  "engine": "paddleocr_vl",
+  "teds": 0.8571,
+  "cer": 0.0169,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 288.23,
+  "pred_text": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td colspan=\"5\">附件2：设备清单（续）</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>序号</td><td style='text-align: center; word-wrap: break-word;'>设备名称</td><td style='text-align: center; word-wrap: break-word;'>型号</td><td style='text-align: center; word-wrap: break-word;'>数量</td><td style='text-align: center; word-wrap: break-word;'>单价（元）</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>11</td><td style='text-align: center; word-wrap: break-word;'>空压机</td><td style='text-align: center; word-wrap: break-word;'>GA-37</td><td style='text-align: center; word-wrap: break-word;'>2</td><td style='text-align: center; word-wrap: break-word;'>86,500</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>12</td><td style='text-align: center; word-wrap: break-word;'>冷却塔</td><td style='text-align: center; word-wrap: break-word;'>CT-200</td><td style='text-align: center; word-wrap: break-word;'>1</td><td style='text-align: center; word-wrap: break-word;'>42,800</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>13</td><td style='text-align: center; word-wrap: break-word;'>配电柜</td><td style='text-align: center; word-wrap: break-word;'>GGD-2</td><td style='text-align: center; word-wrap: break-word;'>4</td><td style='text-align: center; word-wrap: break-word;'>15,600</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>合计</td><td colspan=\"3\">-</td><td style='text-align: center; word-wrap: break-word;'>325,400</td></tr></table>",
+  "pred_html": "<table><tr><td colspan=\"5\">附件2：设备清单（续）</td></tr><tr><td>序号</td><td>设备名称</td><td>型号</td><td>数量</td><td>单价（元）</td></tr><tr><td>11</td><td>空压机</td><td>GA-37</td><td>2</td><td>86,500</td></tr><tr><td>12</td><td>冷却塔</td><td>CT-200</td><td>1</td><td>42,800</td></tr><tr><td>13</td><td>配电柜</td><td>GGD-2</td><td>4</td><td>15,600</td></tr><tr><td>合计</td><td colspan=\"3\">-</td><td>325,400</td></tr></table>"
+}

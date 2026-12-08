@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC4823891_009_00",
+  "engine": "paddleocr",
+  "teds": 0.2842,
+  "cer": 0.8191,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 5.19,
+  "pred_text": "Baseline costs (N = 351)\nFollow-up costs (N = 326)\nVariable\nCoefficient\nSE\n95 % CI\nCoefficient\nSE\n95 % CI\nMale\n-280.3\n126.7\n(-528.6, -32)\n-2068\n166.4\n(-532.9, 119.3)\nWhite\n-423.4\n209.7\n(-834.3, -12.4)\n3129\n276.2\n(-228.4, 854.3)\nGAF score\n-15.7\n8\n(-31.4, -0.1)\n-31.1\n13.5\n(-57.6, -4.6)\nAge\n24\n4.8\n[-7.1, 11.9])\n2.6\n7.4\n(-11.9, 17.1)\nType D behaviours (SPRS)\n188.4\n91.7\n(8.7, 368.2)\n133.7\n122.7\n(-106.8, 374.3)\nType A behaviours (SPRS)\n154.9\n122.5\n(-85.2, 395.1)\n329.9\n168.6\n(-0.6, 660.4)\nInvoluntarily admitted\n385\n134.8\n(-225.7, 302.6)\n40.5\n165.1\n(-283.1, 364.1)\nBaseline cost\n0\n0.1\n(-0.1, 0.2)\nConstant\n3156.6\n608.8\n(1963.3, 4349.9)\n2607.5\n914.1\n(815.8, 4399.2)",
+  "pred_html": "<table><tr><td>Baseline costs (N = 351)</td><td>Follow-up costs (N = 326)</td><td>Variable</td><td>Coefficient</td><td>SE</td><td>95 % CI</td><td>Coefficient</td><td>SE</td><td>95 % CI</td><td>Male</td><td>-280.3</td><td>126.7</td></tr></table>"
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_nested_3level",
+  "engine": "rapid_table",
+  "teds": 0.4034,
+  "cer": 0.6621,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 0.951,
+  "pred_text": "年度销量（台） 产品线 上半年 下半年 全年 目标完成率 国内 海外 国内 海外 国内 海外 A系列 B系列 4,820 2,340 1,960 880 5,340 2,610 2,180 10,160 4,140 104.4% 96.3%",
+  "pred_html": "<html><body><table><tr><td rowspan=\"3\"></td><td colspan=\"7\">年度销量（台）</td><td rowspan=\"2\"></td></tr><tr><td>产品线 上半年</td><td></td><td></td><td>下半年</td><td></td><td>全年</td><td>目标完成率</td></tr><tr><td></td><td>国内</td><td>海外</td><td>国内</td><td>海外</td><td>国内</td><td></td><td>海外</td></tr><tr><td>A系列 B系列</td><td>4,820 2,340</td><td>1,960 880</td><td>5,340 2,610</td><td>2,180</td><td></td><td>10,160</td><td>4,140 104.4%</td><td>96.3%</td></tr><tr><td</table></body></html>"
+}

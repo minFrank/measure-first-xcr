@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC4474582_010_00",
+  "engine": "struct_eqtable",
+  "teds": 0.8391,
+  "cer": 0.6923,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1398.493,
+  "pred_text": "\\begin{tabular}{lrrrrrr}\n\\hline\n& \\multicolumn{2}{c}{English} & \\multicolumn{2}{c}{Spanish} & \\multicolumn{2}{c}{Total} \\\\\n\\cline{2-3} \\cline{4-5} \\cline{6-7}\n& \\#Syn & \\#Concepts & \\#Syn & \\#Concepts & \\#Syn & \\#Concepts \\\\\n\\hline\nDisorder & 3,975 & 3,063 & 2,231 & 3,602 & 4,362 & 3,275 \\\\\nFinding & 1,690 & 857 & 1,866 & 759 & 2,855 & 1,018 \\\\\nBody Structure & 5,554 & 2,747 & 5,076 & 2,616 & 7,077 & 3,295 \\\\\nProcedure & 557 & 405 & 536 & 377 & 775 & 501 \\\\\n\\hline\n\\end{tabular}",
+  "pred_html": "<table><tr><td>\\begin{tabular}{lrrrrrr}\n\\hline</td><td>\\multicolumn{2}{c}{English}</td><td>\\multicolumn{2}{c}{Spanish}</td><td>\\multicolumn{2}{c}{Total}</td></tr><tr><td>\\cline{2-3} \\cline{4-5} \\cline{6-7}</td><td>\\#Syn</td><td>\\#Concepts</td><td>\\#Syn</td><td>\\#Concepts</td><td>\\#Syn</td><td>\\#Concepts</td></tr><tr><td>\\hline\nDisorder</td><td>3,975</td><td>3,063</td><td>2,231</td><td>3,602</td><td>4,362</td><td>3,275</td></tr><tr><td>Finding</td><td>1,690</td><td>857</td><td>1,866</td><td>759</td><td>2,855</td><td>1,018</td></tr><tr><td>Body Structure</td><td>5,554</td><td>2,747</td><td>5,076</td><td>2,616</td><td>7,077</td><td>3,295</td></tr><tr><td>Procedure</td><td>557</td><td>405</td><td>536</td><td>377</td><td>775</td><td>501</td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}

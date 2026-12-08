@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC4517499_004_00",
+  "engine": "paddleocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 3.659,
+  "pred_text": "Type of delay\nMean\nSD\nMedian\nIQR\nMin\nMax\nPatient delay\n553\n40.0\n59\n5-123\n5\n198\nHealthcare services delay\n76.5\n912\n45\n38-128\n0\n371\nTotal diagnostic delay\n1314\n94.3 104\n17-187\n14\n401",
+  "pred_html": "<table><tr><td>Type of delay</td><td>Mean</td><td>SD</td><td>Median</td><td>IQR</td><td>Min</td><td>Max</td><td>Patient delay</td><td>553</td><td>40.0</td><td>59</td><td>5-123</td></tr></table>"
+}

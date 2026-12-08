@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC4383069_004_00",
+  "engine": "paddleocr",
+  "teds": 0.2646,
+  "cer": 0.6717,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 5.31,
+  "pred_text": "LPS (number = 15)\nSepsis (number = 121)\nSIRS (number = 29)\nSuper pathway\nTotal\nt6\nto\nt24\nto\nt24\nAmino acid\n55\n28\n3\n5\n3\n4\nCarbohydrate\n16\n4\n1\n2\n2\nCofactors and vitamins\n7\n3\n2\n1\n2\n1\nLipid\n75\n36\n10\n16\n12\n16\nEnergy\n4\n4\n0\n1\n1\nNucleotide\n8\n3\n0\n0\n1\n0\nPeptide\n3\n3\n0\n0\n0\n0\nXenobiotics\n9\n2\n3\n1\n0\nTotal\n177\n83\n19\n26\n21\n25",
+  "pred_html": "<table><tr><td>LPS (number = 15)</td><td>Sepsis (number = 121)</td><td>SIRS (number = 29)</td><td>Super pathway</td><td>Total</td><td>t6</td><td>to</td><td>t24</td><td>to</td><td>t24</td><td>Amino acid</td><td>55</td></tr></table>"
+}

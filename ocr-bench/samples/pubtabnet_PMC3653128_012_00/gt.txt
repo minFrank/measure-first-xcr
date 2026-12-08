@@ -1,0 +1,85 @@
+Area
+Mean location (mm) (Talairach coordinates)
+References
+Distance (mm)
+x
+y
+z
+STS
+50
+−40
+12
+Grosbras et al., 2005
+1.61
+PMV
+−50
+5
+22
+Mayka et al., 2006
+0.83
+IPL
+−32
+−40
+52
+Blangero et al., 2009
+11.84
+VIP
+38
+−44
+46
+Bremmer et al., 2001
+1.64
+FEF
+31
+−2
+47
+Paus, 1996
+2.32
+SPL
+23
+−64
+44
+Nickel and Seitz, 2005
+11.07
+mIPS
+18
+−60
+54
+Blangero et al., 2009
+14.71
+M1
+−37
+−21
+58
+Mayka et al., 2006
+5.20
+S1
+−40
+−24
+50
+Mayka et al., 2006
+2.12
+AG
+36.3
+−70.5
+42.6
+Vesia et al., 2010
+8.97
+SMA
+−2
+−7
+55
+Mayka et al., 2006
+4.57
+SPOC
+9.5
+−80.6
+44.2
+Vesia et al., 2010
+10.44
+PMd
+−30
+−4
+58
+Mayka et al., 2006
+11.30

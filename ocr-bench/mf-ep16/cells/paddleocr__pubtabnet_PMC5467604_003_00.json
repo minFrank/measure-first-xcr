@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC5467604_003_00",
+  "engine": "paddleocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 11.706,
+  "pred_text": "No significant liver fibrosis\n(n=764)\nSignificant liver fibrosis\nTotal\n(n=43)\np\n(N=807)\nAge (median, [IQR])\n43 [37 - 50]\n45 [40 ·51]\n<0.01\n0.26\n43 [37 - 50]\nGender, n (%)\nWomen\n548 (71.7)\n22 (51.2)\n570 (70.6)\nMen\n216 (28.3)\n21 (48.8)\n237 (29.4)\nBody mass Indexa\n0.68\n<30\n697 (91.2)\n40 (93.0)\n737 (91.3)\n≥30\n67 (8.8)\n3 (7.0)\n70 (8.7)\nReferral hospital\n<0.01\nDakar (Senegal)\n208\n3 (6.7)\n211 (26.1)\nLome (Togo)\n228\n20 (46.5)\n248 (30.7)\nAbidjan (Côte d'lvoire)\n328\n20 (46.5)\n348 (43.2)\nAUDIT-Cb score, n (%)\n<0.0001\n<4c\n698 (91.4)\n33 (76.7)\n731 (90.6)\n2≥4.5\n43 (5.6)\n1 (2.3)\n44 (5.4)\n≥6\n23 (3.0)\n9 (21.0)\n32 (4.0)\nTobacco use\n0.38\nNo\n643 (84.1)\n34 (79.1)\n677 (83.9)\nCurrent/past\n121 (15.9)\n9 [20.9)\n130 (16.1)\nAntigen HBs, n (%)\n0.10\nNegative\n697 (91.2)\n36 (83.7)\n733 (90.8)\nPositive\n67 (8.8)\n7 (16.3)\n74 (9.2)\nAntibody anti-HCV, n (%)\n0.02\nNegative\n757 (99.1)\n41 (95.4)\n798 (98.9)\nPositive\n7 (0.9)\n2 (4.6)\n9 (1.1)\nLast known CD4 count (median. (IQßl), cells/mm)\n388 [231 – 550]\n321 [222 - 499]\n0.29\n174 [69- 299]\n384 [231 - 546]\nFirst known CD4 count (median, [IQR]), cells/mm\n225 [134 - 344]\n0.26\n177 [69 - 300]\nAntiretroviral use, years\n0.04\n≤1\n170 (22.2)\n16 (37.2)\n186 (23.0)\n>1-5\n288 (37.7)\n16 (37.2)\n304 (37.7)\n>5\n306 (40.1)\n11 (25.6)\n317 (39.3)\nAntiretroviral regimen\n0.36\nNot treated\n115 (15.1)\n10 (23.2)\n125 (15.5)\nAZT/3TC or FTC/NVP\n173 (22.6)\n12 (27.9)\n185 (22.9)\nTDF/3TC or FTC/EFV\n163 (21.3)\n9 [20.9)\n172 (21.3)\nAZT/3TC or FTC/EFV\n119 (15.6)\n3 (7.1)\n122 (15.1)\nPl-based regimen\n148 (19.4)\n5 (11.6)\n153 (19.0)\nOthers\n46 (6.0)\n4 (9.3)\n50 (6.2)",
+  "pred_html": "<table><tr><td>No significant liver fibrosis</td><td>(n=764)</td><td>Significant liver fibrosis</td><td>Total</td><td>(n=43)</td><td>p</td><td>(N=807)</td><td>Age (median, [IQR])</td><td>43 [37 - 50]</td><td>45 [40 ·51]</td><td><0.01</td><td>0.26</td></tr></table>"
+}

@@ -1,0 +1,13 @@
+{
+  "sample_id": "ctrl_cross_page",
+  "engine": "hunyuanocr",
+  "text": "<table><tr><td colspan=\"5\">附件2：设备清单（续）</td></tr><tr><td>序号</td><td>设备名称</td><td>型号</td><td>数量</td><td>单价（元）</td></tr><tr><td>11</td><td>空压机</td><td>GA-37</td><td>2</td><td>86,500</td></tr><tr><td>12</td><td>冷却塔</td><td>CT-200</td><td>1</td><td>42,800</td></tr><tr><td>13</td><td>配电柜</td><td>GGD-2</td><td>4</td><td>15,600</td></tr><tr><td>合计</td><td></td><td>—</td><td></td><td>325,400</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<table><tr><td colspan=\"5\">附件2：设备清单（续）</td></tr><tr><td>序号</td><td>设备名称</td><td>型号</td><td>数量</td><td>单价（元）</td></tr><tr><td>11</td><td>空压机</td><td>GA-37</td><td>2</td><td>86,500</td></tr><tr><td>12</td><td>冷却塔</td><td>CT-200</td><td>1</td><td>42,800</td></tr><tr><td>13</td><td>配电柜</td><td>GGD-2</td><td>4</td><td>15,600</td></tr><tr><td>合计</td><td></td><td>—</td><td></td><td>325,400</td></tr></table>",
+  "error_type": "",
+  "teds": 0.8596,
+  "cer": 0.0254,
+  "excluded": false,
+  "pred_html": "<table><tr><td colspan=\"5\">附件2：设备清单（续）</td></tr><tr><td>序号</td><td>设备名称</td><td>型号</td><td>数量</td><td>单价（元）</td></tr><tr><td>11</td><td>空压机</td><td>GA-37</td><td>2</td><td>86,500</td></tr><tr><td>12</td><td>冷却塔</td><td>CT-200</td><td>1</td><td>42,800</td></tr><tr><td>13</td><td>配电柜</td><td>GGD-2</td><td>4</td><td>15,600</td></tr><tr><td>合计</td><td></td><td>—</td><td></td><td>325,400</td></tr></table>",
+  "pred_text": "<table><tr><td colspan=\"5\">附件2：设备清单（续）</td></tr><tr><td>序号</td><td>设备名称</td><td>型号</td><td>数量</td><td>单价（元）</td></tr><tr><td>11</td><td>空压机</td><td>GA-37</td><td>2</td><td>86,500</td></tr><tr><td>12</td><td>冷却塔</td><td>CT-200</td><td>1</td><td>42,800</td></tr><tr><td>13</td><td>配电柜</td><td>GGD-2</td><td>4</td><td>15,600</td></tr><tr><td>合计</td><td></td><td>—</td><td></td><td>325,400</td></tr></table>"
+}

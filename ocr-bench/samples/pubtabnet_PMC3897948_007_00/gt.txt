@@ -1,0 +1,30 @@
+A
+Learning data set
+CRS > 6.8 (n)
+CRS ≤ 6.8 (n)
+% correct classified
+CRD (n = 16)
+14
+2
+87,50
+no CRD (n = 87)
+22
+65
+74,71
+overall
+76,70
+B
+Test data set
+CRS > 6.8 (n)
+CRS ≤ 6.8 (n)
+% correct classified
+CRD (n = 15)
+13
+2
+86,67
+no CRD (n = 20)
+3
+17
+85,00
+overall
+85,71

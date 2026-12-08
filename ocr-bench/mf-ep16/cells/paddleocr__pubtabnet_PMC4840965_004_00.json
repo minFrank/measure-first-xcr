@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC4840965_004_00",
+  "engine": "paddleocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 6.4,
+  "pred_text": "Variable\nHazard ratio\n95 % Cl\np value*\nAge (median)\n0.716\n≤69\n1.000\n>69\n0.839\n0.310-2.268\nGender\n0.142\nMale\n1.000\nFermale\n0.426\n0.152-1.190\nType of surgery\n0.010\nLow anterior resection\n1.000\nAbdominoperineal resection\n3.140\n0.919-10.725\nTumor location\n0.710\nUpper rectum\n1.000\nMiddle rectum\n1.267\n0.381-4.213\nLow rectum\n1.716\n0.419-7.026\nGrade of differentiation\n0.936\nG1\n1.000\nG2\n1.933\n0.416-3.423\nG3\n1.119\n0.137-9.137\nHistologic type\n0.299\nAdenocarcinoma\n1.000\nAdenocarcinoma with mucinous features\n0.381\n0.096-1.514\nDepth of tumor invasion\n0.925\nT3\n1.000\nT43\n0.919\n0.316-2.673\nT4b\n0.745\n0.172~3.223\nTumor size\n0.329\n≤4 cm\n1.000\n>4.cm\n0.594\n0.214-1.651",
+  "pred_html": "<table><tr><td>Variable</td><td>Hazard ratio</td><td>95 % Cl</td><td>p value*</td><td>Age (median)</td><td>0.716</td><td>≤69</td><td>1.000</td><td>>69</td><td>0.839</td><td>0.310-2.268</td><td>Gender</td></tr></table>"
+}

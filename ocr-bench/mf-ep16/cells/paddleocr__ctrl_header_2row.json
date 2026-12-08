@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_header_2row",
+  "engine": "paddleocr",
+  "teds": 0.7083,
+  "cer": 0.0541,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 2.726,
+  "pred_text": "一季度\n二季度\n计划\n实际\n计划\n实际\n100\n98\n120\n125",
+  "pred_html": "<table><tr><td>一季度</td><td>二季度</td><td>计划</td><td>实际</td><td>计划</td><td>实际</td><td>100</td><td>98</td><td>120</td><td>125</td></tr></table>"
+}

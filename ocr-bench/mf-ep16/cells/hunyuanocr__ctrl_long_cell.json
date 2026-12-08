@@ -1,0 +1,13 @@
+{
+  "sample_id": "ctrl_long_cell",
+  "engine": "hunyuanocr",
+  "text": "<table><tr><td>项目</td><td>说明</td></tr><tr><td>数据迁移</td><td>将历史文档批量转换为结构化表格数据并入库，支持断点续传与异常重试机制。</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<table><tr><td>项目</td><td>说明</td></tr><tr><td>数据迁移</td><td>将历史文档批量转换为结构化表格数据并入库，支持断点续传与异常重试机制。</td></tr></table>",
+  "error_type": "",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "pred_html": "<table><tr><td>项目</td><td>说明</td></tr><tr><td>数据迁移</td><td>将历史文档批量转换为结构化表格数据并入库，支持断点续传与异常重试机制。</td></tr></table>",
+  "pred_text": "<table><tr><td>项目</td><td>说明</td></tr><tr><td>数据迁移</td><td>将历史文档批量转换为结构化表格数据并入库，支持断点续传与异常重试机制。</td></tr></table>"
+}

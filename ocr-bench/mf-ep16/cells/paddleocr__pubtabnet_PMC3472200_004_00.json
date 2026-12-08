@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3472200_004_00",
+  "engine": "paddleocr",
+  "teds": 0.4865,
+  "cer": 0.4839,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 2.791,
+  "pred_text": "Type of reconstruction\nMode of injury\nTotal\nBlunt trauma\nGunshot injury\nLandmine injury\nSharp object\nN\n%\nPrimary amputation\n6\n7\n5.8\nDeath causalities\n3\n4\n33\nVascular reconstruction\n15\n34\n4\n56\n109\n90.8\nTotal\n16\n38\n10\n56\n120\n100.0",
+  "pred_html": "<table><tr><td>Type of reconstruction</td><td>Mode of injury</td><td>Total</td><td>Blunt trauma</td><td>Gunshot injury</td><td>Landmine injury</td><td>Sharp object</td><td>N</td><td>%</td><td>Primary amputation</td><td>6</td><td>7</td></tr></table>"
+}

@@ -1,0 +1,9 @@
+{
+  "target_samples": 62,
+  "with_img": 62,
+  "with_gt": 62,
+  "pubtabnet": 34,
+  "ctrl": 24,
+  "cn": 4,
+  "missing_gt": []
+}

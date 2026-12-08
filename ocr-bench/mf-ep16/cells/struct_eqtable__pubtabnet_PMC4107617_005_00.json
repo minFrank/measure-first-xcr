@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC4107617_005_00",
+  "engine": "struct_eqtable",
+  "teds": 0.5698,
+  "cer": 1.1186,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1430.049,
+  "pred_text": "\\begin{tabular}{c|c|c|c|c|c|c}\n\\hline\n\\multicolumn{4}{c|}{\\textbf{TD}} & \\multicolumn{3}{c}{\\textbf{FXS}} \\\\\n\\hline\n\\textbf{Cytokine} & \\textbf{LPS} & \\textbf{LPS + MTEP} & \\textbf{$P$-value} & \\textbf{LPS} & \\textbf{LPS + MTEPH} & \\textbf{$P$-value} \\\\\n\\hline\nGM-CSF & 50.4 (27.9 to 58.9) & 39.8 (36.5 to 49.4) & 0.35 & 45.2 (17.7 to 70.7) & 25.5 (11.7 to 57.6) & < 0.01$^{\\dagger}$ \\\\\nL-1\\textsuperscript{3} & 1,245.3 (957.4 to 1,855.5) & 1,545.9 (972.5 to 2,312.1) & 0.03$^{\\dagger}$ & 1,146.0 (607.9 to 1,748.2) & 1,558.4 (883.3 to 2,148.6) & < 0.01$^{\\dagger}$ \\\\\nIL-6 & 3,203.9 (2,043.8 to 4,514.0) & 4,195.3 (2,235.9 to 6,071.8) & 0.12 & 2,900.2 (",
+  "pred_html": "<table><tr><td>\\begin{tabular}{c|c|c|c|c|c|c}\n\\hline\n\\multicolumn{4}{c|}{TD}</td><td>\\multicolumn{3}{c}{FXS}</td></tr><tr><td>\\hline\nCytokine</td><td>LPS</td><td>LPS + MTEP</td><td>$P$-value</td><td>LPS</td><td>LPS + MTEPH</td><td>$P$-value</td></tr><tr><td>\\hline\nGM-CSF</td><td>50.4 (27.9 to 58.9)</td><td>39.8 (36.5 to 49.4)</td><td>0.35</td><td>45.2 (17.7 to 70.7)</td><td>25.5 (11.7 to 57.6)</td><td>< 0.01$^{\\dagger}$</td></tr><tr><td>L-1\\textsuperscript{3}</td><td>1,245.3 (957.4 to 1,855.5)</td><td>1,545.9 (972.5 to 2,312.1)</td><td>0.03$^{\\dagger}$</td><td>1,146.0 (607.9 to 1,748.2)</td><td>1,558.4 (883.3 to 2,148.6)</td><td>< 0.01$^{\\dagger}$</td></tr><tr><td>IL-6</td><td>3,203.9 (2,043.8 to 4,514.0)</td><td>4,195.3 (2,235.9 to 6,071.8)</td><td>0.12</td><td>2,900.2 (</td></tr></table>"
+}

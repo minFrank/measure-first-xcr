@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3563506_005_00",
+  "engine": "paddleocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 6.855,
+  "pred_text": "Strain or plasmid\nGenotype and feature(s)\nReference\nV. scophthalmi strains\nA089\nWild type, turbot isolate (CECT 4638T)\n[2]\nA102\nWild type, turbot isolate (CECT 5965)\n[1,2]\nA089_23\nA089 AluxR mutant\nThis study\nA089_88\nA089_23 (pMMB207)\nA089_75\nA089_23 (pMMB207:kuxR) mutant\nA089_68\nA089 Alux$ mutant\nA089_84\nA089_68 (pMMB207:Jux5) mutant\nA089_92\nA089_68 (pMMB207)\nA102_56\nA102 AluxR mutant\nA102_78\nA102_56 (pMMB207:/uxR) mutant\nA102_90\nA102_56 (pMMB207)\nA102_73\nA102 Alux5 mutant\nA102_87\nA102_73 (pMMB207:Jux3) mutant\nA102_94\nA102_73 (pMMB207)\nA102_pACYC\nA102 (pACYC184)\n[11]\nA102_6.2\nA102 (pACYC184:0WA)\nA102_99\nA102_73 (pACYC:kx5)\nThis study\nE. coll strains\nDH5α\nE coll used for transformation: Xpir\nPramega\n517-1\nE. coll used for conjugation: Apir mob\n[32]\nPlasmids\npDM4\nCm' Kan' SacBR; suicide vector\n[28]\npMM8207\nCm' Ptac, broad host range expression vector\n[33]\npACYC184\nTef, Cm', broad host range expression vector\n[34]\npGEM T-easy\nAmp/ Kan'; TA cloning vector for sequencing\nPromega",
+  "pred_html": "<table><tr><td>Strain or plasmid</td><td>Genotype and feature(s)</td><td>Reference</td><td>V. scophthalmi strains</td><td>A089</td><td>Wild type, turbot isolate (CECT 4638T)</td><td>[2]</td><td>A102</td><td>Wild type, turbot isolate (CECT 5965)</td><td>[1,2]</td><td>A089_23</td><td>A089 AluxR mutant</td></tr></table>"
+}

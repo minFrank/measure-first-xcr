@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC2987887_006_00",
+  "engine": "struct_eqtable",
+  "teds": 0.3194,
+  "cer": 0.959,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1717.2,
+  "pred_text": "\\begin{tabular}{lcccccc}\n\\hline\n& \\multicolumn{2}{c}{No Migraine} & \\multicolumn{2}{c}{Yes Migraine} & \\multicolumn{2}{c}{No Migraine} & \\multicolumn2}{c}{Yes Migraine} \\\\\n& \\multicolumn{2}{c}{No Overweight} & \\multicolumn{2}{c}{No Overweight} & \\multicolumn{1}{c}{Yes Overweight} & \\multicolumn{2}{c}{Yes Overweight} \\\\\n& \\multicolumn{2}{c}{(N = 819)} & \\multicolumn{2}{c}{(N = 175)} & \\multicolumn{1}{c}{(N = 256)} & \\multicolumn{2}{c}{(N = 84)} \\\\\n\\hline\nSleep Complaint & \\% & AOR (95\\% CI) & \\% & AOR (95\\% CI) & \\% & AOR (90\\% CI) & \\% & AOR (95\\% CI) \\\\\n\\hline\nSleep duration before pregnancy & & & & & & & & \\\\\nShort (s = 6 hours) & 16.9 & 100 (Reference) & 22.9 & 1.38 (0.92-2.08) & 23.8 & 1.58 (1.11-2.24) & 35.7 & ",
+  "pred_html": "<table><tr><td>\\begin{tabular}{lcccccc}\n\\hline</td><td>\\multicolumn{2}{c}{No Migraine}</td><td>\\multicolumn{2}{c}{Yes Migraine}</td><td>\\multicolumn{2}{c}{No Migraine}</td><td>\\multicolumn2}{c}{Yes Migraine}</td></tr><tr><td></td><td>\\multicolumn{2}{c}{No Overweight}</td><td>\\multicolumn{2}{c}{No Overweight}</td><td>\\multicolumn{1}{c}{Yes Overweight}</td><td>\\multicolumn{2}{c}{Yes Overweight}</td></tr><tr><td></td><td>\\multicolumn{2}{c}{(N = 819)}</td><td>\\multicolumn{2}{c}{(N = 175)}</td><td>\\multicolumn{1}{c}{(N = 256)}</td><td>\\multicolumn{2}{c}{(N = 84)}</td></tr><tr><td>\\hline\nSleep Complaint</td><td>\\%</td><td>AOR (95\\% CI)</td><td>\\%</td><td>AOR (95\\% CI)</td><td>\\%</td><td>AOR (90\\% CI)</td><td>\\%</td><td>AOR (95\\% CI)</td></tr><tr><td>\\hline\nSleep duration before pregnancy</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Short (s = 6 hours)</td><td>16.9</td><td>100 (Reference)</td><td>22.9</td><td>1.38 (0.92-2.08)</td><td>23.8</td><td>1.58 (1.11-2.24)</td><td>35.7</td><td></td></tr></table>"
+}

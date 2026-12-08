@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3826085_003_00",
+  "engine": "paddleocr",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 7.472,
+  "pred_text": "Infancy\nEarly\nLate\nTotal\nCantonese\n8\n21\n9\n38\nMandarin\n1\n3\n9\n13\nArabic\nDanish\n0\n1\n0\n1\n0\n0\n1\nFarsi\n1\n0\n0\n1\nFilipino\n2\n1\nGerman\n0\n0\n2\n1\n0\n2\n3\nHebrew\n0\n0\n1\n1\nIndonesian\n0\n0\n↑\n1\nJapanese\nKorean\n1\n0\n0\n0\n2\n3\n1\n1\nPolish\nPunjabi\n0\n0\n1\n1\n3\n2\n1\n6\nRussian\n1\n2\n3\n6\nSpanish\n1\n0\n0\n1\nTamil\n1\n0\n0\n1\nTotal\n20\n30\n30\n80",
+  "pred_html": "<table><tr><td>Infancy</td><td>Early</td><td>Late</td><td>Total</td><td>Cantonese</td><td>8</td><td>21</td><td>9</td><td>38</td><td>Mandarin</td><td>1</td><td>3</td></tr></table>"
+}

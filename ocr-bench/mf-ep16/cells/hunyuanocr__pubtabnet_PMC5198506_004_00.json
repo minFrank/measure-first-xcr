@@ -1,0 +1,13 @@
+{
+  "sample_id": "pubtabnet_PMC5198506_004_00",
+  "engine": "hunyuanocr",
+  "text": "<table><tr><td>NC</td><td>SIV substrates (min<sup>-1</sup>)</td><td>HIV-1 substrates (min<sup>-1</sup>)</td></tr><tr><td>(a)</td><td></td><td></td></tr><tr><td>SIV (1.25 μM)</td><td>$ 0.12 \\pm 0.016^{c} $</td><td>$ 0.20 \\pm 0.021 $</td></tr><tr><td>HM-1 (1.25 μM)</td><td>$ 0.39 \\pm 0.063 $</td><td>$ 0.38 \\pm 0.035 $</td></tr><tr><td>(b)</td><td></td><td></td></tr><tr><td>SIV (1.25 μM)</td><td>$ 0.087 \\pm 0.004^{c} $</td><td>$ 0.064 \\pm 0.004 $</td></tr><tr><td>HM-1 (1.25 μM)</td><td>$ 0.20 \\pm 0.01 $</td><td>$ 0.17 \\pm 0.01 $</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<table><tr><td>NC</td><td>SIV substrates (min<sup>-1</sup>)</td><td>HIV-1 substrates (min<sup>-1</sup>)</td></tr><tr><td>(a)</td><td></td><td></td></tr><tr><td>SIV (1.25 μM)</td><td>$ 0.12 \\pm 0.016^{c} $</td><td>$ 0.20 \\pm 0.021 $</td></tr><tr><td>HM-1 (1.25 μM)</td><td>$ 0.39 \\pm 0.063 $</td><td>$ 0.38 \\pm 0.035 $</td></tr><tr><td>(b)</td><td></td><td></td></tr><tr><td>SIV (1.25 μM)</td><td>$ 0.087 \\pm 0.004^{c} $</td><td>$ 0.064 \\pm 0.004 $</td></tr><tr><td>HM-1 (1.25 μM)</td><td>$ 0.20 \\pm 0.01 $</td><td>$ 0.17 \\pm 0.01 $</td></tr></table>",
+  "error_type": "",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "pred_html": "<table><tr><td>NC</td><td>SIV substrates (min<sup>-1</sup>)</td><td>HIV-1 substrates (min<sup>-1</sup>)</td></tr><tr><td>(a)</td><td></td><td></td></tr><tr><td>SIV (1.25 μM)</td><td>$ 0.12 \\pm 0.016^{c} $</td><td>$ 0.20 \\pm 0.021 $</td></tr><tr><td>HM-1 (1.25 μM)</td><td>$ 0.39 \\pm 0.063 $</td><td>$ 0.38 \\pm 0.035 $</td></tr><tr><td>(b)</td><td></td><td></td></tr><tr><td>SIV (1.25 μM)</td><td>$ 0.087 \\pm 0.004^{c} $</td><td>$ 0.064 \\pm 0.004 $</td></tr><tr><td>HM-1 (1.25 μM)</td><td>$ 0.20 \\pm 0.01 $</td><td>$ 0.17 \\pm 0.01 $</td></tr></table>",
+  "pred_text": "<table><tr><td>NC</td><td>SIV substrates (min<sup>-1</sup>)</td><td>HIV-1 substrates (min<sup>-1</sup>)</td></tr><tr><td>(a)</td><td></td><td></td></tr><tr><td>SIV (1.25 μM)</td><td>$ 0.12 \\pm 0.016^{c} $</td><td>$ 0.20 \\pm 0.021 $</td></tr><tr><td>HM-1 (1.25 μM)</td><td>$ 0.39 \\pm 0.063 $</td><td>$ 0.38 \\pm 0.035 $</td></tr><tr><td>(b)</td><td></td><td></td></tr><tr><td>SIV (1.25 μM)</td><td>$ 0.087 \\pm 0.004^{c} $</td><td>$ 0.064 \\pm 0.004 $</td></tr><tr><td>HM-1 (1.25 μM)</td><td>$ 0.20 \\pm 0.01 $</td><td>$ 0.17 \\pm 0.01 $</td></tr></table>"
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_rowspan",
+  "engine": "glmocr",
+  "text": "<table class=\"table table-bordered\"><thead><tr><th rowspan=\"2\">语文</th><th>期中</th><th>90</th></tr><tr><th>期末</th><th>88</th></tr></thead><tbody><tr><th rowspan=\"2\">数学</th><th>期中</th><th>95</th></tr><tr><th>期末</th><th>92</th></tr></tbody></table>",
+  "confidence": 1.0,
+  "table_html": "<table class=\"table table-bordered\"><thead><tr><th rowspan=\"2\">语文</th><th>期中</th><th>90</th></tr><tr><th>期末</th><th>88</th></tr></thead><tbody><tr><th rowspan=\"2\">数学</th><th>期中</th><th>95</th></tr><tr><th>期末</th><th>92</th></tr></tbody></table>",
+  "error_type": "",
+  "teds": 0.5926,
+  "cer": 0.0,
+  "excluded": false
+}

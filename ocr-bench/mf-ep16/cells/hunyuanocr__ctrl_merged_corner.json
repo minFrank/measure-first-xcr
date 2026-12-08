@@ -1,0 +1,13 @@
+{
+  "sample_id": "ctrl_merged_corner",
+  "engine": "hunyuanocr",
+  "text": "<table><tr><td rowspan=\"2\">区域</td><td colspan=\"3\">季度达成率</td></tr><tr><td>Q1</td><td>Q2</td><td>Q3</td></tr><tr><td rowspan=\"2\">北方</td><td>北京</td><td>102%</td><td>98%</td><td>105%</td></tr><tr><td>天津</td><td>96%</td><td>101%</td><td>99%</td></tr><tr><td rowspan=\"2\">南方</td><td>上海</td><td>110%</td><td>108%</td><td>112%</td></tr><tr><td>广州</td><td>99%</td><td>97%</td><td>103%</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<table><tr><td rowspan=\"2\">区域</td><td colspan=\"3\">季度达成率</td></tr><tr><td>Q1</td><td>Q2</td><td>Q3</td></tr><tr><td rowspan=\"2\">北方</td><td>北京</td><td>102%</td><td>98%</td><td>105%</td></tr><tr><td>天津</td><td>96%</td><td>101%</td><td>99%</td></tr><tr><td rowspan=\"2\">南方</td><td>上海</td><td>110%</td><td>108%</td><td>112%</td></tr><tr><td>广州</td><td>99%</td><td>97%</td><td>103%</td></tr></table>",
+  "error_type": "",
+  "teds": 0.9074,
+  "cer": 0.0,
+  "excluded": false,
+  "pred_html": "<table><tr><td rowspan=\"2\">区域</td><td colspan=\"3\">季度达成率</td></tr><tr><td>Q1</td><td>Q2</td><td>Q3</td></tr><tr><td rowspan=\"2\">北方</td><td>北京</td><td>102%</td><td>98%</td><td>105%</td></tr><tr><td>天津</td><td>96%</td><td>101%</td><td>99%</td></tr><tr><td rowspan=\"2\">南方</td><td>上海</td><td>110%</td><td>108%</td><td>112%</td></tr><tr><td>广州</td><td>99%</td><td>97%</td><td>103%</td></tr></table>",
+  "pred_text": "<table><tr><td rowspan=\"2\">区域</td><td colspan=\"3\">季度达成率</td></tr><tr><td>Q1</td><td>Q2</td><td>Q3</td></tr><tr><td rowspan=\"2\">北方</td><td>北京</td><td>102%</td><td>98%</td><td>105%</td></tr><tr><td>天津</td><td>96%</td><td>101%</td><td>99%</td></tr><tr><td rowspan=\"2\">南方</td><td>上海</td><td>110%</td><td>108%</td><td>112%</td></tr><tr><td>广州</td><td>99%</td><td>97%</td><td>103%</td></tr></table>"
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_numbers_mixed",
+  "engine": "paddleocr_vl",
+  "teds": 0.9286,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 216.897,
+  "pred_text": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>指标</td><td style='text-align: center; word-wrap: break-word;'>本期</td><td style='text-align: center; word-wrap: break-word;'>上期</td><td style='text-align: center; word-wrap: break-word;'>变化</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>营业收入（元）</td><td style='text-align: center; word-wrap: break-word;'>1,286,450.00</td><td style='text-align: center; word-wrap: break-word;'>1,104,320.00</td><td style='text-align: center; word-wrap: break-word;'>+16.5%</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>毛利率</td><td style='text-align: center; word-wrap: break-word;'>38.72%</td><td style='text-align: center; word-wrap: break-word;'>41.05%</td><td style='text-align: center; word-wrap: break-word;'>-2.33pp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>净利率</td><td style='text-align: center; word-wrap: break-word;'>12.48%</td><td style='text-align: center; word-wrap: break-word;'>10.91%</td><td style='text-align: center; word-wrap: break-word;'>+1.57pp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>资产负债率</td><td style='text-align: center; word-wrap: break-word;'>56.3%</td><td style='text-align: center; word-wrap: break-word;'>61.8%</td><td style='text-align: center; word-wrap: break-word;'>-5.5pp</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>每股收益</td><td style='text-align: center; word-wrap: break-word;'>0.847</td><td style='text-align: center; word-wrap: break-word;'>0.692</td><td style='text-align: center; word-wrap: break-word;'>+22.4%</td></tr></table>",
+  "pred_html": "<table><tr><td>指标</td><td>本期</td><td>上期</td><td>变化</td></tr><tr><td>营业收入（元）</td><td>1,286,450.00</td><td>1,104,320.00</td><td>+16.5%</td></tr><tr><td>毛利率</td><td>38.72%</td><td>41.05%</td><td>-2.33pp</td></tr><tr><td>净利率</td><td>12.48%</td><td>10.91%</td><td>+1.57pp</td></tr><tr><td>资产负债率</td><td>56.3%</td><td>61.8%</td><td>-5.5pp</td></tr><tr><td>每股收益</td><td>0.847</td><td>0.692</td><td>+22.4%</td></tr></table>"
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3907710_006_00",
+  "engine": "struct_eqtable",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 581.967,
+  "pred_text": "\\begin{tabular}{lcccc}\n\\hline\n\\hline\nNumber & CS & US & Magnitude & Interval (s) \\\\\n\\hline\n1 & [1.0,0.0] & [1.1,0.0] & 0.8 & 2 \\\\\n2 & [0.1,0.0] & [1.0,1.0] & 0.5 & 3 \\\\\n3 & [0.0,1.1] & [1.0,1.1] & 1.0 & 4 \\\\\n\\hline\n\\hline\n\\end{tabular}",
+  "pred_html": "<table><tr><td>\\begin{tabular}{lcccc}\n\\hline\n\\hline\nNumber</td><td>CS</td><td>US</td><td>Magnitude</td><td>Interval (s)</td></tr><tr><td>\\hline\n1</td><td>[1.0,0.0]</td><td>[1.1,0.0]</td><td>0.8</td><td>2</td></tr><tr><td>2</td><td>[0.1,0.0]</td><td>[1.0,1.0]</td><td>0.5</td><td>3</td></tr><tr><td>3</td><td>[0.0,1.1]</td><td>[1.0,1.1]</td><td>1.0</td><td>4</td></tr><tr><td>\\hline\n\\hline\n\\end{tabular}</td></tr></table>"
+}

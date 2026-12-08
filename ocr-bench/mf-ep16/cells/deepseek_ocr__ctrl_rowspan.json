@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_rowspan",
+  "engine": "deepseek_ocr",
+  "text": "<|ref|>table<|/ref|><|det|>[[10, 27, 310, 421]]<|/det|>\n<table><tr><td rowspan=\"2\">语文</td><td>期中</td><td>90</td></tr><tr><td>期末</td><td>88</td></tr><tr><td rowspan=\"2\">数学</td><td>期中</td><td>95</td></tr><tr><td>期末</td><td>92</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<|ref|>table<|/ref|><|det|>[[10, 27, 310, 421]]<|/det|>\n<table><tr><td rowspan=\"2\">语文</td><td>期中</td><td>90</td></tr><tr><td>期末</td><td>88</td></tr><tr><td rowspan=\"2\">数学</td><td>期中</td><td>95</td></tr><tr><td>期末</td><td>92</td></tr></table>",
+  "error_type": "",
+  "teds": 0.8667,
+  "cer": 0.7879,
+  "excluded": false
+}

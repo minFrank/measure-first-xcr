@@ -1,0 +1,13 @@
+{
+  "sample_id": "ctrl_wide_5col",
+  "engine": "hunyuanocr",
+  "text": "<table><tr><td>编号</td><td>名称</td><td>型号</td><td>数量</td><td>备注</td></tr><tr><td>A-01</td><td>路由器</td><td>AX3000</td><td>15</td><td>已入库</td></tr><tr><td>A-02</td><td>交换机</td><td>24口</td><td>6</td><td>待质检</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<table><tr><td>编号</td><td>名称</td><td>型号</td><td>数量</td><td>备注</td></tr><tr><td>A-01</td><td>路由器</td><td>AX3000</td><td>15</td><td>已入库</td></tr><tr><td>A-02</td><td>交换机</td><td>24口</td><td>6</td><td>待质检</td></tr></table>",
+  "error_type": "",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "pred_html": "<table><tr><td>编号</td><td>名称</td><td>型号</td><td>数量</td><td>备注</td></tr><tr><td>A-01</td><td>路由器</td><td>AX3000</td><td>15</td><td>已入库</td></tr><tr><td>A-02</td><td>交换机</td><td>24口</td><td>6</td><td>待质检</td></tr></table>",
+  "pred_text": "<table><tr><td>编号</td><td>名称</td><td>型号</td><td>数量</td><td>备注</td></tr><tr><td>A-01</td><td>路由器</td><td>AX3000</td><td>15</td><td>已入库</td></tr><tr><td>A-02</td><td>交换机</td><td>24口</td><td>6</td><td>待质检</td></tr></table>"
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_mixed_merge",
+  "engine": "struct_eqtable",
+  "teds": 0.7442,
+  "cer": 4.52,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 311.521,
+  "pred_text": "\\begin{tabular}{|l|l|l|l|}\n\\hline\n\\multirow{2}{*}{类别} & \\multicolumn{2}{l|}{销量} \\\\\n\\cline{2-3}\n & 一月 & 二月 \\\\\n\\hline\n硬件 & 320 & 410 \\\\\n\\hline\n\\end{tabular}",
+  "pred_html": "<table><tr><td>\\begin{tabular}{|l|l|l|l|}\n\\hline\n\\multirow{2}{*}{类别}</td><td>\\multicolumn{2}{l|}{销量}</td></tr><tr><td>\\cline{2-3}</td><td>一月</td><td>二月</td></tr><tr><td>\\hline\n硬件</td><td>320</td><td>410</td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}

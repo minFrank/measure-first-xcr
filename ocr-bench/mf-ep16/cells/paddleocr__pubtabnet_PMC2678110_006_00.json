@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC2678110_006_00",
+  "engine": "paddleocr",
+  "teds": 0.3179,
+  "cer": 0.674,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 4.52,
+  "pred_text": "a) Cyclophilin\nb) 18S rRNA\nc) total RNA\nPPARY\nCYP19\nPPARy\nCYP19\nPPARy\nCYP19\nBy sample number (n = 12/placenta)\nBetween\n1%\n8%\n36%\n46%\n26%\n37%\nWithin\n99%\n92%\n64%\n54%\n74%\n63%\nBy quadrant (n = 4/placenta)\nBetween\n9%\n14%\n53%\n67%\n50%\n66%\nWithin\n91%\n86%\n47%\n33%\n50%\n34%\nBy region (n = 2/placenta)\nBetween\n0%\n43%\n81%\n84%\n49%\n77%\nWithin\n100%\n57%\n19%\n16%\n51%\n23%",
+  "pred_html": "<table><tr><td>a) Cyclophilin</td><td>b) 18S rRNA</td><td>c) total RNA</td><td>PPARY</td><td>CYP19</td><td>PPARy</td><td>CYP19</td><td>PPARy</td><td>CYP19</td><td>By sample number (n = 12/placenta)</td><td>Between</td><td>1%</td></tr></table>"
+}

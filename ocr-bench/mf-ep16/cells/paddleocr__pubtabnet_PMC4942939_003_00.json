@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC4942939_003_00",
+  "engine": "paddleocr",
+  "teds": 0.266,
+  "cer": 0.8196,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 5.479,
+  "pred_text": "Target gene\nForward primer\nReverse primer\nGenBank accession no.\nRoche probe no.\nHousekeeping gene\nGARDH\nagccacatcgctcagacac\ngcccastaogaccaaatce\nNM_002046\n#60\nAnabolic genes\nCOL IAI\ngggattcctggacctaaag\nggaacacctcgctctcc\nNM_000088\n867\nCOL IMT\nctggaccccagggtcttc\ncatctgatccagggtttcca\nNM_000090\n#20\nAggrecan\ncctcccttcacgtgtaaaa\ngctccgcttctgtagtctgc\nNM_01135\n#76\nCatabolic genes\nMMP-1\ngctaacctttgatgctataactacga\ntttgtgcgcatgtagaatctg\nNM_001145938.1\nx7\nMMP-3\ncaaaacatatttctttgtagaggacaa\nttcagctatttgcttgggaaa\nNM_002422\n#36\nADAMTS-4\nccaggcactgggctactact\ngaacagggggtcccatcta\nNM_005099\n#67\nAF putative genes\nCOL1A1\ngggattccctggacctaaag\nggaacacctcgctctoc\nNM_000088\n867\nCOL2A1\ntggtgctaatggcgagaag\ncccagtctctccacgttcac\nNM_033150.2\n#4\nCOLSAI\ngggattccctggacctaaag\nggaacacctcgctctcc\nNM_000093.3\n#42\nCOL12A1\ncctggatgaggaggtgtttg\ncagcactggcgacttagaaa\nNM_004370.5\n889\nSFRP-2\ngctagcagcgaccacctc\ntttttgcaggcttcacatacc\nNM_003013.2\n883",
+  "pred_html": "<table><tr><td>Target gene</td><td>Forward primer</td><td>Reverse primer</td><td>GenBank accession no.</td><td>Roche probe no.</td><td>Housekeeping gene</td><td>GARDH</td><td>agccacatcgctcagacac</td><td>gcccastaogaccaaatce</td><td>NM_002046</td><td>#60</td><td>Anabolic genes</td></tr></table>"
+}

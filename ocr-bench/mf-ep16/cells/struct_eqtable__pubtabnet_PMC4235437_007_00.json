@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC4235437_007_00",
+  "engine": "struct_eqtable",
+  "teds": 0.1208,
+  "cer": 0.9967,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1985.753,
+  "pred_text": "\\begin{tabular}{|l|c|c|c|c|c|}\n\\hline\n& Gene/s involved & Functional consequences & \\",
+  "pred_html": "<table><tr><td>\\begin{tabular}{|l|c|c|c|c|c|}\n\\hline</td><td>Gene/s involved</td><td>Functional consequences</td><td>\\</td></tr></table>"
+}

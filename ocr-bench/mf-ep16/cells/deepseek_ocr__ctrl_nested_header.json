@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_nested_header",
+  "engine": "deepseek_ocr",
+  "text": "<|ref|>table<|/ref|><|det|>[[8, 28, 508, 333]]<|/det|>\n<table><tr><td rowspan=\"2\">地区</td><td colspan=\"2\">上半年</td><td colspan=\"2\">下半年</td></tr><tr><td>营收</td><td>利润</td><td>营收</td><td>利润</td></tr><tr><td>华东</td><td>820</td><td>210</td><td>900</td><td>240</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<|ref|>table<|/ref|><|det|>[[8, 28, 508, 333]]<|/det|>\n<table><tr><td rowspan=\"2\">地区</td><td colspan=\"2\">上半年</td><td colspan=\"2\">下半年</td></tr><tr><td>营收</td><td>利润</td><td>营收</td><td>利润</td></tr><tr><td>华东</td><td>820</td><td>210</td><td>900</td><td>240</td></tr></table>",
+  "error_type": "",
+  "teds": 0.6667,
+  "cer": 0.5682,
+  "excluded": false
+}

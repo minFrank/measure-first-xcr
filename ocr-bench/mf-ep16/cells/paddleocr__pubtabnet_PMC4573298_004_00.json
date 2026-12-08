@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC4573298_004_00",
+  "engine": "paddleocr",
+  "teds": 0.1647,
+  "cer": 0.9087,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 5.807,
+  "pred_text": "Variable\nHazard ratio (95 % CI)\nUnivariate\nHazard ratio (95 % Cl)\nMultivariate\np value\np value\nSex\nF (ref: M)\n0.61 (0.33–1.14)\n0.120\nAge (year)\n55–74 (ref: ≤54)\n1.16 (0.6–2.25)\n0.659\n0.78 (0.37–1.64)\n0.512\n≥75 (ref: ≤54)\n3.28 (1.37–7.82)\n0.008*\n1.22 (0.37~4.05)\n0.748\nBMI (kg/m²)\nEutrophic (ref: underweight)\n1.03 (0.39–2.68)\n0.958\nOverweight (ref: underweight)\n0.72 (0.25–2.05)\n0.538\nPre-op palsy\n1 (ref. 0)\n1.18 (0.49–2.83)\n0.706\n1.23 (0.5-3.03)\n0.653\nPost-op palsy\n1 (ref. 0)\n0.3 (0.06–1.36)\n0.119\n2 (ref, 0)\n0.1 (0.02-0.51)\n0.006*\nPS score\n1 (ref. 0)\n0.43 (0.18-1.03)\n0.059\n0.52 (0.16–1.74)\n0.289\n2 (ref. 0)\n0.09 (0.03–0.26)\n<0.001*\n0.14 (0.03–0.54)\n0.004*\nHistology\nAdeno (ref: Non-adeno)\n0.38 (0.2-0.71)\n0.003*\n0.59 (0.28–1.25)\n0.167\nNumber of vertebra involved\n≥3 (ret <3)\n0.7 (0.39–1.25)\n0.228\nOther bone metastasis\nWith (ref without)\n0.83 (0.45–1.49)\n0.531\nVisceral metastasis\nWith (ref without)\n1.08 (0.52–2.23)\n0.837",
+  "pred_html": "<table><tr><td>Variable</td><td>Hazard ratio (95 % CI)</td><td>Univariate</td><td>Hazard ratio (95 % Cl)</td><td>Multivariate</td><td>p value</td><td>p value</td><td>Sex</td><td>F (ref: M)</td><td>0.61 (0.33–1.14)</td><td>0.120</td><td>Age (year)</td></tr></table>"
+}

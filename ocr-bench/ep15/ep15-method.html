@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ep15 实测逻辑</title>
+<style>
+  body { margin:0; padding:32px; background:#fafafa; font-family:-apple-system,"PingFang SC",sans-serif; color:#1d1d1f; }
+  .wrap { max-width:720px; margin:0 auto; }
+  h2 { font-size:20px; margin-bottom:24px; }
+  .flow { display:flex; flex-direction:column; gap:0; }
+  .step { display:flex; gap:16px; align-items:flex-start; }
+  .node { background:#fff; border:1.5px solid #d2d2d7; border-radius:12px; padding:16px 20px; flex:1; }
+  .node.blue { border-color:#0071e3; }
+  .node.green { border-color:#34c759; }
+  .node-tag { font-size:11px; color:#0071e3; font-weight:600; text-transform:uppercase; letter-spacing:.5px; margin-bottom:6px; }
+  .node-title { font-size:17px; font-weight:600; }
+  .node-desc { font-size:13px; color:#6e6e73; margin-top:6px; line-height:1.6; }
+  .arrow { text-align:center; padding:8px 0; color:#86868b; font-size:18px; }
+  .split { display:flex; gap:12px; }
+  .split .node { flex:1; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h2>ep15 实测逻辑</h2>
+  <div class="flow">
+    <div class="step">
+      <div class="node blue">
+        <div class="node-tag">样本</div>
+        <div class="node-title">样本库 622 张</div>
+        <div class="node-desc">自建样本库（发票/手写/表格/泰语等多场景，逐张人工真值）</div>
+      </div>
+    </div>
+    <div class="arrow">↓</div>
+    <div class="step">
+      <div class="node">
+        <div class="node-tag">抽样</div>
+        <div class="node-title">分层抽样 150 张</div>
+        <div class="node-desc">中文真实 33 · 发票 25 · 表格 25 · 手写 20 · 泰语 25 · 参考 22（按场景比例抽，保证公平）</div>
+      </div>
+    </div>
+    <div class="arrow">↓</div>
+    <div class="step">
+      <div class="split">
+        <div class="node blue">
+          <div class="node-tag">引擎 A</div>
+          <div class="node-title">DeepSeek-OCR 2</div>
+        </div>
+        <div class="node blue">
+          <div class="node-tag">引擎 B</div>
+          <div class="node-title">HunyuanOCR 1.5</div>
+        </div>
+      </div>
+    </div>
+    <div class="arrow">↓</div>
+    <div class="step">
+      <div class="node">
+        <div class="node-tag">判分</div>
+        <div class="node-title">字错率（CER）</div>
+        <div class="node-desc">CER =（替换＋删除＋插入）÷ 真值字数。归一化（去空格标点，保留中英数），逐张对齐后池化统计。</div>
+      </div>
+    </div>
+    <div class="arrow">↓</div>
+    <div class="step">
+      <div class="node green">
+        <div class="node-tag">结论</div>
+        <div class="node-title">对比统计</div>
+        <div class="node-desc">中位 / 均值 / 败例 / 逐张胜负 → 判定谁强。剔除真值 <20 字极端小样本（分母过小失真）。</div>
+      </div>
+    </div>
+  </div>
+  <div class="node-desc" style="margin-top:20px;font-size:12px;color:#86868b">可复跑：样本、真值、判分脚本、逐张结果全在库 → scripts/score_ep15.py 一键复现。</div>
+</div>
+</body>
+</html>

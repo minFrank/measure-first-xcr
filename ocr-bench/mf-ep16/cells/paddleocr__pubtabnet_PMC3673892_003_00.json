@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3673892_003_00",
+  "engine": "paddleocr",
+  "teds": 0.3404,
+  "cer": 0.7687,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 4.648,
+  "pred_text": "Age, mean a sd\n76.2 ±9.3\nRace/ethnicity status\nNon-Hispanic White, n (%):\n23 (56.0)\nAfrican-American, n (%)\n14 (340)\nOther, n (%)\n4 (10.0)\nFemale, n (%)\n32 (78.0)\nCollege level education or higher, n (%)\n23 (56.0)\nAverage pain intensity over past 2 weeks (0–10), mean ± sd\n5.0 ±2.6\nPain duration in years, mean ± sd\n7.2 ±13.2\nType of pain disorder\nDegenerative joint disease, n (%)\n21 (51.0)\nLow back pain, n (%)\n17 (41.0)\nOther\n24 (59.0)\nUses medication to manage pain, n (%)\n22 (54.0)\nUses physical therapy to manage pain, n (%)\n16 [39.0)\nUses other pain manaqement techniques\"\n22 (540)\nDays of inactivity due to pain in the past month, mean ± sd\n4.8 ±6.6\nCurrent use of technology\nCell phone, n (%)\n24 (59.0)\nPersonal computer, n (%)\n17 (41.0)\nInterret, n (%)\n17 (41.0)\nTablet device, n (%)\n7 (17.0)\nSmartphone, n (%)\n3 (7.0)",
+  "pred_html": "<table><tr><td>Age, mean a sd</td><td>76.2 ±9.3</td><td>Race/ethnicity status</td><td>Non-Hispanic White, n (%):</td><td>23 (56.0)</td><td>African-American, n (%)</td><td>14 (340)</td><td>Other, n (%)</td><td>4 (10.0)</td><td>Female, n (%)</td><td>32 (78.0)</td><td>College level education or higher, n (%)</td></tr></table>"
+}

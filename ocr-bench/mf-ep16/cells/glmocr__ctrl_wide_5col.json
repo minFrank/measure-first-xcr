@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_wide_5col",
+  "engine": "glmocr",
+  "text": "<table class=\"table table-bordered\"><thead><tr><th>编号</th><th>名称</th><th>型号</th><th>数量</th><th>备注</th></tr></thead><tbody><tr><td>A-01</td><td>路由器</td><td>AX3000</td><td>15</td><td>已入库</td></tr><tr><td>A-02</td><td>交换机</td><td>24口</td><td>6</td><td>待质检</td></tr></tbody></table>",
+  "confidence": 1.0,
+  "table_html": "<table class=\"table table-bordered\"><thead><tr><th>编号</th><th>名称</th><th>型号</th><th>数量</th><th>备注</th></tr></thead><tbody><tr><td>A-01</td><td>路由器</td><td>AX3000</td><td>15</td><td>已入库</td></tr><tr><td>A-02</td><td>交换机</td><td>24口</td><td>6</td><td>待质检</td></tr></tbody></table>",
+  "error_type": "",
+  "teds": 0.8333,
+  "cer": 0.0,
+  "excluded": false
+}

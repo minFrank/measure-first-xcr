@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_borderless_dense",
+  "engine": "paddleocr",
+  "teds": 0.2517,
+  "cer": 0.7576,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 7.35,
+  "pred_text": "时间\n站点\nPM2.5\nPM10\nSO₂\nNO₂\nO₃\nAQI\n等级\n08:00\n市中心\n48\n72\n9\n31\n88\n67\n良\n08:00\n工业区\n86\n124\n22\n48\n71\n112\n轻度污染\n08:00\n风景区\n26\n41\n5\n18\n95\n38\n优\n09:00\n市中心\n51\n76\n10\n33\n92\n71\n良\n09:00\n工业区\n91\n131\n24\n51\n74\n118\n轻度污染",
+  "pred_html": "<table><tr><td>时间</td><td>站点</td><td>PM2.5</td><td>PM10</td><td>SO₂</td><td>NO₂</td><td>O₃</td><td>AQI</td><td>等级</td><td>08:00</td><td>市中心</td><td>48</td></tr></table>"
+}

@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_empty_header",
+  "engine": "deepseek_ocr",
+  "text": "<|ref|>table<|/ref|><|det|>[[355, 45, 644, 370]]<|/det|>\n<table><tr><td></td><td></td><td>产量</td><td>合格率</td></tr><tr><td>一号线</td><td>白班</td><td>1,240</td><td>98.6%</td></tr><tr><td></td><td>夜班</td><td>1,105</td><td>97.2%</td></tr><tr><td>二号线</td><td>白班</td><td>980</td><td>99.1%</td></tr><tr><td></td><td>夜班</td><td>912</td><td>98.4%</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<|ref|>table<|/ref|><|det|>[[355, 45, 644, 370]]<|/det|>\n<table><tr><td></td><td></td><td>产量</td><td>合格率</td></tr><tr><td>一号线</td><td>白班</td><td>1,240</td><td>98.6%</td></tr><tr><td></td><td>夜班</td><td>1,105</td><td>97.2%</td></tr><tr><td>二号线</td><td>白班</td><td>980</td><td>99.1%</td></tr><tr><td></td><td>夜班</td><td>912</td><td>98.4%</td></tr></table>",
+  "error_type": "",
+  "teds": 0.7872,
+  "cer": 0.3418,
+  "excluded": false
+}

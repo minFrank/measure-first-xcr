@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3897948_007_00",
+  "engine": "paddleocr",
+  "teds": 0.5,
+  "cer": 0.588,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 2.652,
+  "pred_text": "Learning data set\nCRS > 6.8 (n)\nCRS ≤ 6.8 (n)\n% correct classifie\nCRD (n = 16)\n14\n2\n87,50\nno CRD (n = 87)\n22\n65\n74,71\noverall\n7670\nB\nTest data set\nCRS > 6.8 (n)\nCRS ≤ 6.8 (n)\n% correct classified\nCRD (n = 15)\n13\n2\n86,67\nno CRD (n = 20)\n3\n17\n85,00\noveral\n85,71",
+  "pred_html": "<table><tr><td>Learning data set</td><td>CRS > 6.8 (n)</td><td>CRS ≤ 6.8 (n)</td><td>% correct classifie</td><td>CRD (n = 16)</td><td>14</td><td>2</td><td>87,50</td><td>no CRD (n = 87)</td><td>22</td><td>65</td><td>74,71</td></tr></table>"
+}

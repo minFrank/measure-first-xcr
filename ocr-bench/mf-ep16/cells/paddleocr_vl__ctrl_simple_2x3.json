@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_simple_2x3",
+  "engine": "paddleocr_vl",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 45.744,
+  "pred_text": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td style='text-align: center; word-wrap: break-word;'>姓名</td><td style='text-align: center; word-wrap: break-word;'>部门</td><td style='text-align: center; word-wrap: break-word;'>工号</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>张明</td><td style='text-align: center; word-wrap: break-word;'>研发</td><td style='text-align: center; word-wrap: break-word;'>1024</td></tr></table>",
+  "pred_html": "<table><tr><td>姓名</td><td>部门</td><td>工号</td></tr><tr><td>张明</td><td>研发</td><td>1024</td></tr></table>"
+}

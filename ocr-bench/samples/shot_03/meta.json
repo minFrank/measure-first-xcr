@@ -14,7 +14,8 @@
  "license_evidence": "ocr-bench/ep13-docparse/control/SOURCES.md",
  "episode_refs": [
   "ep12",
-  "ep13"
+  "ep13",
+  "ep15"
  ],
  "tag_basis": {
   "gt_text": "GT 文本内容判场景（skew/lc 与底图 GT 相同=属性变体）",

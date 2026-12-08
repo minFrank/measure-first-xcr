@@ -1,0 +1,13 @@
+{
+  "sample_id": "pubtabnet_PMC1764758_004_00",
+  "engine": "hunyuanocr",
+  "text": "<table><tr><td>Response</td><td colspan=\"2\">Sympcom Improvement</td></tr><tr><td></td><td>No.</td><td>%</td></tr><tr><td>CR+PR</td><td>1+5</td><td>18.2</td></tr><tr><td>SD</td><td>12</td><td>36.3</td></tr><tr><td>PD</td><td>0</td><td>0</td></tr><tr><td>Total</td><td>18</td><td>54.5</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<table><tr><td>Response</td><td colspan=\"2\">Sympcom Improvement</td></tr><tr><td></td><td>No.</td><td>%</td></tr><tr><td>CR+PR</td><td>1+5</td><td>18.2</td></tr><tr><td>SD</td><td>12</td><td>36.3</td></tr><tr><td>PD</td><td>0</td><td>0</td></tr><tr><td>Total</td><td>18</td><td>54.5</td></tr></table>",
+  "error_type": "",
+  "teds": 0.9639,
+  "cer": 0.0114,
+  "excluded": false,
+  "pred_html": "<table><tr><td>Response</td><td colspan=\"2\">Sympcom Improvement</td></tr><tr><td></td><td>No.</td><td>%</td></tr><tr><td>CR+PR</td><td>1+5</td><td>18.2</td></tr><tr><td>SD</td><td>12</td><td>36.3</td></tr><tr><td>PD</td><td>0</td><td>0</td></tr><tr><td>Total</td><td>18</td><td>54.5</td></tr></table>",
+  "pred_text": "<table><tr><td>Response</td><td colspan=\"2\">Sympcom Improvement</td></tr><tr><td></td><td>No.</td><td>%</td></tr><tr><td>CR+PR</td><td>1+5</td><td>18.2</td></tr><tr><td>SD</td><td>12</td><td>36.3</td></tr><tr><td>PD</td><td>0</td><td>0</td></tr><tr><td>Total</td><td>18</td><td>54.5</td></tr></table>"
+}

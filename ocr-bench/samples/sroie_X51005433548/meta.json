@@ -12,7 +12,9 @@
  "source_detail": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE rows API（split=test, offset=22）",
  "license": "CC-BY-4.0",
  "license_evidence": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE/resolve/main/LICENSE",
- "episode_refs": [],
+ "episode_refs": [
+  "ep15"
+ ],
  "tag_basis": {
   "pipeline": "import"
  },

@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_colspan",
+  "engine": "paddleocr_vl",
+  "teds": 1.0,
+  "cer": 0.0,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 60.474,
+  "pred_text": "\n<table border=1 style='margin: auto; word-wrap: break-word;'><tr><td colspan=\"3\">设备清单</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>名称</td><td style='text-align: center; word-wrap: break-word;'>数量</td><td style='text-align: center; word-wrap: break-word;'>单价</td></tr><tr><td style='text-align: center; word-wrap: break-word;'>扫描仪</td><td style='text-align: center; word-wrap: break-word;'>2</td><td style='text-align: center; word-wrap: break-word;'>1,800</td></tr></table>",
+  "pred_html": "<table><tr><td colspan=\"3\">设备清单</td></tr><tr><td>名称</td><td>数量</td><td>单价</td></tr><tr><td>扫描仪</td><td>2</td><td>1,800</td></tr></table>"
+}

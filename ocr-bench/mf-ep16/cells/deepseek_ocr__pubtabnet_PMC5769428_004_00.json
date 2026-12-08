@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC5769428_004_00",
+  "engine": "deepseek_ocr",
+  "text": "<|ref|>text<|/ref|><|det|>[[0, 0, 996, 996]]<|/det|>\nItem descriptions\n\nHave you been verbally abused in your work place in the past 12 months?\n\nYes\n\nNo\n\nHave you been sexually harassed in your workplace in the past 12 months?\n\nYes\n\nNo\n\nHave you been physically abused in your workplace in the past 12 months?\n\nYes\n\nNo\n\nHow concerned are you about violence (min = 1, max = 5, mean = 3.05, SD = 1.51)\n\nNumber of years in nursing (min = 1, max = 40, mean = 7.38, SD = 9.53)",
+  "confidence": 1.0,
+  "table_html": "<table></table>",
+  "error_type": "",
+  "teds": 0.0727,
+  "cer": 1.0,
+  "excluded": false
+}

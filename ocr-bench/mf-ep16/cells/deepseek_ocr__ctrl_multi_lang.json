@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_multi_lang",
+  "engine": "deepseek_ocr",
+  "text": "<|ref|>table<|/ref|><|det|>[[199, 40, 798, 280]]<|/det|>\n<table><tr><td>Model / 模型</td><td>Params / 参数量</td><td>WER / 词错率</td><td>Status / 状态</td></tr><tr><td>Whisper-large-v3</td><td>1550M</td><td>9.8%</td><td>Released / 已发布</td></tr><tr><td>FunASR-Paraformer</td><td>220M</td><td>11.2%</td><td>Released / 已发布</td></tr><tr><td>SenseVoice-Small</td><td>234M</td><td>10.5%</td><td>Released / 已发布</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<|ref|>table<|/ref|><|det|>[[199, 40, 798, 280]]<|/det|>\n<table><tr><td>Model / 模型</td><td>Params / 参数量</td><td>WER / 词错率</td><td>Status / 状态</td></tr><tr><td>Whisper-large-v3</td><td>1550M</td><td>9.8%</td><td>Released / 已发布</td></tr><tr><td>FunASR-Paraformer</td><td>220M</td><td>11.2%</td><td>Released / 已发布</td></tr><tr><td>SenseVoice-Small</td><td>234M</td><td>10.5%</td><td>Released / 已发布</td></tr></table>",
+  "error_type": "",
+  "teds": 0.8095,
+  "cer": 0.1508,
+  "excluded": false
+}

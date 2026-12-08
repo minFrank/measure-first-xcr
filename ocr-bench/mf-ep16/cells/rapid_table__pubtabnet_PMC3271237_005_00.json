@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC3271237_005_00",
+  "engine": "rapid_table",
+  "teds": 0.9286,
+  "cer": 0.1221,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 1.917,
+  "pred_text": "Probability of inpatient visit Inpatient visits Per-visit hospitalization days D CI HI D HI 2003 0.2236* 0386 0.2360* 0.2487* 0.0996* 0.0841* 2008 0.1145* 0.1232* 0.1310* 0.1403* 0.1160* 0.1093* Change -0.1091 -0.1154 -0.1050 -0.1084 0.0164 0.0252",
+  "pred_html": "<html><body><table><tr><td></td><td colspan=\"2\">Probability of inpatient visit</td><td colspan=\"2\">Inpatient visits</td><td colspan=\"2\">Per-visit hospitalization days</td></tr><tr><td></td><td>D</td><td></td><td>CI</td><td>HI</td><td>D</td><td>HI</td></tr><tr><td>2003</td><td>0.2236*</td><td>0386</td><td>0.2360*</td><td>0.2487*</td><td>0.0996*</td><td>0.0841*</td></tr><tr><td>2008</td><td>0.1145*</td><td>0.1232*</td><td>0.1310*</td><td>0.1403*</td><td>0.1160*</td><td>0.1093*</td></tr><tr><td>Change</td><td>-0.1091</td><td>-0.1154</td><td>-0.1050</td><td>-0.1084</td><td>0.0164</td><td>0.0252</td></tr></table></body></html>"
+}

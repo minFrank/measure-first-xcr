@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_num_fin",
+  "engine": "deepseek_ocr",
+  "text": "<|ref|>table<|/ref|><|det|>[[10, 28, 365, 421]]<|/det|>\n<table><tr><td>科目</td><td>本期</td><td>上期</td></tr><tr><td>营业收入</td><td>1,250,000</td><td>980,000</td></tr><tr><td>营业成本</td><td>860,000</td><td>720,000</td></tr><tr><td>净利润</td><td>390,000</td><td>260,000</td></tr></table>",
+  "confidence": 1.0,
+  "table_html": "<|ref|>table<|/ref|><|det|>[[10, 28, 365, 421]]<|/det|>\n<table><tr><td>科目</td><td>本期</td><td>上期</td></tr><tr><td>营业收入</td><td>1,250,000</td><td>980,000</td></tr><tr><td>营业成本</td><td>860,000</td><td>720,000</td></tr><tr><td>净利润</td><td>390,000</td><td>260,000</td></tr></table>",
+  "error_type": "",
+  "teds": 0.8824,
+  "cer": 0.3421,
+  "excluded": false
+}

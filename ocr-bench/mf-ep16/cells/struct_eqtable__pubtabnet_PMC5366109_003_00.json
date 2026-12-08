@@ -1,0 +1,11 @@
+{
+  "sample_id": "pubtabnet_PMC5366109_003_00",
+  "engine": "struct_eqtable",
+  "teds": 0.4375,
+  "cer": 1.1292,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 820.505,
+  "pred_text": "\\begin{tabular}{lllllll}\n\\hline\n& & \\textbf{PPV (95\\% CI)} & \\textbf{NPV (95\\% CI)} & \\textbf{LR+ (95\\% CI)} & \\textbf{LR-- (95\\% CI)} \\\\\n\\hline\n\\multicolumn{7}{c}{\\textbf{Laboratoryconfirmed VL (from BC-CIE$^3$)}} \\\\\n\\multicolumn{7}{l}{VL $\\leq$50 copies/ml} \\\\\n\\multicolumn{7}{l}{Self-report VL (from CHiWOS)} \\\\\n\\multicolumn{7}{l}{Undetectable (i.e. $\\leq$50 copies/ml)} \\\\\n\\multicolumn{7}{l}{Detectable (i.e. $\\geq$50 copies/ml)} \\\\\n\\hline\n\\multicolumn{7}{l}{} \\\\\n\\hline\n\\end{tabular}",
+  "pred_html": "<table><tr><td>\\begin{tabular}{lllllll}\n\\hline</td><td></td><td>PPV (95\\% CI)</td><td>NPV (95\\% CI)</td><td>LR+ (95\\% CI)</td><td>LR-- (95\\% CI)</td></tr><tr><td>\\hline\n\\multicolumn{7}{c}{Laboratoryconfirmed VL (from BC-CIE$^3$)}</td></tr><tr><td>\\multicolumn{7}{l}{VL $\\leq$50 copies/ml}</td></tr><tr><td>\\multicolumn{7}{l}{Self-report VL (from CHiWOS)}</td></tr><tr><td>\\multicolumn{7}{l}{Undetectable (i.e. $\\leq$50 copies/ml)}</td></tr><tr><td>\\multicolumn{7}{l}{Detectable (i.e. $\\geq$50 copies/ml)}</td></tr><tr><td>\\hline\n\\multicolumn{7}{l}{}</td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}
