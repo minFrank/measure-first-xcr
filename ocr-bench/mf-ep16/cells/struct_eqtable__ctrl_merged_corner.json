@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_merged_corner",
+  "engine": "struct_eqtable",
+  "teds": 0.5641,
+  "cer": 2.3438,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 818.321,
+  "pred_text": "\\begin{tabular}{|c|c|c|c|c|}\n\\hline\n\\multirow{2}{*}{\\textbf{区域}} & \\multicolumn{4}{c|}{\\textbf{季度达成率}} \\\\\n\\cline{2-5}\n& \\textbf{Q1} & \\textbf{Q2} & \\textbf{Q3} \\\\\n\\hline\n\\multirow{2}{*}{北方} & 北京 & 102\\% & 98\\% & 105\\% \\\\\n\\cline{2-5}\n& 天津 & 96\\% & 101\\% & 99\\% \\\\\n\\hline\n\\multirow{2}{*}{南方} & 上海 & 110\\% & 108\\% & 112\\% \\\\\n\\cline{2-5}\n& 广州 & 99\\% & 97\\% & 103\\% \\\\\n\\hline\n\\end{tabular}",
+  "pred_html": "<table><tr><td>\\begin{tabular}{|c|c|c|c|c|}\n\\hline\n\\multirow{2}{*}{区域}</td><td>\\multicolumn{4}{c|}{季度达成率}</td></tr><tr><td>\\cline{2-5}</td><td>Q1</td><td>Q2</td><td>Q3</td></tr><tr><td>\\hline\n\\multirow{2}{*}{北方}</td><td>北京</td><td>102\\%</td><td>98\\%</td><td>105\\%</td></tr><tr><td>\\cline{2-5}</td><td>天津</td><td>96\\%</td><td>101\\%</td><td>99\\%</td></tr><tr><td>\\hline\n\\multirow{2}{*}{南方}</td><td>上海</td><td>110\\%</td><td>108\\%</td><td>112\\%</td></tr><tr><td>\\cline{2-5}</td><td>广州</td><td>99\\%</td><td>97\\%</td><td>103\\%</td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}

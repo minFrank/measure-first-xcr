@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_multi_lang",
+  "engine": "struct_eqtable",
+  "teds": 0.6835,
+  "cer": 0.4469,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 800.839,
+  "pred_text": "\\begin{tabular}{|c|c|c|c|}\n\\hline\n\\textbf{Model / 模型} & \\textbf{Params / 参数量} & \\textbf{WER / 词错率} & \\textbf{Status / 状态} \\\\\n\\hline\nWhisper-large-v3 & 1550M & 9.8\\% & Released / 已发布 \\\\\n\\hline\nFunASR-Paraformer & 220M & 11.2\\% & Released / 已发布 \\\\\n\\hline\nSenseVoice-Small & 234M & 10.5\\% & Released / 已发布 \\\\\n\\hline\n\\end{tabular}",
+  "pred_html": "<table><tr><td>\\begin{tabular}{|c|c|c|c|}\n\\hline\nModel / 模型</td><td>Params / 参数量</td><td>WER / 词错率</td><td>Status / 状态</td></tr><tr><td>\\hline\nWhisper-large-v3</td><td>1550M</td><td>9.8\\%</td><td>Released / 已发布</td></tr><tr><td>\\hline\nFunASR-Paraformer</td><td>220M</td><td>11.2\\%</td><td>Released / 已发布</td></tr><tr><td>\\hline\nSenseVoice-Small</td><td>234M</td><td>10.5\\%</td><td>Released / 已发布</td></tr><tr><td>\\hline\n\\end{tabular}</td></tr></table>"
+}

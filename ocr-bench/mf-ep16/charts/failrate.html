@@ -1,70 +1,86 @@
 <!DOCTYPE html><html><head><meta charset="utf-8"><style>
 *{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%}
 body{width:900px;background:#fff;font-family:"PingFang SC","Microsoft YaHei",sans-serif;
-  -webkit-font-smoothing:antialiased}
-.wrap{padding:40px 44px 58px;position:relative}
-h2{font-size:27px;font-weight:700;color:#0f172a;letter-spacing:-.3px;line-height:1.3}
-.sub{font-size:13px;color:#94a3b8;margin-top:7px;line-height:1.6}
-.hr{height:1px;background:#e8ecf2;margin:22px 0 26px}
-.wm{position:absolute;right:44px;bottom:20px;font-size:10.5px;color:#c3cad6;letter-spacing:.5px}
-.wm::before{content:"";display:inline-block;width:14px;height:1px;background:#dfe3ea;vertical-align:middle;margin-right:7px}
-
-</style></head><body><div class="wrap">
-<h2>会崩多少张</h2>
-<div class="sub">TEDS 低于 0.3 的样本占比 —— 基本等于「这张表没还原出来」· 越低越好</div>
-<div class="hr"></div>
-<div style="display:flex;align-items:center;height:46px">
-  <div style="width:142px;font-size:13.5px;font-weight:600;color:#0f172a">PaddleOCR 3.x</div>
-  <div style="flex:1;background:#fafbfc;border-radius:3px;height:22px;position:relative">
-    <div style="width:100.0%;height:100%;background:#dc2626;border-radius:3px"></div>
+  -webkit-font-smoothing:antialiased;color:#0f172a}
+.wrap{padding:30px 44px 34px;position:relative;display:flex;flex-direction:column;min-height:100%}
+header{display:flex;align-items:center;gap:8px;padding-bottom:14px;border-bottom:1px solid #f0f2f6}
+header .name{font-size:14px;font-weight:700;letter-spacing:.5px}
+header .series{font-size:11px;color:#a3adba;margin-left:4px;letter-spacing:.3px}
+header .meta{margin-left:auto;font-size:10.5px;color:#c3cad6;letter-spacing:.3px}
+h2{font-size:26px;font-weight:700;letter-spacing:-.3px;line-height:1.32;margin-top:24px}
+.sub{font-size:12.5px;color:#94a3b8;margin-top:7px;line-height:1.65}
+.content{flex:1;margin-top:26px}
+footer{display:flex;align-items:center;margin-top:26px;padding-top:14px;border-top:1px solid #f0f2f6}
+footer .src{font-size:11.5px;color:#8a94a3;letter-spacing:.2px}
+footer .wm{margin-left:auto;font-size:12px;color:#6b7280;letter-spacing:.3px;font-weight:600}
+</style></head><body>
+<div class="wrap">
+  <header>
+    <svg width="20" height="20" viewBox="0 0 100 100" fill="none"
+  stroke="#1a56db" stroke-width="9" stroke-linecap="round" style="flex:0 0 auto">
+  <path d="M6 34 V18 Q6 6 18 6 H34"/><path d="M66 6 H82 Q94 6 94 18 V34"/>
+  <path d="M94 66 V82 Q94 94 82 94 H66"/><path d="M34 94 H18 Q6 94 6 82 V66"/>
+  <line x1="28" y1="50" x2="72" y2="50" stroke-width="8"/>
+  <circle cx="50" cy="50" r="8" fill="#1a56db" stroke="none"/></svg>
+    <span class="name">先测</span>
+    <span class="series">OCR 实测 · mf-ep16 表格识别</span>
+    <span class="meta">2026-12</span>
+  </header>
+  <h2>会崩多少张</h2>
+  <div class="sub">TEDS 低于 0.3 的样本占比 —— 基本等于「这张表没还原出来」· 越低越好</div>
+  <div class="content"><div style="display:flex;align-items:center;height:44px">
+  <div style="width:140px;font-size:13px;font-weight:600">PaddleOCR 3.x</div>
+  <div style="flex:1;background:#f7f9fc;border-radius:2px;height:20px;position:relative">
+    <div style="width:100.0%;height:100%;background:#dc2626;border-radius:2px"></div>
   </div>
-  <div style="width:60px;text-align:right;font-size:16px;font-weight:700;color:#dc2626;
+  <div style="width:58px;text-align:right;font-size:15.5px;font-weight:700;color:#dc2626;
     font-variant-numeric:tabular-nums">33.9%</div>
-</div><div style="display:flex;align-items:center;height:46px">
-  <div style="width:142px;font-size:13.5px;font-weight:600;color:#0f172a">StructEqTable</div>
-  <div style="flex:1;background:#fafbfc;border-radius:3px;height:22px;position:relative">
-    <div style="width:66.7%;height:100%;background:#dc2626;border-radius:3px"></div>
+</div><div style="display:flex;align-items:center;height:44px">
+  <div style="width:140px;font-size:13px;font-weight:600">StructEqTable</div>
+  <div style="flex:1;background:#f7f9fc;border-radius:2px;height:20px;position:relative">
+    <div style="width:66.7%;height:100%;background:#dc2626;border-radius:2px"></div>
   </div>
-  <div style="width:60px;text-align:right;font-size:16px;font-weight:700;color:#dc2626;
+  <div style="width:58px;text-align:right;font-size:15.5px;font-weight:700;color:#dc2626;
     font-variant-numeric:tabular-nums">22.6%</div>
-</div><div style="display:flex;align-items:center;height:46px">
-  <div style="width:142px;font-size:13.5px;font-weight:600;color:#0f172a">RapidTable</div>
-  <div style="flex:1;background:#fafbfc;border-radius:3px;height:22px;position:relative">
-    <div style="width:19.2%;height:100%;background:#a8bcd8;border-radius:3px"></div>
+</div><div style="display:flex;align-items:center;height:44px">
+  <div style="width:140px;font-size:13px;font-weight:600">RapidTable</div>
+  <div style="flex:1;background:#f7f9fc;border-radius:2px;height:20px;position:relative">
+    <div style="width:19.2%;height:100%;background:#b9c6da;border-radius:2px"></div>
   </div>
-  <div style="width:60px;text-align:right;font-size:16px;font-weight:700;color:#475569;
+  <div style="width:58px;text-align:right;font-size:15.5px;font-weight:700;color:#475569;
     font-variant-numeric:tabular-nums">6.5%</div>
-</div><div style="display:flex;align-items:center;height:46px">
-  <div style="width:142px;font-size:13.5px;font-weight:600;color:#0f172a">GLM-OCR</div>
-  <div style="flex:1;background:#fafbfc;border-radius:3px;height:22px;position:relative">
-    <div style="width:9.4%;height:100%;background:#a8bcd8;border-radius:3px"></div>
+</div><div style="display:flex;align-items:center;height:44px">
+  <div style="width:140px;font-size:13px;font-weight:600">GLM-OCR</div>
+  <div style="flex:1;background:#f7f9fc;border-radius:2px;height:20px;position:relative">
+    <div style="width:9.4%;height:100%;background:#b9c6da;border-radius:2px"></div>
   </div>
-  <div style="width:60px;text-align:right;font-size:16px;font-weight:700;color:#475569;
+  <div style="width:58px;text-align:right;font-size:15.5px;font-weight:700;color:#475569;
     font-variant-numeric:tabular-nums">3.2%</div>
-</div><div style="display:flex;align-items:center;height:46px">
-  <div style="width:142px;font-size:13.5px;font-weight:600;color:#0f172a">PaddleOCR-VL</div>
-  <div style="flex:1;background:#fafbfc;border-radius:3px;height:22px;position:relative">
-    <div style="width:4.7%;height:100%;background:#a8bcd8;border-radius:3px"></div>
+</div><div style="display:flex;align-items:center;height:44px">
+  <div style="width:140px;font-size:13px;font-weight:600">PaddleOCR-VL</div>
+  <div style="flex:1;background:#f7f9fc;border-radius:2px;height:20px;position:relative">
+    <div style="width:4.7%;height:100%;background:#b9c6da;border-radius:2px"></div>
   </div>
-  <div style="width:60px;text-align:right;font-size:16px;font-weight:700;color:#475569;
+  <div style="width:58px;text-align:right;font-size:15.5px;font-weight:700;color:#475569;
     font-variant-numeric:tabular-nums">1.6%</div>
-</div><div style="display:flex;align-items:center;height:46px">
-  <div style="width:142px;font-size:13.5px;font-weight:600;color:#0f172a">HunyuanOCR</div>
-  <div style="flex:1;background:#fafbfc;border-radius:3px;height:22px;position:relative">
-    <div style="width:4.7%;height:100%;background:#a8bcd8;border-radius:3px"></div>
+</div><div style="display:flex;align-items:center;height:44px">
+  <div style="width:140px;font-size:13px;font-weight:600">HunyuanOCR</div>
+  <div style="flex:1;background:#f7f9fc;border-radius:2px;height:20px;position:relative">
+    <div style="width:4.7%;height:100%;background:#b9c6da;border-radius:2px"></div>
   </div>
-  <div style="width:60px;text-align:right;font-size:16px;font-weight:700;color:#475569;
+  <div style="width:58px;text-align:right;font-size:15.5px;font-weight:700;color:#475569;
     font-variant-numeric:tabular-nums">1.6%</div>
-</div><div style="display:flex;align-items:center;height:46px">
-  <div style="width:142px;font-size:13.5px;font-weight:600;color:#0f172a">DeepSeek-OCR</div>
-  <div style="flex:1;background:#fafbfc;border-radius:3px;height:22px;position:relative">
-    <div style="width:4.7%;height:100%;background:#a8bcd8;border-radius:3px"></div>
+</div><div style="display:flex;align-items:center;height:44px">
+  <div style="width:140px;font-size:13px;font-weight:600">DeepSeek-OCR</div>
+  <div style="flex:1;background:#f7f9fc;border-radius:2px;height:20px;position:relative">
+    <div style="width:4.7%;height:100%;background:#b9c6da;border-radius:2px"></div>
   </div>
-  <div style="width:60px;text-align:right;font-size:16px;font-weight:700;color:#475569;
+  <div style="width:58px;text-align:right;font-size:15.5px;font-weight:700;color:#475569;
     font-variant-numeric:tabular-nums">1.6%</div>
-</div>
-<div class="sub" style="margin-top:18px">
-PaddleOCR-VL / Hunyuan / DeepSeek 各 62 张里只崩 1 张；<b style="color:#dc2626">StructEqTable 崩 12 张，PaddleOCR 3.x 崩 21 张</b>
-</div>
-<div class="wm">公众号 · AI 积木师</div>
+</div><div style="font-size:11.5px;color:#64748b;margin-top:16px;line-height:1.7">
+PaddleOCR-VL / Hunyuan / DeepSeek 各 62 张里只崩 1 张；
+<b style="color:#dc2626">StructEqTable 崩 12 张，PaddleOCR 3.x 崩 21 张</b>
+</div></div>
+  <footer><span class="src">62 张样本 · TEDS 判分 · 数据可复跑</span><span class="wm">公众号 · AI 积木师</span></footer>
 </div></body></html>
