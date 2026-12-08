@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_multi_level_header",
+  "engine": "struct_eqtable",
+  "teds": 0.6412,
+  "cer": 1.6014,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 927.204,
+  "pred_text": "\\begin{tabular}{|c|c|c|c|c|c|}\n\\hline\n\\multirow{3}{*}{部门} & \\multicolumn{3}{c|}{2026年半年营收 (万元)} & \\multirow{3}{*}{同比} \\\\\n\\cline{2-4}\n & \\multicolumn{2}{c|}{一季度} & \\multicolumn{2}{c|}{二季度} \\\\\n\\cline{2-4}\n & 线上 & 线下 & 线上 & 线下 \\\\\n\\hline\n华东 & 128.4 & 96.2 & 141.7 & 88.5 & +12.3\\% \\\\\n\\hline\n华南 & 98.1 & 74.6 & 105.3 & 70.2 & +8.7\\% \\\\\n\\hline\n华北 & 76.5 & 63.8 & 81.2 & 59.4 & +5.1\\% \\\\\n\\hline\n\\end{tabular}\n```",
+  "pred_html": "<table><tr><td>\\begin{tabular}{|c|c|c|c|c|c|}\n\\hline\n\\multirow{3}{*}{部门}</td><td>\\multicolumn{3}{c|}{2026年半年营收 (万元)}</td><td>\\multirow{3}{*}{同比}</td></tr><tr><td>\\cline{2-4}</td><td>\\multicolumn{2}{c|}{一季度}</td><td>\\multicolumn{2}{c|}{二季度}</td></tr><tr><td>\\cline{2-4}</td><td>线上</td><td>线下</td><td>线上</td><td>线下</td></tr><tr><td>\\hline\n华东</td><td>128.4</td><td>96.2</td><td>141.7</td><td>88.5</td><td>+12.3\\%</td></tr><tr><td>\\hline\n华南</td><td>98.1</td><td>74.6</td><td>105.3</td><td>70.2</td><td>+8.7\\%</td></tr><tr><td>\\hline\n华北</td><td>76.5</td><td>63.8</td><td>81.2</td><td>59.4</td><td>+5.1\\%</td></tr><tr><td>\\hline\n\\end{tabular}\n```</td></tr></table>"
+}
