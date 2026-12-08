@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_skewed_photo",
+  "engine": "struct_eqtable",
+  "teds": 0.7835,
+  "cer": 0.6617,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 929.306,
+  "pred_text": "\\begin{tabular}{|c|c|c|c|}\n\\hline\n\\textbf{日期} & \\textbf{客户} & \\textbf{金额} & \\textbf{状态} \\\\\n\\hline\n2026-03-02 & 恒达建材 & 8,650.00 & 已结算 \\\\\n\\hline\n2026-03-05 & 明远物流 & 12,300.00 & 待结算 \\\\\n\\hline\n2026-03-09 & 华信电子 & 5,880.50 & 已结算 \\\\\n\\hline\n2026-03-14 & 中泰机械 & 9,420.00 & 已结算 \\\\\n\\hline\n\\end{tabular}\n```",
+  "pred_html": "<table><tr><td>\\begin{tabular}{|c|c|c|c|}\n\\hline\n日期</td><td>客户</td><td>金额</td><td>状态</td></tr><tr><td>\\hline\n2026-03-02</td><td>恒达建材</td><td>8,650.00</td><td>已结算</td></tr><tr><td>\\hline\n2026-03-05</td><td>明远物流</td><td>12,300.00</td><td>待结算</td></tr><tr><td>\\hline\n2026-03-09</td><td>华信电子</td><td>5,880.50</td><td>已结算</td></tr><tr><td>\\hline\n2026-03-14</td><td>中泰机械</td><td>9,420.00</td><td>已结算</td></tr><tr><td>\\hline\n\\end{tabular}\n```</td></tr></table>"
+}

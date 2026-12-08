@@ -76,3 +76,7 @@
 [17:42:11] glm=62/62 deepseek=61/62
 [17:47:11] glm=62/62 deepseek=62/62
 [17:47:11] GLM/DeepSeek 已满 → 启动 StructEqTable 补跑
+[00:08:23] struct 补跑结束 exit=0
+[00:08:23] [60] struct_eqtable × ctrl_span_both: TEDS=0.766
+[61] struct_eqtable × ctrl_ultra_wide: TEDS=0.7797
+批跑完成：62 格落 cells/

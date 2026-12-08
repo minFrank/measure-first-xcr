@@ -1,6 +1,6 @@
 {
   "article": "a_202612081803_iapb",
-  "at": "2026-12-08 18:19:40",
+  "at": "2026-12-09 00:09:07",
   "results": [
     {
       "stage": "B1",
@@ -22,14 +22,14 @@
     },
     {
       "stage": "B4",
-      "ok": false,
-      "msg": "覆盖：6/7 引擎满格",
+      "ok": true,
+      "msg": "覆盖：7/7 引擎满格",
       "artifact": "D:\\work\\ocr-realtest\\ocr-bench\\mf-ep16\\pipeline\\B4_coverage.json"
     },
     {
       "stage": "B5",
       "ok": true,
-      "msg": "回收 530 格（异常 0）",
+      "msg": "回收 434 格（异常 0）",
       "artifact": "D:\\work\\ocr-realtest\\ocr-bench\\mf-ep16\\pipeline\\B5_collect.json"
     },
     {
@@ -41,13 +41,13 @@
     {
       "stage": "B7",
       "ok": true,
-      "msg": "失败复核：TEDS<0.3 共 40/530 格（7.5%）",
+      "msg": "失败复核 434 格：paddleocr 失败率最高 33.9%",
       "artifact": "D:\\work\\ocr-realtest\\ocr-bench\\mf-ep16\\pipeline\\B7_failures.json"
     },
     {
       "stage": "B8",
       "ok": true,
-      "msg": "质量守卫：4072 字 / 2 图 / 绝对化 0",
+      "msg": "质量守卫：3852 字 / 7 图 / 绝对化 0",
       "artifact": "D:\\work\\ocr-realtest\\ocr-bench\\mf-ep16\\pipeline\\B8_guard.json"
     }
   ]

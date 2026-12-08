@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_numbers_mixed",
+  "engine": "struct_eqtable",
+  "teds": 0.6609,
+  "cer": 0.761,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 846.691,
+  "pred_text": "\\begin{tabular}{|c|c|c|c|}\n\\hline\n\\textbf{指标} & \\textbf{本期} & \\textbf{上期} & \\textbf{变化} \\\\\n\\hline\n营业收入（元） & 1,286,450.00 & 1,104,320.00 & +16.5\\% \\\\\n\\hline\n毛利率 & 38.72\\% & 41.05\\% & -2.33pp \\\\\n\\hline\n净利润率 & 12.48\\% & 10.91\\% & +1.57pp \\\\\n\\hline\n资产负债率 & 56.3\\% & 61.8\\% & -5.5pp \\\\\n\\hline\n每股收益 & 0.847 & 0.692 & +22.4\\% \\\\\n\\hline\n\\end{tabular}\n```",
+  "pred_html": "<table><tr><td>\\begin{tabular}{|c|c|c|c|}\n\\hline\n指标</td><td>本期</td><td>上期</td><td>变化</td></tr><tr><td>\\hline\n营业收入（元）</td><td>1,286,450.00</td><td>1,104,320.00</td><td>+16.5\\%</td></tr><tr><td>\\hline\n毛利率</td><td>38.72\\%</td><td>41.05\\%</td><td>-2.33pp</td></tr><tr><td>\\hline\n净利润率</td><td>12.48\\%</td><td>10.91\\%</td><td>+1.57pp</td></tr><tr><td>\\hline\n资产负债率</td><td>56.3\\%</td><td>61.8\\%</td><td>-5.5pp</td></tr><tr><td>\\hline\n每股收益</td><td>0.847</td><td>0.692</td><td>+22.4\\%</td></tr><tr><td>\\hline\n\\end{tabular}\n```</td></tr></table>"
+}

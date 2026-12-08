@@ -29,6 +29,14 @@ ENGINES = ["paddleocr_vl", "hunyuanocr", "deepseek_ocr", "glmocr",
 TARGET = 62
 
 
+def target_samples() -> set[str]:
+    """62 个目标样本 ID（排除历史残留格）。"""
+    plan = json.loads((BENCH / "samples_plan.json").read_text(encoding="utf-8"))
+    t = set(plan.get("pubtabnet_paper", []) + plan.get("cn_borderless", []))
+    t |= {d.name for d in SAMPLES.iterdir() if d.is_dir() and d.name.startswith("ctrl_")}
+    return t
+
+
 def now() -> str:
     return time.strftime("%Y-%m-%d %H:%M:%S")
 
@@ -136,8 +144,13 @@ def b4_coverage() -> tuple[bool, str, str]:
 
 # ── B5 数据回收 ───────────────────────────────────────────────
 def b5_collect() -> tuple[bool, str, str]:
+    target = target_samples()
     total, errs, bad = 0, 0, []
     for f in CELLS.glob("*.json"):
+        if "__" not in f.name:
+            continue
+        if f.name.split("__", 1)[1][:-5] not in target:
+            continue
         d = json.loads(f.read_text(encoding="utf-8"))
         total += 1
         if d.get("error_type"):
@@ -173,29 +186,58 @@ def b6_score() -> tuple[bool, str, str]:
 
 # ── B7 失败复核 ───────────────────────────────────────────────
 def b7_failures() -> tuple[bool, str, str]:
-    lows, by_engine = [], {}
+    """失败复核：按引擎统计 TEDS<0.3 占比（与文章口径一致）。"""
+    target = target_samples()
+    per = {}
     for f in CELLS.glob("*.json"):
+        if "__" not in f.name:
+            continue
+        eng, sid = f.name.split("__", 1); sid = sid[:-5]
+        if sid not in target:
+            continue
         d = json.loads(f.read_text(encoding="utf-8"))
         t = d.get("teds")
-        if not isinstance(t, (int, float)):
-            continue
-        by_engine.setdefault(d["engine"], []).append(t)
-        if t < 0.3:
-            lows.append({"engine": d["engine"], "sample": d.get("sample_id"),
-                         "teds": t, "has_pred": bool(d.get("pred_html") or d.get("table_html"))})
-    lows.sort(key=lambda x: x["teds"])
-    n = sum(len(v) for v in by_engine.values())
-    payload = {"low_teds_count": len(lows), "total": n,
-               "low_ratio": round(len(lows) / n, 4) if n else 0,
-               "worst10": lows[:10],
-               "by_engine_count": {k: len(v) for k, v in by_engine.items()}}
-    ok = len(lows) > 0  # 有失败样本才说明复核有意义
-    return ok, f"失败复核：TEDS<0.3 共 {len(lows)}/{n} 格（{payload['low_ratio']*100:.1f}%）", save("B7", "failures", payload)
+        if isinstance(t, (int, float)):
+            per.setdefault(eng, []).append((sid, t))
+
+    report = {}
+    for eng, rows in per.items():
+        n = len(rows)
+        bad = [(s_, t) for s_, t in rows if t < 0.3]
+        report[eng] = {"n": n, "fail": len(bad),
+                       "fail_rate": round(len(bad) / n * 100, 1) if n else 0,
+                       "worst": sorted(bad, key=lambda x: x[1])[:3]}
+    total_n = sum(v["n"] for v in report.values())
+    total_bad = sum(v["fail"] for v in report.values())
+    payload = {"by_engine": report, "total_cells": total_n, "total_fail": total_bad}
+    ok = total_n > 0
+    worst = max(report.items(), key=lambda kv: kv[1]["fail_rate"]) if report else ("-", {})
+    return ok, (f"失败复核 {total_n} 格："
+                f"{worst[0]} 失败率最高 {worst[1].get('fail_rate')}%"), save("B7", "failures", payload)
 
 
 # ── B8 质量守卫 ───────────────────────────────────────────────
+def _current_article() -> Path:
+    """取当前发布稿：优先平台登记的 md_path，其次 article_b.md，最后 article_draft.md。"""
+    try:
+        import sqlite3 as _sq
+        c = _sq.connect(r"D:/work/content-ops/data/admin.db")
+        r = c.execute("select md_path from articles where id=?",
+                      ("a_202612081803_iapb",)).fetchone()
+        c.close()
+        if r and r[0] and Path(r[0]).is_file():
+            return Path(r[0])
+    except Exception:
+        pass
+    for name in ("article_b.md", "article_draft.md"):
+        cand = BENCH / name
+        if cand.is_file():
+            return cand
+    return BENCH / "article_draft.md"
+
+
 def b8_guard() -> tuple[bool, str, str]:
-    art = BENCH / "article_draft.md"
+    art = _current_article()
     s = art.read_text(encoding="utf-8") if art.exists() else ""
     banned = ["最强", "最佳", "唯一", "碾压", "秒杀", "颠覆", "填补空白", "史上"]
     hits = [b for b in banned if b in s]

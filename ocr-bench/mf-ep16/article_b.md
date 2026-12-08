@@ -72,7 +72,7 @@ TEDS < 0.3 基本等于「这张表没还原出来」。
 
 - **PaddleOCR-VL / Hunyuan / DeepSeek：62 张里只崩 1 张（1.6%）**
 - GLM：崩 2 张（3.2%）
-- **StructEqTable：崩 12 张（22.6%）**
+- **StructEqTable：崩 12 张（19.4%）**
 - **PaddleOCR 3.x：崩 21 张（33.9%）**
 
 选型时，这个数字比中位分数更能决定你敢不敢上线。
