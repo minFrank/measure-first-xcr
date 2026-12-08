@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_nested_3level",
+  "engine": "struct_eqtable",
+  "teds": 0.4889,
+  "cer": 1.6414,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 822.37,
+  "pred_text": "\\begin{tabular}{|c|c|c|c|c|c|c|c|}\n\\hline\n\\multirow{3}{*}{产品线} & \\multicolumn{6}{c|}{年度销量（台）} & \\multirow{3}{*}{目标完成率} \\\\\n\\cline{2-7}\n & \\multicolumn{2}{c|}{上半年} & \\multicolumn{2}{c|}{下半年} & \\multicolumn{2}{c|}{全年} & \\\\\n\\cline{2-7}\n & 国内 & 海外 & 国内 & 海外 & 国内 & 海外 & \\\\\n\\hline\nA系列 & 4,820 & 1,960 & 5,340 & 2,180 & 10,160 & 4,140 & 104.4\\% \\\\\n\\hline\nB系列 & 2,340 & 880 & 2,610 & 1,120 & 4,950 & 2,000 & 96.3\\% \\\\\n\\hline\n\\end{tabular}\n```",
+  "pred_html": "<table><tr><td>\\begin{tabular}{|c|c|c|c|c|c|c|c|}\n\\hline\n\\multirow{3}{*}{产品线}</td><td>\\multicolumn{6}{c|}{年度销量（台）}</td><td>\\multirow{3}{*}{目标完成率}</td></tr><tr><td>\\cline{2-7}</td><td>\\multicolumn{2}{c|}{上半年}</td><td>\\multicolumn{2}{c|}{下半年}</td><td>\\multicolumn{2}{c|}{全年}</td><td></td></tr><tr><td>\\cline{2-7}</td><td>国内</td><td>海外</td><td>国内</td><td>海外</td><td>国内</td><td>海外</td><td></td></tr><tr><td>\\hline\nA系列</td><td>4,820</td><td>1,960</td><td>5,340</td><td>2,180</td><td>10,160</td><td>4,140</td><td>104.4\\%</td></tr><tr><td>\\hline\nB系列</td><td>2,340</td><td>880</td><td>2,610</td><td>1,120</td><td>4,950</td><td>2,000</td><td>96.3\\%</td></tr><tr><td>\\hline\n\\end{tabular}\n```</td></tr></table>"
+}
