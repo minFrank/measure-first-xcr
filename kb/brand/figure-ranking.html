@@ -1,21 +1,34 @@
 <!DOCTYPE html><html lang="zh"><head><meta charset="UTF-8"><style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{width:900px;height:560px;position:relative;background:#fff;font-family:"PingFang SC","Microsoft YaHei",sans-serif;padding:32px 44px}
-h2{font-size:22px;color:#1d1d1f;margin-bottom:4px}
-.note{font-size:12px;color:#86868b;margin-bottom:22px}
-.row{display:flex;align-items:center;margin-bottom:15px}
-.name{width:200px;font-size:14px;color:#1d1d1f;font-weight:600}
-.name span{display:block;font-size:11px;color:#86868b;font-weight:400;margin-top:2px}
-.barwrap{flex:1;background:#f2f4f8;border-radius:6px;height:26px;position:relative;overflow:hidden}
-.bar{height:100%;border-radius:6px;background:linear-gradient(90deg,#0071e3,#4aa3ff)}
-.bar.dim{background:linear-gradient(90deg,#a9b6c8,#c6d0dd)}
-.val{width:64px;text-align:right;font-size:14px;font-weight:700;color:#1d1d1f}
-.foot{margin-top:20px;font-size:12px;color:#86868b;border-top:1px solid #e8ecf2;padding-top:12px}
-.wm{position:absolute;right:16px;bottom:10px;font-size:11px;color:#a8b0bd;letter-spacing:.6px}
-</style></head><body>
+body{width:900px;position:relative;background:#fff;font-family:"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{padding:26px 40px 30px;display:flex;flex-direction:column;min-height:100%}
+.brandbar{display:flex;align-items:center;gap:7px;padding-bottom:12px;border-bottom:1px solid #f0f2f6}
+.brandbar .bn{font-size:13.5px;font-weight:700;color:#0f172a;letter-spacing:.5px}
+.brandbar .bs{font-size:10.5px;color:#a3adba;margin-left:3px}
+.footbar{display:flex;align-items:center;margin-top:18px;padding-top:12px;border-top:1px solid #f0f2f6}
+.footbar .src{font-size:11px;color:#8a94a3}
+.footbar .wm{margin-left:auto;font-size:11.5px;color:#6b7280;font-weight:600;letter-spacing:.3px}
+
+h2{font-size:24px;font-weight:700;color:#0f172a;margin-top:18px;letter-spacing:-.3px}
+.sub{font-size:12px;color:#94a3b8;margin-top:6px}
+.row{display:flex;align-items:center;margin-top:13px}
+.name{width:150px;font-size:13px;font-weight:600;color:#0f172a}
+.name span{display:block;font-size:10px;color:#94a3b8;font-weight:400;margin-top:2px}
+.barwrap{flex:1;background:#f7f9fc;border-radius:2px;height:20px;position:relative;overflow:hidden}
+.bar{height:100%;border-radius:2px;background:linear-gradient(90deg,{{COLOR}},{{COLOR}}88)}
+.bar.dim{background:linear-gradient(90deg,#cdd7e6,#b9c6da)}
+.val{width:58px;text-align:right;font-size:14.5px;font-weight:700;color:#0f172a;font-variant-numeric:tabular-nums}
+.foot{margin-top:16px;font-size:11px;color:#8a94a3;line-height:1.6}
+</style></head><body><div class="wrap">
+<div class="brandbar"><svg width="18" height="18" viewBox="0 0 100 100" fill="none" stroke="{{COLOR}}"
+  stroke-width="9" stroke-linecap="round" style="flex:0 0 auto">
+  <path d="M6 34 V18 Q6 6 18 6 H34"/><path d="M66 6 H82 Q94 6 94 18 V34"/>
+  <path d="M94 66 V82 Q94 94 82 94 H66"/><path d="M34 94 H18 Q6 94 6 82 V66"/>
+  <line x1="28" y1="50" x2="72" y2="50" stroke-width="8"/>
+  <circle cx="50" cy="50" r="8" fill="{{COLOR}}" stroke="none"/></svg><span class="bn">先测</span><span class="bs">{{SERIES}}</span></div>
 <h2>{{TITLE}}</h2>
-<div class="note">{{NOTE}}</div>
+<div class="sub">{{NOTE}}</div>
 {{ROWS}}
 <div class="foot">{{FOOT}}</div>
-<div class="wm">公众号 · AI 积木师</div>
-</body></html>
+<div class="footbar"><span class="src">{{SRC}}</span><span class="wm">公众号 · AI 积木师</span></div>
+</div></body></html>
