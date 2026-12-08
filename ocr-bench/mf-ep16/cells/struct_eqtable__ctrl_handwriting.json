@@ -1,0 +1,11 @@
+{
+  "sample_id": "ctrl_handwriting",
+  "engine": "struct_eqtable",
+  "teds": 0.7532,
+  "cer": 0.9878,
+  "excluded": false,
+  "error_type": "",
+  "wall_s": 812.766,
+  "pred_text": "\\begin{tabular}{|c|c|c|c|}\n\\hline\n\\textbf{姓名} & \\textbf{单位} & \\textbf{电话} & \\textbf{备注} \\\\\n\\hline\n李建军 & 三车间 & 13805623177 & 夜班 \\\\\n\\hline\n王秀兰 & 质检部 & 13907218843 & \\\\\n\\hline\n张海涛 & 二车间 & 15802336610 & 调岗 \\\\\n\\hline\n\\end{tabular}\n```",
+  "pred_html": "<table><tr><td>\\begin{tabular}{|c|c|c|c|}\n\\hline\n姓名</td><td>单位</td><td>电话</td><td>备注</td></tr><tr><td>\\hline\n李建军</td><td>三车间</td><td>13805623177</td><td>夜班</td></tr><tr><td>\\hline\n王秀兰</td><td>质检部</td><td>13907218843</td><td></td></tr><tr><td>\\hline\n张海涛</td><td>二车间</td><td>15802336610</td><td>调岗</td></tr><tr><td>\\hline\n\\end{tabular}\n```</td></tr></table>"
+}
