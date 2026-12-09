@@ -250,10 +250,51 @@ def b8_guard() -> tuple[bool, str, str]:
     return ok, f"质量守卫：{len(s)} 字 / {imgs} 图 / 绝对化 {len(hits)}", save("B8", "guard", payload)
 
 
+
+# ── B9 合规检查（法律/合规明显问题）──
+def b9_compliance() -> tuple[bool, str, str]:
+    """合规扫描：字体许可、广告法绝对化用语、AI 声明、隐私、政治敏感、引文。
+
+    目标是「发现明显问题」而不是「判法律」—— 主观问题给 WARN 让人拍板。
+    """
+    import subprocess
+    art_md = Path(r"D:/data/articles/bench/mf-ep16-table/draft-b2.md")
+    if not art_md.exists():
+        art_md = Path(r"D:/data/articles/bench/mf-ep16-table/draft.md")
+    charts_script = Path(r"D:/work/ocr-realtest/scripts/mf-ep16-charts-v1.py")
+    checker = Path(r"D:/work/content-ops/scripts/compliance_check.py")
+    if not checker.exists():
+        return False, "合规检查器缺失", ""
+
+    args = [r"D:/work/content-ops/.venv/Scripts/python.exe"
+            if (Path(r"D:/work/content-ops/.venv/Scripts/python.exe").exists())
+            else "python", str(checker), str(art_md)]
+    if charts_script.exists():
+        args.append(str(charts_script))
+    try:
+        r = subprocess.run(args, capture_output=True, text=True, timeout=60, encoding="utf-8", errors="replace")
+    except Exception as e:
+        return False, f"合规扫描执行失败: {e}", ""
+    out = (r.stdout or "") + (r.stderr or "")
+
+    # 解析：找 CRITICAL 数
+    import re as _re
+    m = _re.search(r"🔴 CRITICAL (\d+)", out)
+    crit = int(m.group(1)) if m else (1 if r.returncode != 0 else 0)
+    warn_m = _re.search(r"🟡 WARN (\d+)", out)
+    warn = int(warn_m.group(1)) if warn_m else 0
+
+    art = str(art_md.parent / "_b9_compliance.txt")
+    Path(art).write_text(out, encoding="utf-8")
+    if crit > 0:
+        return False, f"合规扫描：{crit} 个 CRITICAL 须修（详见 {art}）", art
+    return True, f"合规扫描通过（WARN {warn} 个供人拍板）", art
+
+
 STAGES = [("B1", "inputs", b1_inputs), ("B2", "licenses", b2_licenses),
           ("B3", "scripts", b3_scripts), ("B4", "coverage", b4_coverage),
           ("B5", "collect", b5_collect), ("B6", "score", b6_score),
-          ("B7", "failures", b7_failures), ("B8", "guard", b8_guard)]
+          ("B7", "failures", b7_failures), ("B8", "guard", b8_guard), ("B9", "compliance", b9_compliance)]
 
 
 def main() -> None:

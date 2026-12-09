@@ -5,7 +5,7 @@
   "cer": 0.5294,
   "excluded": false,
   "error_type": "",
-  "wall_s": 1119.285,
+  "wall_s": 1027.837,
   "pred_text": "\\begin{tabular}{|c|c|c|c|c|c|c|c|}\n\\hline\n\\textbf{编号} & \\textbf{名称} & \\textbf{规格} & \\textbf{材质} & \\textbf{单重(g)} & \\textbf{库存} & \\textbf{单价(元)} & \\textbf{供应商} \\\\\n\\hline\nW-0012 & 轴承座 & $\\phi$45×120 & 铸铁HT250 & 860 & 1,280 & 45.60 & 恒力精工 \\\\\n\\hline\nW-0013 & 连接轴 & $\\phi$32×305 & 45\\#钢 & 1,420 & 640 & 88.20 & 中信机械 \\\\\n\\hline\nW-0014 & 密封圈 & $\\phi$58×3.5 & 氟橡胶 & 18 & 12,500 & 2.35 & 华密橡塑 \\\\\n\\hline\nW-0015 & 齿轮 & m2 z28 & 20CrMnTi & 2,150 & 320 & 156.00 & 恒力精工 \\\\\n\\hline\n\\end{tabular}\n```",
   "pred_html": "<table><tr><td>\\begin{tabular}{|c|c|c|c|c|c|c|c|}\n\\hline\n编号</td><td>名称</td><td>规格</td><td>材质</td><td>单重(g)</td><td>库存</td><td>单价(元)</td><td>供应商</td></tr><tr><td>\\hline\nW-0012</td><td>轴承座</td><td>$\\phi$45×120</td><td>铸铁HT250</td><td>860</td><td>1,280</td><td>45.60</td><td>恒力精工</td></tr><tr><td>\\hline\nW-0013</td><td>连接轴</td><td>$\\phi$32×305</td><td>45\\#钢</td><td>1,420</td><td>640</td><td>88.20</td><td>中信机械</td></tr><tr><td>\\hline\nW-0014</td><td>密封圈</td><td>$\\phi$58×3.5</td><td>氟橡胶</td><td>18</td><td>12,500</td><td>2.35</td><td>华密橡塑</td></tr><tr><td>\\hline\nW-0015</td><td>齿轮</td><td>m2 z28</td><td>20CrMnTi</td><td>2,150</td><td>320</td><td>156.00</td><td>恒力精工</td></tr><tr><td>\\hline\n\\end{tabular}\n```</td></tr></table>"
 }

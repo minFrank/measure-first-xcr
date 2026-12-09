@@ -1,0 +1,93 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box} html,body{height:100%}
+body{width:900px;background:#faf9f5;font-family:"Segoe UI","Noto Sans CJK SC","Noto Sans SC",sans-serif;-webkit-font-smoothing:antialiased;color:#1a1a1a}
+.wrap{display:flex;flex-direction:column;min-height:820px;padding:0 64px}
+.head{padding:24px 0 12px;border-bottom:1px solid #e5e2da;display:flex;align-items:center;gap:8px;color:#5c5c5c}
+.head .mark{font-size:10.5px;font-weight:500;letter-spacing:1.2px;text-transform:uppercase;color:#2c5c9c}
+.head .date{margin-left:auto;font-size:10.5px;letter-spacing:.6px;color:#8b8276}
+.body{padding:52px 0 0;flex:1}
+h1{font-family:"Georgia","Noto Serif CJK SC","Noto Serif SC",serif;font-size:34px;font-weight:400;letter-spacing:-.2px;line-height:1.28}
+.sub{font-family:"Georgia","Noto Serif CJK SC","Noto Serif SC",serif;font-size:14.5px;color:#5c5c5c;margin-top:14px;line-height:1.65;font-style:italic}
+.content{margin-top:48px;flex:1}
+footer{padding:22px 0 26px;border-top:1px solid #e5e2da;display:flex;align-items:baseline}
+footer .src{font-size:9.5px;color:#8b8276;letter-spacing:.5px;text-transform:uppercase}
+footer .num{margin-left:auto;font-family:"Georgia","Noto Serif CJK SC","Noto Serif SC",serif;font-style:italic;font-size:11px;color:#8b8276}
+</style></head><body><div class="wrap">
+<div class="head"><svg width="14" height="14" viewBox="0 0 100 100" fill="none" stroke="currentColor"
+  stroke-width="10" stroke-linecap="round" style="flex:0 0 auto">
+  <path d="M6 34 V18 Q6 6 18 6 H34"/><path d="M66 6 H82 Q94 6 94 18 V34"/>
+  <path d="M94 66 V82 Q94 94 82 94 H66"/><path d="M34 94 H18 Q6 94 6 82 V66"/>
+  <line x1="28" y1="50" x2="72" y2="50" stroke-width="9"/></svg><span class="mark">先测 · OCR 实测 · mf-ep16</span><span class="date">2026-12</span></div>
+<div class="body"><h1>分数接近，不代表稳定</h1><div class="sub">7 引擎 TEDS 分布区间 · 跨度越大越不稳，同样中位下藏的问题越多</div><div class="content"><div><div style="display:flex;align-items:center;gap:12px;margin-bottom:17px">
+  <div style="width:112px;font-size:11.5px;color:#5c5c5c;text-align:right">PaddleOCR-VL</div>
+  <div style="flex:1;height:22px;position:relative">
+    <div style="position:absolute;left:108px;top:10px;width:512px;height:1px;background:#2c5c9c"></div>
+    <div style="position:absolute;left:535px;top:6px;width:81px;height:10px;background:#d97706;opacity:.25"></div>
+    <div style="position:absolute;left:577px;top:5px;width:2px;height:12px;background:#1a1a1a"></div>
+    <div style="position:absolute;left:108px;top:8px;width:1px;height:6px;background:#8b8276"></div>
+    <div style="position:absolute;left:620px;top:8px;width:1px;height:6px;background:#8b8276"></div>
+  </div>
+  <div style="width:120px;font-family:"Georgia","Noto Serif CJK SC","Noto Serif SC",serif;font-size:12px;color:#8b8276;font-variant-numeric:tabular-nums">0.17–1.00</div>
+</div><div style="display:flex;align-items:center;gap:12px;margin-bottom:17px">
+  <div style="width:112px;font-size:11.5px;color:#5c5c5c;text-align:right">HunyuanOCR</div>
+  <div style="flex:1;height:22px;position:relative">
+    <div style="position:absolute;left:144px;top:10px;width:476px;height:1px;background:#2c5c9c"></div>
+    <div style="position:absolute;left:523px;top:6px;width:95px;height:10px;background:#c2410c;opacity:.25"></div>
+    <div style="position:absolute;left:570px;top:5px;width:2px;height:12px;background:#1a1a1a"></div>
+    <div style="position:absolute;left:144px;top:8px;width:1px;height:6px;background:#8b8276"></div>
+    <div style="position:absolute;left:620px;top:8px;width:1px;height:6px;background:#8b8276"></div>
+  </div>
+  <div style="width:120px;font-family:"Georgia","Noto Serif CJK SC","Noto Serif SC",serif;font-size:12px;color:#8b8276;font-variant-numeric:tabular-nums">0.23–1.00</div>
+</div><div style="display:flex;align-items:center;gap:12px;margin-bottom:17px">
+  <div style="width:112px;font-size:11.5px;color:#5c5c5c;text-align:right">DeepSeek-OCR</div>
+  <div style="flex:1;height:22px;position:relative">
+    <div style="position:absolute;left:45px;top:10px;width:575px;height:1px;background:#2c5c9c"></div>
+    <div style="position:absolute;left:495px;top:6px;width:83px;height:10px;background:#c2410c;opacity:.25"></div>
+    <div style="position:absolute;left:538px;top:5px;width:2px;height:12px;background:#1a1a1a"></div>
+    <div style="position:absolute;left:45px;top:8px;width:1px;height:6px;background:#8b8276"></div>
+    <div style="position:absolute;left:620px;top:8px;width:1px;height:6px;background:#8b8276"></div>
+  </div>
+  <div style="width:120px;font-family:"Georgia","Noto Serif CJK SC","Noto Serif SC",serif;font-size:12px;color:#8b8276;font-variant-numeric:tabular-nums">0.07–1.00</div>
+</div><div style="display:flex;align-items:center;gap:12px;margin-bottom:17px">
+  <div style="width:112px;font-size:11.5px;color:#5c5c5c;text-align:right">GLM-OCR</div>
+  <div style="flex:1;height:22px;position:relative">
+    <div style="position:absolute;left:142px;top:10px;width:478px;height:1px;background:#2c5c9c"></div>
+    <div style="position:absolute;left:472px;top:6px;width:128px;height:10px;background:#c2410c;opacity:.25"></div>
+    <div style="position:absolute;left:521px;top:5px;width:2px;height:12px;background:#1a1a1a"></div>
+    <div style="position:absolute;left:142px;top:8px;width:1px;height:6px;background:#8b8276"></div>
+    <div style="position:absolute;left:620px;top:8px;width:1px;height:6px;background:#8b8276"></div>
+  </div>
+  <div style="width:120px;font-family:"Georgia","Noto Serif CJK SC","Noto Serif SC",serif;font-size:12px;color:#8b8276;font-variant-numeric:tabular-nums">0.23–1.00</div>
+</div><div style="display:flex;align-items:center;gap:12px;margin-bottom:17px">
+  <div style="width:112px;font-size:11.5px;color:#5c5c5c;text-align:right">RapidTable</div>
+  <div style="flex:1;height:22px;position:relative">
+    <div style="position:absolute;left:135px;top:10px;width:485px;height:1px;background:#2c5c9c"></div>
+    <div style="position:absolute;left:350px;top:6px;width:222px;height:10px;background:#c2410c;opacity:.25"></div>
+    <div style="position:absolute;left:507px;top:5px;width:2px;height:12px;background:#1a1a1a"></div>
+    <div style="position:absolute;left:135px;top:8px;width:1px;height:6px;background:#8b8276"></div>
+    <div style="position:absolute;left:620px;top:8px;width:1px;height:6px;background:#8b8276"></div>
+  </div>
+  <div style="width:120px;font-family:"Georgia","Noto Serif CJK SC","Noto Serif SC",serif;font-size:12px;color:#8b8276;font-variant-numeric:tabular-nums">0.22–1.00</div>
+</div><div style="display:flex;align-items:center;gap:12px;margin-bottom:17px">
+  <div style="width:112px;font-size:11.5px;color:#5c5c5c;text-align:right">StructEqTable</div>
+  <div style="flex:1;height:22px;position:relative">
+    <div style="position:absolute;left:3px;top:10px;width:617px;height:1px;background:#2c5c9c"></div>
+    <div style="position:absolute;left:260px;top:6px;width:252px;height:10px;background:#c2410c;opacity:.25"></div>
+    <div style="position:absolute;left:452px;top:5px;width:2px;height:12px;background:#1a1a1a"></div>
+    <div style="position:absolute;left:3px;top:8px;width:1px;height:6px;background:#8b8276"></div>
+    <div style="position:absolute;left:620px;top:8px;width:1px;height:6px;background:#8b8276"></div>
+  </div>
+  <div style="width:120px;font-family:"Georgia","Noto Serif CJK SC","Noto Serif SC",serif;font-size:12px;color:#8b8276;font-variant-numeric:tabular-nums">0.01–1.00</div>
+</div><div style="display:flex;align-items:center;gap:12px;margin-bottom:17px">
+  <div style="width:112px;font-size:11.5px;color:#5c5c5c;text-align:right">PaddleOCR 3.x</div>
+  <div style="flex:1;height:22px;position:relative">
+    <div style="position:absolute;left:47px;top:10px;width:573px;height:1px;background:#2c5c9c"></div>
+    <div style="position:absolute;left:156px;top:6px;width:291px;height:10px;background:#c2410c;opacity:.25"></div>
+    <div style="position:absolute;left:267px;top:5px;width:2px;height:12px;background:#1a1a1a"></div>
+    <div style="position:absolute;left:47px;top:8px;width:1px;height:6px;background:#8b8276"></div>
+    <div style="position:absolute;left:620px;top:8px;width:1px;height:6px;background:#8b8276"></div>
+  </div>
+  <div style="width:120px;font-family:"Georgia","Noto Serif CJK SC","Noto Serif SC",serif;font-size:12px;color:#8b8276;font-variant-numeric:tabular-nums">0.08–1.00</div>
+</div></div><div style="margin-top:24px;font-family:"Georgia","Noto Serif CJK SC","Noto Serif SC",serif;font-style:italic;font-size:11px;color:#8b8276">黑线=中位 · 浅色带=中间 50% · 细线两端=最小最大</div></div></div>
+<footer><span class="src">62 张样本 · TEDS 分布区间</span><span class="num">先实测，再理论</span></footer>
+</div></body></html>
