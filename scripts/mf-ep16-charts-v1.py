@@ -120,18 +120,18 @@ for r in rows:
     ov = r["overall"]
     lo, p25, med, p75, hi_ = ov["min"], ov["p25"], ov["med"], ov["p75"], ov["max"]
     x0, x1 = lo, hi_
-    px = lambda v: (v - 0.0) * 620  # 0-1 → 0-620px
     sp += f'''<div style="display:flex;align-items:center;gap:12px;margin-bottom:17px">
   <div style="width:112px;font-size:11.5px;color:{INK_2};text-align:right">{r['name']}</div>
   <div style="flex:1;height:22px;position:relative">
-    <div style="position:absolute;left:{px(x0):.0f}px;top:10px;width:{px(x1)-px(x0):.0f}px;height:1px;background:{A}"></div>
-    <div style="position:absolute;left:{px(p25):.0f}px;top:6px;width:{px(p75)-px(p25):.0f}px;height:10px;background:{B if r['name']=='PaddleOCR-VL' else '#c2410c'};opacity:.25"></div>
-    <div style="position:absolute;left:{px(med):.0f}px;top:5px;width:2px;height:12px;background:{INK}"></div>
-    <div style="position:absolute;left:{px(x0):.0f}px;top:8px;width:1px;height:6px;background:{MUTED}"></div>
-    <div style="position:absolute;left:{px(x1):.0f}px;top:8px;width:1px;height:6px;background:{MUTED}"></div>
+    <div style="position:absolute;left:{x0*100:.2f}%;top:10px;width:{(x1-x0)*100:.2f}%;height:1px;background:{A}"></div>
+    <div style="position:absolute;left:{p25*100:.2f}%;top:6px;width:{(p75-p25)*100:.2f}%;height:10px;background:{B if r['name']=='PaddleOCR-VL' else '#c2410c'};opacity:.25"></div>
+    <div style="position:absolute;left:{med*100:.2f}%;top:5px;width:2px;height:12px;background:{INK};transform:translateX(-50%)"></div>
+    <div style="position:absolute;left:{x0*100:.2f}%;top:8px;width:1px;height:6px;background:{MUTED};transform:translateX(-50%)"></div>
+    <div style="position:absolute;left:{x1*100:.2f}%;top:8px;width:1px;height:6px;background:{MUTED};transform:translateX(-50%)"></div>
   </div>
   <div style="width:120px;font-family:{SERIF};font-size:12px;color:{MUTED};font-variant-numeric:tabular-nums">{lo:.2f}–{hi_:.2f}</div>
 </div>'''
+
 html = page(f'<div>{sp}</div><div style="margin-top:24px;font-family:{SERIF};font-style:italic;font-size:11px;color:{MUTED}">黑线=中位 · 浅色带=中间 50% · 细线两端=最小最大</div>',
             820, "分数接近，不代表稳定", "7 引擎 TEDS 分布区间 · 跨度越大越不稳，同样中位下藏的问题越多",
             "62 张样本 · TEDS 分布区间")
@@ -185,7 +185,7 @@ body = f'''<div style="display:flex;gap:14px">
       <img src="{left_img}" style="max-width:100%;max-height:320px;object-fit:contain"></div>
     <div style="margin-top:10px;font-family:{SERIF};font-size:11px;color:{MUTED};font-style:italic">原图 · 论文表格</div>
   </div>
-  <div style="flex:1;display:flex;flex-direction:column;gap:12px">
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:space-between;height:340px">
     {"".join([f"""<div style="border:1px solid {LINE};border-radius:3px;padding:13px 15px">
       <div style="display:flex;align-items:baseline;gap:12px">
         <div style="font-family:{SERIF};font-size:22px;color:{B if t>0.9 else (A if t>0.5 else WARN)};letter-spacing:-.3px">{t:.3f}</div>

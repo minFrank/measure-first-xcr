@@ -1,184 +1,177 @@
-"""mf-ep16 配图 v3：补齐品牌规范（先测 logo + 公众号水印）+ 提升质感。
+"""mf-ep16 v3：修 spread 数字/线段重叠 + 中位数不显示；compare 对称排版+主次分明。
 
-品牌规范（插图）：
-  顶部左：先测 SVG 扫描框 logo + 「先测」+ 系列标（OCR 实测 · mf-ep16）
-  底部左：数据注脚（样本数 / 判据 / 可复跑）
-  底部右：公众号 · AI 积木师（渠道水印）
+针对用户反馈：
+  1. v2-spread: 数字和线段重叠、中位数没显示
+  2. v2-compare: 排版没美感、不对称、主次不分
 """
 import json
 import subprocess
 from pathlib import Path
 
 BENCH = Path(r"D:/work/ocr-realtest/ocr-bench/mf-ep16")
+SAMPLES = Path(r"D:/work/ocr-realtest/ocr-bench/samples")
 OUT = BENCH / "charts"
-OUT.mkdir(exist_ok=True)
 CHROME = r"C:/Users/Frank/AppData/Local/ms-playwright/chromium-1243/chrome-win64/chrome.exe"
 
 data = json.loads((BENCH / "_chart_data.json").read_text(encoding="utf-8"))
-fail = json.loads((BENCH / "_fail_rate.json").read_text(encoding="utf-8"))
+rows = sorted(data, key=lambda r: -r["overall"]["med"])
 
-BLUE = "#1a56db"
+# ── 设计令牌（V1）──
+PAPER = "#faf9f5"
+INK = "#1a1a1a"
+INK_2 = "#5c5c5c"
+MUTED = "#8b8276"
+LINE = "#e5e2da"
+A = "#2c5c9c"
+B = "#d97706"
+WARN = "#c2410c"
+GREEN = "#2d6a4f"
+SERIF = '"Georgia","Noto Serif CJK SC","Noto Serif SC",serif'
+SANS = '"Segoe UI","Noto Sans CJK SC","Noto Sans SC",sans-serif'
 
-# 先测 SVG logo（与封面同源：四角扫描框 + 扫描线 + 圆点）
-LOGO = f'''<svg width="20" height="20" viewBox="0 0 100 100" fill="none"
-  stroke="{BLUE}" stroke-width="9" stroke-linecap="round" style="flex:0 0 auto">
+LOGO = '''<svg width="14" height="14" viewBox="0 0 100 100" fill="none" stroke="currentColor"
+  stroke-width="10" stroke-linecap="round" style="flex:0 0 auto">
   <path d="M6 34 V18 Q6 6 18 6 H34"/><path d="M66 6 H82 Q94 6 94 18 V34"/>
   <path d="M94 66 V82 Q94 94 82 94 H66"/><path d="M34 94 H18 Q6 94 6 82 V66"/>
-  <line x1="28" y1="50" x2="72" y2="50" stroke-width="8"/>
-  <circle cx="50" cy="50" r="8" fill="{BLUE}" stroke="none"/></svg>'''
-
-CSS = f"""
-*{{margin:0;padding:0;box-sizing:border-box}}
-html,body{{height:100%}}
-body{{width:900px;background:#fff;font-family:"PingFang SC","Microsoft YaHei",sans-serif;
-  -webkit-font-smoothing:antialiased;color:#0f172a}}
-.wrap{{padding:30px 44px 34px;position:relative;display:flex;flex-direction:column;min-height:100%}}
-header{{display:flex;align-items:center;gap:8px;padding-bottom:14px;border-bottom:1px solid #f0f2f6}}
-header .name{{font-size:14px;font-weight:700;letter-spacing:.5px}}
-header .series{{font-size:11px;color:#a3adba;margin-left:4px;letter-spacing:.3px}}
-header .meta{{margin-left:auto;font-size:10.5px;color:#c3cad6;letter-spacing:.3px}}
-h2{{font-size:26px;font-weight:700;letter-spacing:-.3px;line-height:1.32;margin-top:24px}}
-.sub{{font-size:12.5px;color:#94a3b8;margin-top:7px;line-height:1.65}}
-.content{{flex:1;margin-top:26px}}
-footer{{display:flex;align-items:center;margin-top:26px;padding-top:14px;border-top:1px solid #f0f2f6}}
-footer .src{{font-size:11.5px;color:#8a94a3;letter-spacing:.2px}}
-footer .wm{{margin-left:auto;font-size:12px;color:#6b7280;letter-spacing:.3px;font-weight:600}}
-"""
+  <line x1="28" y1="50" x2="72" y2="50" stroke-width="9"/></svg>'''
 
 
-def page(h2: str, sub: str, content: str, h: int, name: str, note: str = "62 张样本 · TEDS 判分 · 数据可复跑") -> None:
-    html = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>
-<div class="wrap">
-  <header>
-    {LOGO}
-    <span class="name">先测</span>
-    <span class="series">OCR 实测 · mf-ep16 表格识别</span>
-    <span class="meta">2026-12</span>
-  </header>
-  <h2>{h2}</h2>
-  <div class="sub">{sub}</div>
-  <div class="content">{content}</div>
-  <footer><span class="src">{note}</span><span class="wm">公众号 · AI 积木师</span></footer>
+def page(body, height, h1, sub, foot, hi=""):
+    hi_html = f'<span style="color:{B}">{hi}</span>' if hi else ""
+    return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{{margin:0;padding:0;box-sizing:border-box}} html,body{{height:100%}}
+body{{width:900px;background:{PAPER};font-family:{SANS};-webkit-font-smoothing:antialiased;color:{INK}}}
+.wrap{{display:flex;flex-direction:column;min-height:{height}px;padding:0 64px}}
+.head{{padding:24px 0 12px;border-bottom:1px solid {LINE};display:flex;align-items:center;gap:8px;color:{INK_2}}}
+.head .mark{{font-size:10.5px;font-weight:500;letter-spacing:1.2px;text-transform:uppercase;color:{A}}}
+.head .date{{margin-left:auto;font-size:10.5px;letter-spacing:.6px;color:{MUTED}}}
+.body{{padding:52px 0 0;flex:1}}
+h1{{font-family:{SERIF};font-size:34px;font-weight:400;letter-spacing:-.2px;line-height:1.28}}
+.sub{{font-family:{SERIF};font-size:14.5px;color:{INK_2};margin-top:14px;line-height:1.65;font-style:italic}}
+.content{{margin-top:48px;flex:1}}
+footer{{padding:22px 0 26px;border-top:1px solid {LINE};display:flex;align-items:baseline}}
+footer .src{{font-size:9.5px;color:{MUTED};letter-spacing:.5px;text-transform:uppercase}}
+footer .num{{margin-left:auto;font-family:{SERIF};font-style:italic;font-size:11px;color:{MUTED}}}
+</style></head><body><div class="wrap">
+<div class="head">{LOGO}<span class="mark">先测 · OCR 实测 · mf-ep16</span><span class="date">2026-12</span></div>
+<div class="body"><h1>{h1}{hi_html}</h1><div class="sub">{sub}</div><div class="content">{body}</div></div>
+<footer><span class="src">{foot}</span><span class="num">先实测，再理论</span></footer>
 </div></body></html>"""
+
+
+# ═══ v3-spread：数字在顶部一行（不与线段重叠），中位数显式标出 ═══
+sp = ""
+for r in rows:
+    ov = r["overall"]
+    lo, med, hi_ = ov["min"], ov["med"], ov["max"]
+    span = hi_ - lo
+    left = lo * 100
+    width = (hi_ - lo) * 100
+    span_color = WARN if span > 0.8 else (B if span > 0.5 else A)
+    # 行结构：左名字 | 上数字行 + 中线段 + 下中位标注 | 右跨度数字
+    sp += f'''<div style="margin-bottom:22px">
+  <div style="display:flex;align-items:baseline;gap:14px">
+    <div style="width:118px;font-size:11.5px;color:{INK_2};text-align:right">{r['name']}</div>
+    <div style="flex:1;position:relative;height:46px">
+      <!-- 数字行（顶部，远离线段） -->
+      <div style="position:absolute;left:{lo*100:.2f}%;top:0;transform:translateX(-50%);font-family:{SERIF};font-size:11px;color:{MUTED}">{lo:.2f}</div>
+      <div style="position:absolute;left:{med*100:.2f}%;top:0;transform:translateX(-50%);font-family:{SERIF};font-size:11px;color:{INK};font-weight:600">{med:.2f}</div>
+      <div style="position:absolute;left:{hi_*100:.2f}%;top:0;transform:translateX(-50%);font-family:{SERIF};font-size:11px;color:{MUTED}">{hi_:.2f}</div>
+      <!-- 线段行（中段） -->
+      <div style="position:absolute;left:{left:.2f}%;top:22px;width:{width:.2f}%;height:2px;background:{span_color}"></div>
+      <div style="position:absolute;left:{lo*100:.2f}%;top:18px;width:2px;height:10px;background:{MUTED};transform:translateX(-50%)"></div>
+      <div style="position:absolute;left:{med*100:.2f}%;top:16px;width:3px;height:14px;background:{INK};transform:translateX(-50%)"></div>
+      <div style="position:absolute;left:{hi_*100:.2f}%;top:18px;width:2px;height:10px;background:{MUTED};transform:translateX(-50%)"></div>
+      <!-- 中位标签（底部，明确标注） -->
+      <div style="position:absolute;left:{med*100:.2f}%;top:34px;transform:translateX(-50%);font-family:{SANS};font-size:9px;color:{INK};letter-spacing:.4px;white-space:nowrap">↑ 中位</div>
+    </div>
+    <div style="width:88px;font-family:{SERIF};font-size:19px;color:{span_color};text-align:right;font-variant-numeric:tabular-nums;letter-spacing:-.4px">{span:.2f}</div>
+  </div>
+</div>'''
+
+body_spread = f'''<div>{sp}</div>
+<div style="margin-top:32px;display:flex;gap:28px;font-family:{SANS};font-size:10.5px;color:{MUTED};letter-spacing:.3px">
+  <span>│ 两端 = 最低 / 最高</span>
+  <span style="color:{INK_2}">┃ 中间黑线 = 中位</span>
+  <span style="color:{WARN};font-weight:600">右侧大字 = 跨度（越大越不稳）</span>
+</div>'''
+
+html = page(body_spread, 880, "同样中位，谁的分数跨度大", "每根线是 62 张样本的「最低—中位—最高」· 右侧大字是跨度（最高−最低）· 跨度越大，同引擎在不同表上差得越远",
+            "62 张样本 · TEDS 分布区间")
+(OUT / "v3-spread.html").write_text(html, encoding="utf-8")
+
+
+# ═══ v3-compare：对称排版 + 主次分明 ═══
+sample = "pubtabnet_PMC5793366_003_00"
+cases = [
+    {"eng": "PaddleOCR-VL", "teds": 0.965, "label": "还原正确", "color": GREEN, "badge": "✓", "tier": "hero",
+     "rows": [("第 4 列表头", "$Actively screen for interest in rural practice ^{b}$", ""),
+              ("第 5 列", "Immersion duration", ""),
+              ("合并结构", "<td colspan=\"6\">Stated a mission…</td>", "")]},
+    {"eng": "HunyuanOCR", "teds": 0.873, "label": "格式对·字错", "color": B, "badge": "⚠", "tier": "mid",
+     "rows": [("第 4 列表头", "Racially screen for interest in rural practice", "Actively → Racially"),
+              ("第 5 列", "Inmersion duration", "Immersion → Inmersion"),
+              ("合并结构", "<td colspan=\"6\">Stated a mission…</td>", "")]},
+    {"eng": "StructEqTable", "teds": 0.008, "label": "格式错乱", "color": WARN, "badge": "✗", "tier": "fail",
+     "rows": [("第 1 列", "<td>\\begin{tabular}{llllll}</td>", "LaTeX 整段塞进 td"),
+              ("第 2 列", "<td>\\hline \\multicolumn{6}{l}{Medical school}</td>", "结构错位"),
+              ("合并结构", "CER 1.57 · 输出已不是表格", "")]},
+]
+
+# 主次分明：用字号/边框/背景对比（hero: 最强，mid: 中等，fail: 突出警示）
+def card(c):
+    is_hero = c["tier"] == "hero"
+    is_fail = c["tier"] == "fail"
+    border = f"2px solid {c['color']}" if is_hero or is_fail else f"1px solid {LINE}"
+    bg = "#fff" if is_hero else ("#fef7f3" if is_fail else "#fdfdfb")
+    pad = "18px 20px" if is_hero else "15px 18px"
+    score_size = "34px" if is_hero else "26px"
+    name_size = "13px" if is_hero else "11.5px"
+    label_size = "11px" if is_hero else "9.5px"
+    rows_html = ""
+    for field, val, err in c["rows"]:
+        err_html = f'<div style="margin-top:3px;font-size:9.5px;color:{WARN};font-weight:600">✗ {err}</div>' if err else ""
+        rows_html += f'''<div style="margin-bottom:10px">
+  <div style="font-size:9px;color:{MUTED};letter-spacing:.5px;text-transform:uppercase">{field}</div>
+  <div style="font-family:{SANS};font-size:{11.5 if is_hero else 10.5}px;color:{INK};margin-top:2px;word-break:break-all;line-height:1.55">{val}</div>
+  {err_html}</div>'''
+    return f'''<div style="flex:1;border:{border};border-radius:4px;padding:{pad};background:{bg};display:flex;flex-direction:column">
+  <div style="display:flex;align-items:baseline;gap:9px;padding-bottom:11px;border-bottom:1px solid {LINE}">
+    <div style="font-family:{SERIF};font-size:{score_size};color:{c['color']};letter-spacing:-.4px;line-height:1">{c['teds']:.3f}</div>
+    <div style="font-size:{name_size};font-weight:500;color:{INK}">{c['eng']}</div>
+    <div style="margin-left:auto;font-family:{SERIF};font-style:italic;font-size:{label_size};color:{c['color']};font-weight:600">{c['badge']} {c['label']}</div>
+  </div>
+  <div style="margin-top:12px;flex:1">{rows_html}</div>
+</div>'''
+
+sample_img = (SAMPLES / sample / "img.png").as_uri()
+body_compare = f'''<!-- 顶部参考区（视觉轻） -->
+<div style="display:flex;gap:16px;align-items:center;padding-bottom:18px;border-bottom:1px solid {LINE}">
+  <div style="width:120px;flex:0 0 auto;border:1px solid {LINE};border-radius:3px;background:#fff;padding:6px">
+    <img src="{sample_img}" style="width:100%;display:block"></div>
+  <div style="font-family:{SERIF};font-style:italic;font-size:11.5px;color:{MUTED};line-height:1.7">
+    <span style="color:{INK_2};font-style:normal;font-weight:600">原图</span> · 澳大利亚乡村医学教育的论文表格
+    <br>样本 ID: pubtabnet_PMC5793366_003_00
+    <br>重点看 <span style="color:{INK};font-style:normal;font-weight:600">第 4 列、第 5 列</span>（专名多、行话多，识别难度高）
+  </div>
+</div>
+
+<!-- 三栏主体区（视觉重） -->
+<div style="margin-top:22px;font-family:{SANS};font-size:10px;color:{MUTED};letter-spacing:1px;text-transform:uppercase;font-weight:600">识别结果对比</div>
+<div style="margin-top:10px;display:flex;gap:12px;align-items:stretch">{"".join(card(c) for c in cases)}</div>'''
+
+html = page(body_compare, 920, "同一张表，三个引擎三种结果", "不只是分数差 0.09 或 0.96——是识别出的内容已经不一样了",
+            "样本 pubtabnet_PMC5793366_003_00 · TEDS 0.965 / 0.873 / 0.008")
+(OUT / "v3-compare.html").write_text(html, encoding="utf-8")
+
+
+# 渲染
+for name, h in [("v3-spread", 880), ("v3-compare", 920)]:
     p = OUT / f"{name}.html"
-    p.write_text(html, encoding="utf-8")
-    out = OUT / f"{name}.png"
+    png = OUT / f"{name}.png"
     subprocess.run([CHROME, "--headless", "--disable-gpu", "--hide-scrollbars",
                     "--force-device-scale-factor=2", f"--window-size=900,{h}",
-                    f"--screenshot={out}", p.as_uri()], capture_output=True, timeout=90)
+                    f"--screenshot={png}", p.as_uri()], capture_output=True, timeout=90)
     from PIL import Image
-    im = Image.open(out)
-    print(f"  {name:10} {im.size[0]}×{im.size[1]}  {out.stat().st_size // 1024}KB")
-
-
-# ── 1) 总榜 ────────────────────────────────────────────────
-ordered = sorted(data, key=lambda r: -r["overall"]["med"])
-rows = ""
-for i, r in enumerate(ordered, 1):
-    o = r["overall"]
-    dim = o["n"] < 62
-    fill = "linear-gradient(90deg,#cdd7e6,#b9c6da)" if dim else f"linear-gradient(90deg,{BLUE},#5a8ce8)"
-    rows += f'''<div style="display:flex;align-items:center;height:42px">
-  <div style="width:24px;font-size:11.5px;color:#c9d0da;font-weight:600">{i if not dim else "—"}</div>
-  <div style="width:140px;font-size:13.5px;font-weight:600">{r["name"]}</div>
-  <div style="flex:1;position:relative;height:18px;background:#f7f9fc;border-radius:2px">
-    <div style="width:{o["med"]*100:.1f}%;height:100%;background:{fill};border-radius:2px"></div>
-  </div>
-  <div style="width:56px;text-align:right;font-size:15.5px;font-weight:700;
-    font-variant-numeric:tabular-nums">{o["med"]:.3f}</div>
-  <div style="width:44px;text-align:right;font-size:10.5px;color:#b6bdc9;
-    font-variant-numeric:tabular-nums">{("n="+str(o["n"])) if dim else ""}</div>
-</div>'''
-content1 = rows + '''<div style="display:flex;margin-left:164px;margin-top:6px;font-size:10px;color:#c9d0da">
-  <span>0</span><span style="margin-left:auto">1.0</span></div>'''
-page("七个引擎，中位 TEDS", "越高越好 · 1.0 = 完全还原结构与文字 · 灰条 = 样本未补齐（不参与排名）",
-     content1, 565, "ranking")
-
-
-# ── 2) 热力图 ─────────────────────────────────────────────
-def shade(v):
-    if v is None: return "#f7f9fc"
-    t = max(0.0, min(1.0, (v - 0.25) / 0.75))
-    return f"rgb({int(238-(238-11)*t)},{int(242-(242-62)*t)},{int(248-(248-168)*t)})"
-
-cols = [("论文", "34 张大表"), ("结构", "9 类"), ("形态", "10 类"), ("内容", "5 类")]
-head = "".join(f'<th><div style="font-size:12px;color:#475569;font-weight:600">{c}</div>'
-               f'<div style="font-size:9.5px;color:#c3cad6;font-weight:400;margin-top:3px">{s}</div></th>'
-               for c, s in cols)
-trs = ""
-for r in data:
-    tds = ""
-    for c, _ in cols:
-        v = r["med"].get(c)
-        color = "#fff" if (v or 0) >= 0.75 else "#1e293b"
-        tds += (f'<td style="background:{shade(v)};color:{color};text-align:center;font-weight:600;'
-                f'font-size:13.5px;font-variant-numeric:tabular-nums;border:2.5px solid #fff;'
-                f'border-radius:2px">{f"{v:.2f}" if v is not None else "—"}</td>')
-    trs += f'<tr><td style="font-size:13px;font-weight:600;padding-right:14px;white-space:nowrap">{r["name"]}</td>{tds}</tr>'
-content2 = f'''<table style="width:100%;border-collapse:collapse;table-layout:fixed">
-<thead><tr><th></th>{head}</tr></thead><tbody>{trs}</tbody></table>
-<div style="display:flex;align-items:center;gap:4px;margin-top:16px;font-size:10.5px;color:#94a3b8">
-  <span>低</span>
-  <span style="width:26px;height:8px;background:rgb(238,242,248);border-radius:1px"></span>
-  <span style="width:26px;height:8px;background:rgb(182,197,222);border-radius:1px"></span>
-  <span style="width:26px;height:8px;background:rgb(126,152,197);border-radius:1px"></span>
-  <span style="width:26px;height:8px;background:rgb(70,107,173);border-radius:1px"></span>
-  <span style="width:26px;height:8px;background:rgb(11,62,168);border-radius:1px"></span>
-  <span>高</span>
-  <span style="margin-left:14px">GLM 在结构/内容两科第一，论文表只有 0.78</span>
-</div>'''
-page("换一个场景，换一套排名", "每个场景下该引擎的 TEDS 中位 · 颜色越深越高",
-     content2, 570, "heatmap")
-
-
-# ── 3) 离散度 ─────────────────────────────────────────────
-rows3 = ""
-for r in data:
-    o = r["overall"]
-    rows3 += f'''<div style="display:flex;align-items:center;height:44px">
-  <div style="width:140px;font-size:13px;font-weight:600">{r["name"]}</div>
-  <div style="flex:1;position:relative;height:22px;background:#f7f9fc;border-radius:2px">
-    <div style="position:absolute;left:{o["min"]*100:.1f}%;width:{(o["max"]-o["min"])*100:.1f}%;
-      top:7px;height:8px;background:#e8ecf2;border-radius:4px"></div>
-    <div style="position:absolute;left:{o["p25"]*100:.1f}%;width:{(o["p75"]-o["p25"])*100:.1f}%;
-      top:3px;height:16px;background:#b9c6da;border-radius:2px"></div>
-    <div style="position:absolute;left:{o["med"]*100:.1f}%;top:0;width:2.5px;height:22px;
-      background:#0f172a;border-radius:1px"></div>
-  </div>
-  <div style="width:56px;text-align:right;font-size:15px;font-weight:700;
-    font-variant-numeric:tabular-nums">{o["med"]:.3f}</div>
-</div>'''
-content3 = rows3 + '''<div style="display:flex;margin-left:140px;margin-top:6px;font-size:10px;color:#c9d0da">
-  <span>0</span><span style="margin-left:auto">1.0</span></div>
-<div style="display:flex;gap:18px;margin-top:16px;font-size:10.5px;color:#94a3b8">
-  <span><i style="display:inline-block;width:16px;height:3px;background:#e8ecf2;vertical-align:middle;margin-right:5px"></i>全距</span>
-  <span><i style="display:inline-block;width:16px;height:8px;background:#b9c6da;vertical-align:middle;margin-right:5px"></i>P25–P75</span>
-  <span><i style="display:inline-block;width:2.5px;height:11px;background:#0f172a;vertical-align:middle;margin-right:5px"></i>中位</span>
-</div>'''
-page("分数稳不稳：看中间 50% 落在哪", "细线 = 最差到最好 · 浅块 = 中间 50% 的样本 · 深线 = 中位",
-     content3, 615, "spread")
-
-
-# ── 4) 失败率 ─────────────────────────────────────────────
-mx = max(fail.values())
-bars = ""
-for name, v in sorted(fail.items(), key=lambda x: -x[1]):
-    hot = v >= 20
-    col = "#dc2626" if hot else "#b9c6da"
-    txt = "#dc2626" if hot else "#475569"
-    bars += f'''<div style="display:flex;align-items:center;height:44px">
-  <div style="width:140px;font-size:13px;font-weight:600">{name}</div>
-  <div style="flex:1;background:#f7f9fc;border-radius:2px;height:20px;position:relative">
-    <div style="width:{v/mx*100:.1f}%;height:100%;background:{col};border-radius:2px"></div>
-  </div>
-  <div style="width:58px;text-align:right;font-size:15.5px;font-weight:700;color:{txt};
-    font-variant-numeric:tabular-nums">{v:.1f}%</div>
-</div>'''
-content4 = bars + '''<div style="font-size:11.5px;color:#64748b;margin-top:16px;line-height:1.7">
-PaddleOCR-VL / Hunyuan / DeepSeek 各 62 张里只崩 1 张；
-<b style="color:#dc2626">StructEqTable 崩 12 张，PaddleOCR 3.x 崩 21 张</b>
-</div>'''
-page("会崩多少张", "TEDS 低于 0.3 的样本占比 —— 基本等于「这张表没还原出来」· 越低越好",
-     content4, 600, "failrate")
-
-print("\n全部重出 →", OUT)
+    im = Image.open(png)
+    print(f"{name:14} {im.size[0]}×{im.size[1]}  {png.stat().st_size//1024}KB")
