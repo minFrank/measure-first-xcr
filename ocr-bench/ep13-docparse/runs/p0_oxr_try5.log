@@ -1,18 +1,0 @@
-[1] import 4.84s | torch 2.15.0+cpu
-Loading weights:   0%|          | 0/752 [00:00<?, ?it/s]Loading weights:   6%|▌         | 43/752 [00:00<00:01, 427.46it/s]Loading weights:  12%|█▏        | 90/752 [00:00<00:01, 431.95it/s]Loading weights:  18%|█▊        | 134/752 [00:00<00:01, 418.49it/s]Loading weights:  23%|██▎       | 176/752 [00:00<00:01, 401.52it/s]Loading weights:  29%|██▉       | 219/752 [00:00<00:01, 388.49it/s]Loading weights:  34%|███▍      | 258/752 [00:00<00:01, 367.44it/s]Loading weights:  40%|███▉      | 298/752 [00:00<00:01, 375.82it/s]Loading weights:  45%|████▍     | 336/752 [00:01<00:03, 107.79it/s]Loading weights:  51%|█████     | 384/752 [00:01<00:02, 147.15it/s]Loading weights:  56%|█████▌    | 419/752 [00:01<00:01, 172.36it/s]Loading weights:  62%|██████▏   | 463/752 [00:02<00:01, 207.73it/s]Loading weights:  67%|██████▋   | 507/752 [00:02<00:01, 239.72it/s]Loading weights:  74%|███████▎  | 553/752 [00:02<00:00, 283.26it/s]Loading weights:  79%|███████▉  | 593/752 [00:02<00:00, 307.23it/s]Loading weights:  84%|████████▍ | 632/752 [00:02<00:00, 322.69it/s]Loading weights:  89%|████████▉ | 670/752 [00:02<00:00, 336.64it/s]Loading weights:  94%|█████████▍| 708/752 [00:02<00:00, 336.05it/s]Loading weights:  99%|█████████▉| 747/752 [00:02<00:00, 233.89it/s]Loading weights: 100%|██████████| 752/752 [00:03<00:00, 246.58it/s]
-[2] cold_load 8.7s | peak_rss 5942 MB
-[3] preprocessor: {'image_mean': [0.5, 0.5, 0.5], 'image_std': [0.5, 0.5, 0.5], 'size': {'height': 512, 'width': 512}}
-Traceback (most recent call last):
-  File "D:\study\ai-jms\ep13-docparse\scripts\p0_oxr_singlepage.py", line 122, in <module>
-    sys.exit(main())
-             ^^^^^^
-  File "D:\study\ai-jms\ep13-docparse\scripts\p0_oxr_singlepage.py", line 95, in main
-    out = model.generate(
-          ^^^^^^^^^^^^^^^
-  File "D:\models\.cache\huggingface\modules\transformers_modules\OXR_hyphen_1_dot_0\8214571538357e86\modeling_oxr.py", line 978, in generate
-    attention_mask = torch.ne(inputs, self.text_tokenizer.pad_token_id).to(device=inputs.device)
-                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-TypeError: ne() received an invalid combination of arguments - got (NoneType, int), but expected one of:
- * (Tensor input, Tensor other, *, Tensor out = None)
- * (Tensor input, Number other, *, Tensor out = None)
-

@@ -1,61 +1,0 @@
-[1] import 7.7s | torch 2.15.0+cpu
-[2] ImageTextToText 失败（Unrecognized configuration class <class 'transformers_modules.dots_dot_ocr.5e34309b9a28466c.configur）→ CausalLM
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-Loading weights:   0%|          | 0/643 [00:00<?, ?it/s]Loading weights:   1%|          | 4/643 [00:00<00:23, 26.91it/s]Loading weights:   1%|          | 8/643 [00:00<00:22, 28.15it/s]Loading weights:   2%|▏         | 16/643 [00:00<00:15, 39.36it/s]Loading weights:   4%|▍         | 25/643 [00:00<00:12, 49.47it/s]Loading weights:   5%|▍         | 32/643 [00:00<00:11, 50.94it/s]Loading weights:   7%|▋         | 44/643 [00:00<00:09, 65.57it/s]Loading weights:   8%|▊         | 51/643 [00:00<00:10, 59.09it/s]Loading weights:   9%|▉         | 61/643 [00:01<00:08, 68.64it/s]Loading weights:  11%|█         | 69/643 [00:01<00:09, 59.10it/s]Loading weights:  12%|█▏        | 78/643 [00:01<00:08, 65.02it/s]Loading weights:  13%|█▎        | 85/643 [00:01<00:09, 57.40it/s]Loading weights:  14%|█▍        | 93/643 [00:01<00:09, 59.89it/s]Loading weights:  16%|█▌        | 100/643 [00:01<00:09, 57.01it/s]Loading weights:  17%|█▋        | 107/643 [00:01<00:09, 54.07it/s]Loading weights:  18%|█▊        | 113/643 [00:02<00:11, 46.92it/s]Loading weights:  18%|█▊        | 118/643 [00:02<00:11, 45.82it/s]Loading weights:  20%|█▉        | 126/643 [00:02<00:10, 50.11it/s]Loading weights:  21%|██        | 132/643 [00:02<00:10, 50.36it/s]Loading weights:  21%|██▏       | 138/643 [00:02<00:10, 49.96it/s]Loading weights:  22%|██▏       | 144/643 [00:02<00:11, 44.52it/s]Loading weights:  23%|██▎       | 149/643 [00:02<00:10, 45.15it/s]Loading weights:  24%|██▍       | 154/643 [00:03<00:11, 41.67it/s]Loading weights:  25%|██▍       | 159/643 [00:03<00:11, 41.47it/s]Loading weights:  26%|██▌       | 164/643 [00:03<00:12, 38.00it/s]Loading weights:  26%|██▋       | 169/643 [00:03<00:12, 38.00it/s]Loading weights:  28%|██▊       | 177/643 [00:03<00:09, 47.81it/s]Loading weights:  28%|██▊       | 183/643 [00:03<00:11, 39.69it/s]Loading weights:  29%|██▉       | 188/643 [00:04<00:15, 28.57it/s]Loading weights: 100%|██████████| 643/643 [00:04<00:00, 157.33it/s]
-[transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
-[2] processor: use_fast=False（官方 slow 预处理）
-[2] cold_load 6.8s | eos [151643, 151673] | pad 151680
-[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
-[3d] image_processor min_pixels=? max_pixels=? size=SizeDict(height=None, width=None, longest_edge=11289600, shortest_edge=3136, max_height=None, max_width=None, min_pixels=None, max_pixels=None)
-[3d] image_token_id=151665 placeholder数=1221 | ids形状=(1, 1436) | pixel=(4884, 588)
-[3] preprocess 0.14s | keys ['input_ids', 'attention_mask', 'mm_token_type_ids', 'pixel_values', 'image_grid_thw']
-   过滤多余键(与transformers校验一致): ['mm_token_type_ids']
-[transformers] Both `max_new_tokens` (=2048) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-   raw ids 前30: [151673] | 总数 1 | top5 [(151673, 1)]
-[rep1] wall 74.3s | 1 tok | 输出 18 字符 | 头: <|endofassistant|>
-   过滤多余键(与transformers校验一致): ['mm_token_type_ids']
-[transformers] Both `max_new_tokens` (=2048) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-   raw ids 前30: [151673] | 总数 1 | top5 [(151673, 1)]
-[rep2] wall 75.9s | 1 tok | 输出 18 字符 | 头: <|endofassistant|>
-判据: 非空+长度=False | 两次一致=True → FAIL

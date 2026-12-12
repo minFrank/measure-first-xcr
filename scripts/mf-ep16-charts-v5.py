@@ -21,7 +21,7 @@ data = json.loads((BENCH / "_chart_data.json").read_text(encoding="utf-8"))
 fail = json.loads((BENCH / "_fail_rate.json").read_text(encoding="utf-8"))
 rows = sorted(data, key=lambda r: -r["overall"]["med"])
 
-PAPER = "#faf9f5"
+PAPER = "#ffffff"
 INK = "#1a1a1a"
 INK_2 = "#5c5c5c"
 MUTED = "#8b8276"
@@ -68,7 +68,7 @@ for i, r in enumerate(rows):
     is_top = i == 0
     num_color = B if is_top else A
     warn_color = WARN if f >= 15 else MUTED
-    bg = "#fdf6ec" if is_top else "transparent"
+    bg = "#f5f5f5" if is_top else "transparent"
     border_top = f"border-top:2px solid {B}" if is_top else ""
     items += f'''<div style="display:flex;align-items:baseline;padding:18px 14px;border-bottom:1px solid {LINE};background:{bg};{border_top}">
   <div style="width:112px;font-family:{SERIF};font-size:{'30px' if is_top else '26px'};font-weight:{'700' if is_top else '400'};letter-spacing:-.4px;font-variant-numeric:tabular-nums;color:{num_color};line-height:1">{m:.3f}</div>
@@ -77,7 +77,7 @@ for i, r in enumerate(rows):
     <div style="margin-top:5px;font-size:10.5px;letter-spacing:.4px;color:{warn_color}">失效 {f:.1f}%</div>
   </div>
 </div>'''
-html = page(items, 820, "分数接近，失效差 20 倍", "TEDS 中位 · 失效 = TEDS<0.3")
+html = page(items, 820, "第一名只领先 1.1%", "TEDS 中位 · 失效 = TEDS<0.300")
 (OUT / "v5-ranking.html").write_text(html, encoding="utf-8")
 
 # ═══ 2 · heatmap：精简底部、并列标注、对称布局（2×3 网格）═══
@@ -95,7 +95,7 @@ for label, key in SCENES:
         bars += f'''<div style="display:flex;align-items:center;gap:7px;margin-bottom:5px">
   <div style="width:96px;font-size:9.5px;color:{INK if is_first else INK_2};text-align:right;white-space:nowrap;overflow:hidden">{name}</div>
   <div style="flex:1;height:9px;background:{LINE};border-radius:1px"><div style="width:{w:.0f}%;height:100%;background:{B if is_first else A};border-radius:1px"></div></div>
-  <div style="width:30px;font-size:9px;color:{MUTED};font-variant-numeric:tabular-nums">{v:.2f}</div></div>'''
+  <div style="width:38px;font-size:9px;color:{MUTED};font-variant-numeric:tabular-nums">{v:.3f}</div></div>'''
     tie_badge = f'<div style="font-size:9px;color:{B};font-weight:600;margin-top:4px">并列第一</div>' if is_tie else ""
     blocks += f'''<div style="border:1px solid {LINE};border-radius:3px;padding:11px 12px">
   <div style="display:flex;align-items:baseline;gap:8px;margin-bottom:9px">
@@ -117,7 +117,7 @@ for r in rows:
   <div style="flex:1;height:3px;background:transparent"><div style="width:{w:.1f}%;height:3px;background:{color}"></div></div>
   <div style="width:62px;font-family:{SERIF};font-size:{'20px' if f>=15 else '17px'};font-weight:700;font-variant-numeric:tabular-nums;color:{color};text-align:right;letter-spacing:-.3px">{f:.1f}%</div>
 </div>'''
-html = page(f'<div>{fb}</div>', 760, "崩不崩，差 20 倍", "TEDS<0.3 = 这张表没还原出来")
+html = page(f'<div>{fb}</div>', 760, "崩不崩，差约 21 倍", "TEDS<0.300 = 这张表没还原出来")
 (OUT / "v5-failrate.html").write_text(html, encoding="utf-8")
 
 # ═══ 4 · samples：副标精简、图片放大、得分加粗 ═══
@@ -138,13 +138,13 @@ for sid, label, tag in pick:
     span = hi_ - lo
     img = (SAMPLES / sid / "img.png").as_uri()
     cards += f'''<div style="border:1px solid {LINE};border-radius:3px;overflow:hidden;background:#fff">
-  <div style="height:170px;display:flex;align-items:center;justify-content:center;background:#fdfdfb;padding:10px">
+  <div style="height:170px;display:flex;align-items:center;justify-content:center;background:#ffffff;padding:10px">
     <img src="{img}" style="max-width:100%;max-height:150px;object-fit:contain"></div>
   <div style="padding:11px 13px;border-top:1px solid {LINE}">
     <div style="font-family:{SERIF};font-size:13px;color:{INK}">{label}</div>
     <div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:5px">
       <span style="font-size:10px;color:{MUTED}">{tag}</span>
-      <span style="font-family:{SERIF};font-size:13px;font-weight:700;color:{WARN if span>0.6 else A};font-variant-numeric:tabular-nums">{lo:.2f}–{hi_:.2f}</span>
+      <span style="font-family:{SERIF};font-size:13px;font-weight:700;color:{WARN if span>0.6 else A};font-variant-numeric:tabular-nums">{lo:.3f}–{hi_:.3f}</span>
     </div></div></div>'''
 body = f'<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">{cards}</div>'
 html = page(body, 800, "4 张代表样本 · 分数跨度", "跨度越大越分高下")
@@ -154,7 +154,7 @@ html = page(body, 800, "4 张代表样本 · 分数跨度", "跨度越大越分�
 steps = [("①", "裁切表图", "62 张真实表"),
          ("②", "七引擎识别", "只测表图→结构+文字"),
          ("③", "输出 HTML", "统一格式"),
-         ("④", "TEDS 判分", "含 CER")]
+         ("④", "TEDS 判分", "结构+文本")]
 st = ""
 for num, name, desc in steps:
     st += f'''<div style="display:flex;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid {LINE}">

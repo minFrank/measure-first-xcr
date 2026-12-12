@@ -1,57 +1,0 @@
-[1] import 25.3s | torch 2.15.0+cpu
-[2] ImageTextToText 失败（Unrecognized configuration class <class 'transformers_modules.dots_dot_ocr.5e34309b9a28466c.configur）→ CausalLM
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-flash attention not available! fallback to eager implementation 
-Loading weights:   0%|          | 0/643 [00:00<?, ?it/s]Loading weights:   2%|▏         | 12/643 [00:00<00:05, 106.59it/s]Loading weights:   4%|▎         | 23/643 [00:00<00:05, 107.88it/s]Loading weights:   5%|▌         | 35/643 [00:00<00:05, 105.10it/s]Loading weights:   7%|▋         | 46/643 [00:00<00:07, 81.90it/s] Loading weights:   9%|▉         | 59/643 [00:00<00:07, 82.13it/s]Loading weights:  11%|█         | 71/643 [00:00<00:08, 70.98it/s]Loading weights:  13%|█▎        | 84/643 [00:01<00:07, 76.39it/s]Loading weights:  15%|█▍        | 96/643 [00:01<00:06, 78.18it/s]Loading weights:  16%|█▋        | 106/643 [00:01<00:07, 74.67it/s]Loading weights:  19%|█▊        | 120/643 [00:01<00:05, 88.05it/s]Loading weights:  20%|██        | 130/643 [00:01<00:05, 88.46it/s]Loading weights:  22%|██▏       | 140/643 [00:01<00:05, 89.10it/s]Loading weights:  23%|██▎       | 150/643 [00:01<00:05, 83.58it/s]Loading weights:  25%|██▍       | 159/643 [00:01<00:06, 78.39it/s]Loading weights:  26%|██▋       | 170/643 [00:02<00:06, 77.04it/s]Loading weights:  28%|██▊       | 180/643 [00:02<00:05, 81.09it/s]Loading weights:  30%|██▉       | 190/643 [00:02<00:05, 78.34it/s]Loading weights:  32%|███▏      | 204/643 [00:02<00:04, 89.28it/s]Loading weights:  33%|███▎      | 214/643 [00:02<00:04, 88.18it/s]Loading weights:  35%|███▍      | 223/643 [00:02<00:05, 78.91it/s]Loading weights:  36%|███▌      | 232/643 [00:02<00:05, 73.16it/s]Loading weights:  37%|███▋      | 240/643 [00:02<00:05, 69.85it/s]Loading weights:  39%|███▉      | 253/643 [00:03<00:04, 84.10it/s]Loading weights:  41%|████      | 263/643 [00:03<00:04, 84.91it/s]Loading weights:  42%|████▏     | 272/643 [00:03<00:04, 82.88it/s]Loading weights:  44%|████▎     | 281/643 [00:03<00:04, 75.85it/s]Loading weights:  45%|████▌     | 290/643 [00:03<00:04, 72.28it/s]Loading weights:  47%|████▋     | 300/643 [00:03<00:04, 72.33it/s]Loading weights:  49%|████▊     | 312/643 [00:03<00:04, 74.65it/s]Loading weights:  51%|█████     | 326/643 [00:04<00:03, 80.48it/s]Loading weights:  53%|█████▎    | 339/643 [00:04<00:03, 88.75it/s]Loading weights:  54%|█████▍    | 349/643 [00:04<00:03, 91.02it/s]Loading weights:  56%|█████▌    | 359/643 [00:04<00:03, 76.06it/s]Loading weights:  57%|█████▋    | 368/643 [00:04<00:03, 78.62it/s]Loading weights:  59%|█████▊    | 377/643 [00:04<00:03, 77.13it/s]Loading weights:  60%|█████▉    | 385/643 [00:04<00:03, 69.44it/s]Loading weights:  62%|██████▏   | 397/643 [00:04<00:03, 80.85it/s]Loading weights:  63%|██████▎   | 406/643 [00:05<00:03, 75.22it/s]Loading weights:  65%|██████▍   | 416/643 [00:05<00:02, 79.74it/s]Loading weights:  66%|██████▌   | 425/643 [00:05<00:02, 82.37it/s]Loading weights:  68%|██████▊   | 435/643 [00:06<00:08, 25.62it/s]Loading weights:  73%|███████▎  | 468/643 [00:06<00:03, 44.99it/s]Loading weights:  81%|████████  | 519/643 [00:06<00:01, 87.53it/s]Loading weights:  83%|████████▎ | 534/643 [00:07<00:01, 56.99it/s]Loading weights:  85%|████████▍ | 545/643 [00:07<00:02, 48.35it/s]Loading weights:  86%|████████▌ | 554/643 [00:08<00:01, 48.39it/s]Loading weights:  87%|████████▋ | 562/643 [00:08<00:01, 50.32it/s]Loading weights:  89%|████████▉ | 571/643 [00:08<00:01, 54.29it/s]Loading weights:  90%|█████████ | 579/643 [00:08<00:01, 57.96it/s]Loading weights:  91%|█████████▏| 587/643 [00:08<00:00, 61.53it/s]Loading weights:  93%|█████████▎| 595/643 [00:08<00:00, 53.13it/s]Loading weights:  94%|█████████▎| 602/643 [00:08<00:00, 42.73it/s]Loading weights:  95%|█████████▍| 608/643 [00:09<00:00, 40.31it/s]Loading weights:  96%|█████████▌| 615/643 [00:09<00:00, 44.85it/s]Loading weights:  97%|█████████▋| 621/643 [00:09<00:00, 37.29it/s]Loading weights:  98%|█████████▊| 627/643 [00:09<00:00, 40.04it/s]Loading weights:  98%|█████████▊| 632/643 [00:10<00:00, 25.54it/s]Loading weights: 100%|██████████| 643/643 [00:10<00:00, 64.12it/s]
-[transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
-[2] processor: use_fast=False（官方 slow 预处理）
-[2] cold_load 13.8s | eos [151643, 151673] | pad 151680
-[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
-[3d] image_processor min_pixels=? max_pixels=? size=SizeDict(height=None, width=None, longest_edge=11289600, shortest_edge=3136, max_height=None, max_width=None, min_pixels=None, max_pixels=None)
-[3d] image_token_id=151665 placeholder数=1221 | ids形状=(1, 1436) | pixel=(4884, 588)
-[3] preprocess 0.27s | keys ['input_ids', 'attention_mask', 'mm_token_type_ids', 'pixel_values', 'image_grid_thw']
-   过滤多余键(与transformers校验一致): ['mm_token_type_ids']
-[transformers] Both `max_new_tokens` (=2048) and `max_length`(=32768) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
-   raw ids 前30: [151673] | 总数 1 | top5 [(151673, 1)]
-[rep1] wall 16.0s | 1 tok | 输出 18 字符 | 头: <|endofassistant|>
-判据: 非空+长度=False | 两次一致=True → FAIL

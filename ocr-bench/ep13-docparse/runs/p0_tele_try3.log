@@ -1,69 +1,0 @@
-[1] import 6.7s | torch 2.15.0+cpu
-[transformers] Qwen2_5_VLConfig got `key=rope_scaling` in kwargs but hasn't set it as attribute. For RoPE standardization you need to set `self.rope_parameters` in model's config. 
-[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='linear': {'mrope_section'}
-[transformers] Qwen2_5_VLConfig got `key=rope_scaling` in kwargs but hasn't set it as attribute. For RoPE standardization you need to set `self.rope_parameters` in model's config. 
-[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='linear': {'mrope_section'}
-Loading weights:   0%|          | 0/645 [00:00<?, ?it/s]Loading weights:   2%|▏         | 15/645 [00:00<00:04, 127.05it/s]Loading weights:   4%|▍         | 28/645 [00:00<00:06, 95.05it/s] Loading weights:   6%|▌         | 38/645 [00:00<00:07, 81.73it/s]Loading weights:   8%|▊         | 49/645 [00:00<00:06, 90.37it/s]Loading weights:   9%|▉         | 59/645 [00:00<00:07, 82.05it/s]Loading weights:  12%|█▏        | 75/645 [00:00<00:05, 101.77it/s]Loading weights:  13%|█▎        | 87/645 [00:00<00:05, 103.23it/s]Loading weights:  16%|█▌        | 102/645 [00:00<00:04, 115.92it/s]Loading weights:  18%|█▊        | 115/645 [00:01<00:04, 113.46it/s]Loading weights:  20%|█▉        | 127/645 [00:01<00:04, 114.62it/s]Loading weights:  22%|██▏       | 144/645 [00:01<00:03, 127.72it/s]Loading weights:  38%|███▊      | 243/645 [00:01<00:01, 372.18it/s]Loading weights: 100%|██████████| 645/645 [00:01<00:00, 444.75it/s]
-[transformers] [1mQwen2_5_VLForConditionalGeneration LOAD REPORT[0m from: D:/models/models/ocr/ep13-docparse/TeleOCR
-Key                                                          | Status     |                                                                                               
--------------------------------------------------------------+------------+-----------------------------------------------------------------------------------------------
-model.language_model.layers.{0...27}.self_attn.k_norm.weight | UNEXPECTED |                                                                                               
-model.language_model.layers.{0...27}.self_attn.q_norm.weight | UNEXPECTED |                                                                                               
-model.language_model.layers.{0...27}.self_attn.v_proj.bias   | MISSING    |                                                                                               
-model.language_model.layers.{0...27}.self_attn.k_proj.bias   | MISSING    |                                                                                               
-model.language_model.layers.{0...27}.self_attn.q_proj.bias   | MISSING    |                                                                                               
-model.language_model.layers.{0...27}.self_attn.q_proj.weight | MISMATCH   | Reinit due to size mismatch - ckpt: torch.Size([2048, 1024]) vs model:torch.Size([1024, 1024])
-model.language_model.layers.{0...27}.self_attn.o_proj.weight | MISMATCH   | Reinit due to size mismatch - ckpt: torch.Size([1024, 2048]) vs model:torch.Size([1024, 1024])
-model.language_model.layers.{0...27}.self_attn.k_proj.weight | MISMATCH   | Reinit due to size mismatch - ckpt: torch.Size([1024, 1024]) vs model:torch.Size([512, 1024]) 
-model.language_model.layers.{0...27}.self_attn.v_proj.weight | MISMATCH   | Reinit due to size mismatch - ckpt: torch.Size([1024, 1024]) vs model:torch.Size([512, 1024]) 
-
-Notes:
-- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
-- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
-- MISMATCH:	ckpt weights were loaded, but they did not match the original empty weight shapes.
-[2] ImageTextToText 失败（You set `ignore_mismatched_sizes` to `False`, thus raising an error. For details look at the above r）→ CausalLM
-[transformers] Qwen2_5_VLConfig got `key=rope_scaling` in kwargs but hasn't set it as attribute. For RoPE standardization you need to set `self.rope_parameters` in model's config. 
-[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='linear': {'mrope_section'}
-[ERROR] `cache_position` is part of Qwen2_5_VLTextModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in D:\models\.cache\huggingface\modules\transformers_modules\TeleOCR\a54fcf4cc4d5712c\modeling_naviocr.py.
-[ERROR] `cache_position` is part of Qwen2_5_VLModel.forward's signature, but not documented. Make sure to add it to the docstring of the function in D:\models\.cache\huggingface\modules\transformers_modules\TeleOCR\a54fcf4cc4d5712c\modeling_naviocr.py.
-[ERROR] `cache_position` is part of Qwen2_5_VLForConditionalGeneration.forward's signature, but not documented. Make sure to add it to the docstring of the function in D:\models\.cache\huggingface\modules\transformers_modules\TeleOCR\a54fcf4cc4d5712c\modeling_naviocr.py.
-Traceback (most recent call last):
-  File "D:\study\ai-jms\ep13-docparse\scripts\p0_vl_test.py", line 28, in main
-    model = _M.from_pretrained(MODEL, dtype=_dt)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "D:\study\ai-jms\ep13-docparse\venvs\tele\Lib\site-packages\transformers\models\auto\auto_factory.py", line 406, in from_pretrained
-    return model_class.from_pretrained(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "D:\study\ai-jms\ep13-docparse\venvs\tele\Lib\site-packages\transformers\modeling_utils.py", line 4356, in from_pretrained
-    loading_info = cls._finalize_model_loading(model, load_config, loading_info)
-                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "D:\study\ai-jms\ep13-docparse\venvs\tele\Lib\site-packages\transformers\modeling_utils.py", line 4540, in _finalize_model_loading
-    log_state_dict_report(
-  File "D:\study\ai-jms\ep13-docparse\venvs\tele\Lib\site-packages\transformers\utils\loading_report.py", line 316, in log_state_dict_report
-    raise RuntimeError(
-RuntimeError: You set `ignore_mismatched_sizes` to `False`, thus raising an error. For details look at the above report!
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "D:\study\ai-jms\ep13-docparse\scripts\p0_vl_test.py", line 144, in <module>
-    sys.exit(main())
-             ^^^^^^
-  File "D:\study\ai-jms\ep13-docparse\scripts\p0_vl_test.py", line 32, in main
-    model = AutoModelForCausalLM.from_pretrained(
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "D:\study\ai-jms\ep13-docparse\venvs\tele\Lib\site-packages\transformers\models\auto\auto_factory.py", line 389, in from_pretrained
-    return model_class.from_pretrained(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "D:\study\ai-jms\ep13-docparse\venvs\tele\Lib\site-packages\transformers\modeling_utils.py", line 4300, in from_pretrained
-    model = cls(config, *model_args, **model_kwargs)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "D:\models\.cache\huggingface\modules\transformers_modules\TeleOCR\a54fcf4cc4d5712c\modeling_naviocr.py", line 1402, in __init__
-    self.post_init()
-  File "D:\study\ai-jms\ep13-docparse\venvs\tele\Lib\site-packages\transformers\modeling_utils.py", line 1300, in post_init
-    self.all_tied_weights_keys = self.get_expanded_tied_weights_keys(all_submodels=False)
-                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "D:\study\ai-jms\ep13-docparse\venvs\tele\Lib\site-packages\transformers\modeling_utils.py", line 2492, in get_expanded_tied_weights_keys
-    if all(common_case_regex.match(k) for k in tied_mapping.keys() | tied_mapping.values()):
-                                               ^^^^^^^^^^^^^^^^^
-AttributeError: 'list' object has no attribute 'keys'

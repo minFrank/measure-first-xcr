@@ -1,17 +1,0 @@
-[1] import 7.0s | torch 2.15.0+cpu
-Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights:   3%|▎         | 15/473 [00:00<00:03, 145.55it/s]Loading weights:   6%|▋         | 30/473 [00:00<00:03, 111.72it/s]Loading weights:   9%|▉         | 44/473 [00:00<00:03, 118.49it/s]Loading weights:  12%|█▏        | 57/473 [00:00<00:03, 119.56it/s]Loading weights:  15%|█▍        | 70/473 [00:00<00:03, 105.24it/s]Loading weights:  21%|██        | 98/473 [00:00<00:02, 153.27it/s]Loading weights: 100%|██████████| 473/473 [00:00<00:00, 608.36it/s]
-[2] 类: AutoModelForImageTextToText（官方原样）
-[transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
-[2] processor: use_fast=False（官方 slow 预处理）
-[2] cold_load 2.1s | eos [2] | pad 0
-[transformers] Kwargs passed to `processor.__call__` have to be in `processor_kwargs` dict, not in `**kwargs`
-[3d] image_processor min_pixels=? max_pixels=? size=SizeDict(height=None, width=None, longest_edge=16777216, shortest_edge=65536, max_height=None, max_width=None, min_pixels=None, max_pixels=None)
-[3d] image_token_id=11 placeholder数=957 | ids形状=(1, 1002) | pixel=(3828, 1536)
-[3] preprocess 0.11s | keys ['input_ids', 'attention_mask', 'mm_token_type_ids', 'pixel_values', 'image_grid_thw']
-[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
-[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
-[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
-[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
-   raw ids 前30: [87330, 87425, 87375, 88263, 87429, 1065, 23097, 23083, 23388, 27977, 22068, 27378, 1979, 27581, 26250, 23387, 37786, 28661, 28689, 1122, 87330, 87730, 87462, 87943, 87479, 1039, 28348, 27189, 37696, 34709] | 总数 1024 | top5 [(65180, 39), (21949, 37), (25334, 27), (14226, 23), (32276, 19)]
-[rep1] wall 975.8s | 1024 tok | 输出 1551 字符 | 头: <|Page-Header|><|79|><|29|><|917|><|83|><h1>助力双方交换 搭建友谊桥梁</h1><|Page-Header|><|384|><|116|><|597|><|133|><p>本报记者 沈小晓 任 黄
-判据: 非空+长度=True | 两次一致=True → PASS

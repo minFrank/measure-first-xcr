@@ -1,13 +1,0 @@
-Loading weights:   0%|          | 0/752 [00:00<?, ?it/s]Loading weights:   2%|▏         | 13/752 [00:00<00:05, 127.41it/s]Loading weights:   3%|▎         | 26/752 [00:00<00:06, 113.73it/s]Loading weights:   5%|▌         | 40/752 [00:00<00:05, 119.28it/s]Loading weights:   7%|▋         | 55/752 [00:00<00:05, 125.66it/s]Loading weights:   9%|▉         | 68/752 [00:00<00:13, 50.77it/s] Loading weights:  11%|█         | 81/752 [00:01<00:10, 63.43it/s]Loading weights:  13%|█▎        | 97/752 [00:01<00:08, 80.08it/s]Loading weights:  14%|█▍        | 109/752 [00:01<00:07, 82.85it/s]Loading weights:  16%|█▋        | 123/752 [00:01<00:06, 94.65it/s]Loading weights:  18%|█▊        | 138/752 [00:01<00:05, 107.44it/s]Loading weights:  20%|██        | 151/752 [00:01<00:05, 104.67it/s]Loading weights: 100%|██████████| 752/752 [00:01<00:00, 439.20it/s]
-input_ids: (1, 468) dtype torch.int64 | min -302 max 151645
-负 id 种类: [-302, -301, -300] 共 450
-pixel: ((1792, 768), torch.float32) | grid: ((1, 3), torch.int64) tensor([[ 1, 28, 64]])
-wte: (151936, 1024) torch.bfloat16
-① 文本 embed OK: (1, 468, 1024)
-vte: (65536, 1024) torch.bfloat16
-indicator_token_indices: [0, 0, 0, 0]
-② indicator embed OK: (4, 1024)
-③ visual_tokens: (448, 65536) torch.bfloat16 39.8s
-④ visual embed OK: (448, 1024)
-VISUAL_ATOM(-300) 数: 448 | visual rows: 448 → 匹配
-indicator 出现次数: {-301: 1, -302: 1, -303: 0, -304: 0}

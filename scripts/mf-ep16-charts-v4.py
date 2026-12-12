@@ -15,7 +15,7 @@ CHROME = r"C:/Users/Frank/AppData/Local/ms-playwright/chromium-1243/chrome-win64
 data = json.loads((BENCH / "_chart_data.json").read_text(encoding="utf-8"))
 rows = sorted(data, key=lambda r: -r["overall"]["med"])
 
-PAPER = "#faf9f5"
+PAPER = "#ffffff"
 INK = "#1a1a1a"
 INK_2 = "#5c5c5c"
 MUTED = "#8b8276"
@@ -68,24 +68,24 @@ for r in rows:
   <div style="width:118px;font-size:12px;color:{INK_2};text-align:right">{r['name']}</div>
   <div style="flex:1;position:relative;height:50px">
     <!-- 数字（在线段上方，醒目） -->
-    <div style="position:absolute;left:{lo*100:.2f}%;top:0;transform:translateX(-50%);font-family:{SERIF};font-size:15px;font-weight:600;color:{INK_2};letter-spacing:-.2px">{lo:.2f}</div>
-    <div style="position:absolute;left:{med*100:.2f}%;top:0;transform:translateX(-50%);font-family:{SERIF};font-size:17px;font-weight:700;color:{INK};letter-spacing:-.3px">{med:.2f}</div>
-    <div style="position:absolute;left:{hi_*100:.2f}%;top:0;transform:translateX(-50%);font-family:{SERIF};font-size:15px;font-weight:600;color:{INK_2};letter-spacing:-.2px">{hi_:.2f}</div>
+    <div style="position:absolute;left:{lo*100:.2f}%;top:0;transform:translateX(-50%);font-family:{SERIF};font-size:15px;font-weight:600;color:{INK_2};letter-spacing:-.2px">{lo:.3f}</div>
+    <div style="position:absolute;left:{med*100:.2f}%;top:0;transform:translateX(-50%);font-family:{SERIF};font-size:17px;font-weight:700;color:{INK};letter-spacing:-.3px">{med:.3f}</div>
+    <div style="position:absolute;left:{hi_*100:.2f}%;top:0;transform:translateX(-50%);font-family:{SERIF};font-size:15px;font-weight:600;color:{INK_2};letter-spacing:-.2px">{hi_:.3f}</div>
     <!-- 线段 + 端点 + 中位点 -->
     <div style="position:absolute;left:{left:.2f}%;top:32px;width:{width:.2f}%;height:3px;background:{span_color}"></div>
     <div style="position:absolute;left:{lo*100:.2f}%;top:28px;width:3px;height:11px;background:{span_color};transform:translateX(-50%)"></div>
     <div style="position:absolute;left:{med*100:.2f}%;top:25px;width:3px;height:17px;background:{INK};transform:translateX(-50%)"></div>
     <div style="position:absolute;left:{hi_*100:.2f}%;top:28px;width:3px;height:11px;background:{span_color};transform:translateX(-50%)"></div>
   </div>
-  <div style="width:76px;font-family:{SERIF};font-size:18px;font-weight:700;color:{span_color};text-align:right;font-variant-numeric:tabular-nums;letter-spacing:-.3px">{span:.2f}</div>
+  <div style="width:76px;font-family:{SERIF};font-size:18px;font-weight:700;color:{span_color};text-align:right;font-variant-numeric:tabular-nums;letter-spacing:-.3px">{span:.3f}</div>
 </div>'''
 
 body_spread = f'''<div>{sp}</div>
 <div style="margin-top:36px;padding-top:18px;border-top:1px solid {LINE};display:flex;gap:32px;font-family:{SANS};font-size:11px;color:{MUTED};letter-spacing:.3px">
-  <span style="display:flex;align-items:center;gap:6px"><span style="font-family:{SERIF};font-size:13px;font-weight:600;color:{INK_2}">0.17</span>= 最低</span>
-  <span style="display:flex;align-items:center;gap:6px"><span style="font-family:{SERIF};font-size:13px;font-weight:700;color:{INK}">0.93</span>= 中位</span>
-  <span style="display:flex;align-items:center;gap:6px"><span style="font-family:{SERIF};font-size:13px;font-weight:600;color:{INK_2}">1.00</span>= 最高</span>
-  <span style="display:flex;align-items:center;gap:6px;margin-left:auto"><span style="font-family:{SERIF};font-size:15px;font-weight:700;color:{WARN}">0.83</span>= 跨度（越大越不稳）</span>
+  <span style="display:flex;align-items:center;gap:6px"><span style="font-family:{SERIF};font-size:13px;font-weight:600;color:{INK_2}">0.170</span>= 最低</span>
+  <span style="display:flex;align-items:center;gap:6px"><span style="font-family:{SERIF};font-size:13px;font-weight:700;color:{INK}">0.930</span>= 中位</span>
+  <span style="display:flex;align-items:center;gap:6px"><span style="font-family:{SERIF};font-size:13px;font-weight:600;color:{INK_2}">1.000</span>= 最高</span>
+  <span style="display:flex;align-items:center;gap:6px;margin-left:auto"><span style="font-family:{SERIF};font-size:15px;font-weight:700;color:{WARN}">0.830</span>= 跨度（越大越不稳）</span>
 </div>'''
 
 html = page(body_spread, 820, "分数跨度 · 一眼看谁稳", "62 张样本 · TEDS 区间")

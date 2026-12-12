@@ -1,17 +1,0 @@
-[1] import 22.1s | torch 2.15.0+cpu
-Loading weights:   0%|          | 0/473 [00:00<?, ?it/s]Loading weights:   6%|▌         | 29/473 [00:00<00:01, 245.68it/s]Loading weights:  12%|█▏        | 57/473 [00:00<00:01, 239.47it/s]Loading weights:  17%|█▋        | 81/473 [00:00<00:01, 226.08it/s]Loading weights:  22%|██▏       | 104/473 [00:00<00:01, 215.48it/s]Loading weights:  27%|██▋       | 127/473 [00:00<00:01, 215.92it/s]Loading weights:  32%|███▏      | 149/473 [00:00<00:01, 204.87it/s]Loading weights:  37%|███▋      | 176/473 [00:00<00:01, 222.22it/s]Loading weights:  42%|████▏     | 199/473 [00:00<00:01, 215.55it/s]Loading weights:  47%|████▋     | 221/473 [00:01<00:01, 209.53it/s]Loading weights:  51%|█████▏    | 243/473 [00:01<00:01, 189.74it/s]Loading weights:  56%|█████▌    | 263/473 [00:01<00:01, 184.34it/s]Loading weights:  61%|██████    | 287/473 [00:01<00:00, 197.61it/s]Loading weights:  65%|██████▌   | 308/473 [00:01<00:00, 192.53it/s]Loading weights:  75%|███████▌  | 355/473 [00:01<00:00, 265.72it/s]Loading weights:  85%|████████▍ | 402/473 [00:01<00:00, 315.55it/s]Loading weights:  96%|█████████▋| 456/473 [00:01<00:00, 378.41it/s]Loading weights: 100%|██████████| 473/473 [00:01<00:00, 252.39it/s]
-[2] 类: AutoModelForImageTextToText（官方原样）
-[2] 无 AutoProcessor（
-Qwen3VLVideoProcessor requires the Torchvision library but it was not found in your environment. Ch）→ 用 AutoTokenizer
-[2] cold_load 7.4s | eos [248046] | pad 248044
-[3d] image_token_id=248056 placeholder数=1 | ids形状=(1, 73) | pixel=None
-[3] preprocess 0.12s | keys ['input_ids', 'attention_mask']
-[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
-[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
-[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
-[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
-   raw ids 前30: [550, 220, 96116, 96736, 248046] | 总数 5 | top5 [(550, 1), (220, 1), (96116, 1), (96736, 1), (248046, 1)]
-[rep1] wall 2.1s | 5 tok | 输出 5 字符 | 头: ## 口卡
-   raw ids 前30: [550, 220, 96116, 96736, 248046] | 总数 5 | top5 [(550, 1), (220, 1), (96116, 1), (96736, 1), (248046, 1)]
-[rep2] wall 1.6s | 5 tok | 输出 5 字符 | 头: ## 口卡
-判据: 非空+长度=False | 两次一致=True → FAIL
