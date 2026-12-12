@@ -17,3 +17,7 @@ scripts/_*.py
 kb/brand/_test/
 
 kb/brand/**/_test/
+# 设计文档不入库
+plans/
+docs/
+**/DESIGN.md
