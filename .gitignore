@@ -12,3 +12,6 @@ data/
 
 # 临时调试脚本（下划线前缀）
 scripts/_*.py
+# 品牌测试/渲染件不入库
+kb/brand/_test/
+kb/brand/**/_test/
